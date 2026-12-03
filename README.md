@@ -1,5 +1,9 @@
 # RO Survivors 本機單機版
 
+## 網頁版
+
+開啟 [RO Survivors 網頁版](https://unknown-ai-game.github.io/ro-survivors-github-page/)，使用訪客模式開始遊戲。進度儲存在目前這個網址的瀏覽器資料中。
+
 ## 啟動
 
 準備 Python 3。在 macOS 雙擊 `start-local.command`，啟動器會開啟瀏覽器。也可以在專案目錄執行下列指令。
