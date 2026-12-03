@@ -19,9 +19,46 @@ RO Survivors 是一款受《Ragnarok Online》啟發的生存動作遊戲。選�
 
 ## Fork 後發布自己的網頁版
 
-1. 在 GitHub fork 這個儲存庫，並保持 fork 為公開。
-2. 在 fork 的 **Settings → Pages** 把 **Source** 設為 **GitHub Actions**。
-3. 開啟 **Actions**。如果 GitHub 提示啟用工作流程，先啟用，再選 **Deploy RO Survivors to GitHub Pages → Run workflow**，使用預設分支執行。
-4. 部署成功後，在 **Settings → Pages** 開啟你的網站。
+用 GitHub 網頁介面就能完成。這個儲存庫已包含部署工作流程，訪客模式會直接在你的 Pages 網址運作。
 
-訪客模式會直接在你的 Pages 網址運作。日後把遊戲檔案的更新推到預設分支，GitHub Actions 就會重新部署。
+### 1. 建立自己的 fork
+
+1. 登入 GitHub，打開原專案。 [原始儲存庫](https://github.com/Unknown-ai-game/ro-survivors-github-page)
+2. 在右上角按 **Fork**。在 **Owner** 選自己的帳號，**Repository name** 可保留原名或改名。
+3. 保留 **Copy the main branch only** 即可，然後按 **Create fork**。接下來都在左上角顯示你帳號名稱的那份儲存庫操作。
+
+![GitHub 儲存庫右上角的 Fork 按鈕](https://docs.github.com/assets/cb-34352/images/help/repository/fork-button.png)
+
+### 2. 設定 GitHub Pages
+
+1. 在你的 fork 上方按 **Settings**，再從左側選單點 **Pages**。
+2. 在 **Build and deployment** 底下打開 **Source** 選單，選 **GitHub Actions**。
+3. 如果 GitHub 顯示工作流程範本，直接到下一步使用儲存庫已附的部署流程。 [GitHub Pages 設定說明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow)
+
+![GitHub 儲存庫上方的 Settings 分頁](https://docs.github.com/assets/cb-28260/images/help/repository/repo-actions-settings.png)
+
+### 3. 執行第一次部署
+
+1. 在你的 fork 上方按 **Actions**。如果 GitHub 跳出啟用工作流程的提示，按畫面上的啟用按鈕。
+2. 在左側選 **Deploy RO Survivors to GitHub Pages**，再按列表上方的 **Run workflow**。
+3. 在 **Branch** 選你的預設分支，通常是 `main`，再按彈出選單中的綠色 **Run workflow**。
+4. 點開新出現的執行紀錄，等 **deploy** 出現綠色勾勾。 [手動執行工作流程說明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+
+![GitHub Actions 工作流程頁面的 Run workflow 按鈕](https://docs.github.com/assets/cb-52943/images/help/actions/actions-workflow-dispatch.png)
+
+### 4. 開啟自己的遊戲網址
+
+部署成功後，回到 **Settings → Pages**，按 **Visit site**。如果沿用原儲存庫名稱，網址通常會是 `https://你的帳號.github.io/ro-survivors-github-page/`。改名後，網址最後一段會使用新的儲存庫名稱。 [查看已發布網站的說明](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#viewing-your-published-site)
+
+![GitHub Pages 發布成功後的網站網址和 Visit site 按鈕](https://docs.github.com/assets/cb-81119/images/help/pages/click-pages-url-to-preview.png)
+
+以後把遊戲檔案的更新推到預設分支，就會自動重新部署。如果原本就有一份較舊的 fork，可以先在 fork 首頁用 **Sync fork** 更新，再執行第一次部署。 [同步 fork 的說明](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork)
+
+### 部署卡住時
+
+- **找不到 Run workflow**。先確認在自己的 fork 裡，Actions 已啟用，而且點進了 **Deploy RO Survivors to GitHub Pages** 的頁面。
+- **部署顯示 Skipped**。回到 **Run workflow**，選預設分支再執行一次。
+- **部署失敗**。在 **Actions** 點進最新的執行紀錄，展開 **deploy** 查看失敗步驟，並確認 **Settings → Pages → Source** 已選 **GitHub Actions**。
+- **部署成功但網站暫時顯示 404**。等幾分鐘後，從 **Settings → Pages → Visit site** 再開一次。
+
+介面截圖取自 GitHub Docs，畫面中的帳號、儲存庫名稱和工作流程名稱是範例。 [Fork 說明](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo)
