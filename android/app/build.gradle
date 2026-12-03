@@ -28,8 +28,8 @@ android {
 
     androidResources {
         // keep every game file (default pattern drops dot-files and _dirs)
-        ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:!CVS:!thumbs.db:!picasa.ini:!*~'
-        noCompress += ['png', 'jpg', 'mp3', 'wav', 'woff2', 'bin']
+        ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:!CVS:!thumbs.db:!picasa.ini:!*~'
+        noCompress 'png', 'jpg', 'mp3', 'wav', 'woff2', 'bin'
     }
 }
 
