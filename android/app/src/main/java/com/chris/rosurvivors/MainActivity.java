@@ -13,6 +13,7 @@ import android.view.Window;
 import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.view.WindowManager;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -126,6 +127,8 @@ public class MainActivity extends Activity {
         s.setSupportZoom(false);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
 
+        // "Exit game" in the game options calls window.AndroidApp.exit() after the game has saved
+        webView.addJavascriptInterface(new ExitBridge(), "AndroidApp");
         webView.setWebChromeClient(new WebChromeClient());
         webView.setWebViewClient(new WebViewClient() {
             @Override
@@ -148,6 +151,17 @@ public class MainActivity extends Activity {
         hideSystemBars();
         if (savedInstanceState != null) webView.restoreState(savedInstanceState);
         else webView.loadUrl(START_URL);
+    }
+
+    /** JS bridge: closes the app. Delayed a little so the game's localStorage save is written first. */
+    private final class ExitBridge {
+        @JavascriptInterface
+        public void exit() {
+            runOnUiThread(() -> {
+                if (webView != null) webView.postDelayed(MainActivity.this::finishAndRemoveTask, 600);
+                else finishAndRemoveTask();
+            });
+        }
     }
 
     @SuppressWarnings("deprecation")
