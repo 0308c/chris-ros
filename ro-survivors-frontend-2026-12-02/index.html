@@ -33,6 +33,30 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+/* Chris: local accounts - swap the active save before the game loads (see roLocalAccounts in main js). */
+(function(){try{
+  var L=localStorage,P="ro-survivors-local.",G="@guest";
+  var RE=/^ro-survivors\.(characters\.v1|account\.v1|achievements\.v1|pets\.v1|cosmetics\.v1|run\.v1\.[\w-]{1,40}|stages-seen\.v1\.[\w-]{1,40})$/;
+  var to=L.getItem(P+"pending");if(to===null)return;
+  var cur=L.getItem(P+"active")||G;
+  if(to===cur||(to!==G&&L.getItem(P+"save."+to)===null)){L.removeItem(P+"pending");return;}
+  var keys=[],i,k;for(i=0;i<L.length;i++){k=L.key(i);if(k&&RE.test(k))keys.push(k);}
+  var mine={};keys.forEach(function(k){mine[k.slice(13)]=L.getItem(k);});
+  try{L.setItem(P+"save."+cur,JSON.stringify(mine));}catch(e){L.removeItem(P+"pending");alert("Storage full: could not switch account.");return;}
+  var next={};try{next=JSON.parse(L.getItem(P+"save."+to)||"{}")||{};}catch(e){next={};}
+  keys.forEach(function(k){L.removeItem(k);});
+  try{for(var s in next)if(RE.test("ro-survivors."+s))L.setItem("ro-survivors."+s,next[s]);}
+  catch(e){
+    for(i=L.length-1;i>=0;i--){k=L.key(i);if(k&&RE.test(k))L.removeItem(k);}
+    for(var s2 in mine)L.setItem("ro-survivors."+s2,mine[s2]);
+    L.removeItem(P+"save."+cur);L.removeItem(P+"pending");alert("Storage full: could not switch account.");return;
+  }
+  if(to===G)L.removeItem(P+"active");else L.setItem(P+"active",to);
+  L.removeItem(P+"save."+to);
+  L.removeItem(P+"pending");
+}catch(e){}})();
+</script>
     <script type="module" crossorigin src="./build/main-B5fPZH1M.js"></script>
     <link rel="modulepreload" crossorigin href="./build/soul_linker-JI7_ZzFw.js">
     <link rel="modulepreload" crossorigin href="./build/CanvasPool-bLqDWbUq.js">
