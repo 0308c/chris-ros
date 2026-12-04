@@ -4,6 +4,15 @@ plugins {
 
 def runNumber = (System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()
 
+// Fixed signing key so every build installs over the previous one.
+// The keystore is kept as base64 text in android/keystore/ and decoded at build time.
+def keystoreDir = rootProject.file('keystore')
+def signingProps = new Properties()
+keystoreDir.toPath().resolve('signing.properties').toFile().withInputStream { signingProps.load(it) }
+def decodedKeystore = new File(project.buildDir, 'signing/ro-survivors.p12')
+decodedKeystore.parentFile.mkdirs()
+decodedKeystore.bytes = new File(keystoreDir, 'ro-survivors.p12.b64').text.replaceAll('\\s', '').decodeBase64()
+
 android {
     namespace 'com.chris.rosurvivors'
     compileSdk 34
@@ -16,9 +25,27 @@ android {
         versionName "1.0.${runNumber}"
     }
 
+    signingConfigs {
+        fixed {
+            storeFile decodedKeystore
+            storeType signingProps['storeType']
+            storePassword signingProps['storePassword']
+            keyAlias signingProps['keyAlias']
+            keyPassword signingProps['keyPassword']
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
     buildTypes {
-        debug { minifyEnabled false }
-        release { minifyEnabled false }
+        debug {
+            minifyEnabled false
+            signingConfig signingConfigs.fixed
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.fixed
+        }
     }
 
     compileOptions {
