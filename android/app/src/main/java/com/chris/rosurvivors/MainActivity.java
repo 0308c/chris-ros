@@ -14,6 +14,7 @@ import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -25,9 +26,14 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.webkit.WebViewAssetLoader;
 
+import org.json.JSONObject;
+
 import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
@@ -38,6 +44,14 @@ public class MainActivity extends Activity {
 
     private WebView webView;
     private WebViewAssetLoader assetLoader;
+
+    // Saves window: save / load the DCS1 save code as a .txt file (Storage Access Framework, no permissions)
+    private static final int REQ_SAVE_FILE = 4101;
+    private static final int REQ_OPEN_FILE = 4102;
+    private static final int REQ_FILE_CHOOSER = 4103;
+    private static final int MAX_FILE_BYTES = 2000000;
+    private String pendingSaveText;
+    private ValueCallback<Uri[]> fileCallback;
 
     /** Serves files from assets/www/ with correct MIME types (ES modules need text/javascript). */
     private static final class GamePathHandler implements WebViewAssetLoader.PathHandler {
@@ -129,7 +143,23 @@ public class MainActivity extends Activity {
 
         // "Exit game" in the game options calls window.AndroidApp.exit() after the game has saved
         webView.addJavascriptInterface(new ExitBridge(), "AndroidApp");
-        webView.setWebChromeClient(new WebChromeClient());
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                if (fileCallback != null) fileCallback.onReceiveValue(null);
+                fileCallback = callback;
+                Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("*/*");
+                try {
+                    startActivityForResult(i, REQ_FILE_CHOOSER);
+                } catch (Exception e) {
+                    fileCallback = null;
+                    callback.onReceiveValue(null);
+                }
+                return true;
+            }
+        });
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
@@ -161,6 +191,93 @@ public class MainActivity extends Activity {
                 if (webView != null) webView.postDelayed(MainActivity.this::finishAndRemoveTask, 600);
                 else finishAndRemoveTask();
             });
+        }
+
+        /** Asks where to save a text file (system "save as" screen), then writes it. Result: window.roSaveFileDone(ok, msg). */
+        @JavascriptInterface
+        public void saveTextFile(final String name, final String text) {
+            runOnUiThread(() -> {
+                pendingSaveText = text;
+                Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("text/plain");
+                i.putExtra(Intent.EXTRA_TITLE, (name == null || name.isEmpty()) ? "DCSurvivors-save.txt" : name);
+                try {
+                    startActivityForResult(i, REQ_SAVE_FILE);
+                } catch (Exception e) {
+                    pendingSaveText = null;
+                    jsCallback("roSaveFileDone", false, "no file app");
+                }
+            });
+        }
+
+        /** Lets the player pick a file and returns its text. Result: window.roOpenFileDone(ok, textOrError). */
+        @JavascriptInterface
+        public void openTextFile() {
+            runOnUiThread(() -> {
+                Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("*/*");
+                try {
+                    startActivityForResult(i, REQ_OPEN_FILE);
+                } catch (Exception e) {
+                    jsCallback("roOpenFileDone", false, "no file app");
+                }
+            });
+        }
+    }
+
+    private void jsCallback(String fn, boolean ok, String value) {
+        if (webView == null) return;
+        String js = "window." + fn + "&&window." + fn + "(" + (ok ? "true" : "false") + ","
+                + JSONObject.quote(value == null ? "" : value) + ")";
+        webView.evaluateJavascript(js, null);
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQ_FILE_CHOOSER) {
+            if (fileCallback != null) {
+                fileCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data));
+                fileCallback = null;
+            }
+            return;
+        }
+        Uri uri = (resultCode == RESULT_OK && data != null) ? data.getData() : null;
+        if (requestCode == REQ_SAVE_FILE) {
+            String text = pendingSaveText;
+            pendingSaveText = null;
+            if (uri == null || text == null) {
+                jsCallback("roSaveFileDone", false, "cancel");
+                return;
+            }
+            try (OutputStream out = getContentResolver().openOutputStream(uri, "w")) {
+                if (out == null) throw new IOException("cannot open file");
+                out.write(text.getBytes(StandardCharsets.UTF_8));
+                out.flush();
+                jsCallback("roSaveFileDone", true, "");
+            } catch (Exception e) {
+                jsCallback("roSaveFileDone", false, String.valueOf(e.getMessage()));
+            }
+        } else if (requestCode == REQ_OPEN_FILE) {
+            if (uri == null) {
+                jsCallback("roOpenFileDone", false, "");
+                return;
+            }
+            try (InputStream in = getContentResolver().openInputStream(uri)) {
+                if (in == null) throw new IOException("cannot open file");
+                ByteArrayOutputStream buf = new ByteArrayOutputStream();
+                byte[] chunk = new byte[8192];
+                int n;
+                while ((n = in.read(chunk)) > 0) {
+                    buf.write(chunk, 0, n);
+                    if (buf.size() > MAX_FILE_BYTES) throw new IOException("file too big");
+                }
+                jsCallback("roOpenFileDone", true, new String(buf.toByteArray(), StandardCharsets.UTF_8));
+            } catch (Exception e) {
+                jsCallback("roOpenFileDone", false, String.valueOf(e.getMessage()));
+            }
         }
     }
 
