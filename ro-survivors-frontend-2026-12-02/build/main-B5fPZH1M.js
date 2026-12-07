@@ -1574,6 +1574,72 @@ Cómo se usa:
   etiqueta: \`[Nuevo]\`, \`[Cambio]\`, \`[Mejora]\` o \`[Arreglo]\` (en inglés \`[New]\`, \`[Change]\`, \`[Improvement]\`, \`[Fix]\`);
   en el juego sale como una chapita de color.
 
+## Beta 1.04 · 7 dic — 7 de diciembre de 2026
+
+### Partidas guardadas
+- [Nuevo] Códigos de guardado: nuevo botón «Saves» arriba en la portada y en Opciones. Convierte todo lo guardado en este dispositivo (cuentas locales, personajes, objetos, gemas, bolas del Festival, presets de Kafra y ajustes) en un código que empieza por DCS1:, para llevar tu progreso entre PC, móvil y tablet.
+- [Nuevo] Al importar se comparan lado a lado la partida de este dispositivo y la del código; no cambia nada hasta pulsar «Replace save». La partida anterior se copia sola y «Undo last replace» la recupera. Los códigos rotos o incompletos se rechazan sin tocar tu partida. No se puede reemplazar a mitad de una partida.
+
+## Beta 1.03 · 6 dic — 6 de diciembre de 2026
+
+### Ciudad
+- [Nuevo] Nueva NPC, «Ms008», en el lado izquierdo de la plaza de Prontera.
+- [Cambio] El juego pasa a llamarse DC Survivors, con nuevo subtítulo.
+- [Nuevo] Los 4 tintes especiales de la Estilista (Blood Savage, Bronze Sentry, Black Guard, Shadow) son gratis sin conexión.
+- [Nuevo] Los presets de Kafra funcionan sin conexión: 3 huecos por personaje, separados por cuenta.
+
+### Jefes
+- [Nuevo] Minijefes: Libélula en Campos de Geffen a los 4:30 y Goblin Steamrider en Campamento goblin a los 2:00.
+- [Nuevo] El Evil Snake Lord del Festival de los Faroles puede soltar el huevo del pet Snake Lord (1% × multiplicador de botín, la mitad en Fácil, no si ya lo tienes).
+
+### Botín del tier 3
+- [Cambio] Campos de Geffen, Campamento goblin y Trono goblin ya no sueltan armas ni equipo de primera clase. Monstruos y minijefes sueltan armas de segunda clase, equipo nuevo y las piezas que ya eran exclusivas del tier 3; los MVP solo sueltan objetos raros. Las probabilidades no cambian.
+
+### Equilibrio
+- [Equilibrio] Las skills de daño de segunda clase hacen ×1,5 de daño (el mismo factor que ya tenían las de primera).
+- [Equilibrio] Taekwon: Patada tornado, Caída de talón, Patada giratoria y Contrapatada hacen ×2,5 de daño.
+- [Equilibrio] Star Gladiator: Patada de luna nueva y Patada de luna llena, ×1,3 más.
+- [Equilibrio] Soul Linker: las patadas usan el mayor entre STR e INT.
+- [Equilibrio] Ninja: Lanzar kunai y Lanzar shuriken ×1,3; Golpe de rayo y Pétalos llameantes ×2.
+- [Equilibrio] Muro de fuego −25% de daño, Visión −15%, Golpe sagrado −25%.
+
+## Beta 1.02 · 5 dic — 5 de diciembre de 2026
+
+### Segundas clases
+- [Arreglo] Tras el cambio de clase, los talentos siguen a la segunda clase: empieza en Job Lv 1 y gana EXP de job (+1 punto de talento por nivel, hasta 50); primero se elige un árbol de especialización. Los talentos 50/50 de la primera clase se conservan.
+
+### Botín
+- [Nuevo] Las cartas ocultas ya se pueden conseguir: nuevos monstruos y nuevos MVP Orc Hero (Campamento goblin), Osiris (Cueva de Payon) y Baphomet (Campos de Geffen); el Festival de los Faroles también suelta cartas.
+- [Cambio] El equipo de los jefes se elige según la probabilidad base de cada pieza, así que también caen las del final de la lista; la probabilidad total no cambia.
+- [Cambio] Límite por partida de lo que sueltan monstruos y élites: 12 piezas de equipo, 10 cartas, 16 en total. Los jefes no cuentan.
+- [Cambio] En Fácil, el equipo y los huevos de pet caen la mitad que en Normal.
+- [Cambio] El tier 3 ya no suelta solo Relic; la calidad se tira como siempre. Probabilidad de Relic: monstruos 0,3%, minijefes 0,65%, MVP 1,4%; con las 4 opciones del tier 3, 5% / 10% / 50% (menos en Fácil), y el Descubrimiento la sube más. Máximo 4 Relic por partida.
+- [Cambio] La Carta Bafomé solo sale al ganar el Desafío de MVP: por personaje 100% la 1.ª, 50% la 2.ª, 25% la 3.ª, 12,5% la 4.ª, como mucho 4, ligadas al personaje.
+
+### Sistemas nuevos
+- [Nuevo] Gemas sin conexión: los jefes del tier 3 sueltan una gema verde (33% en Fácil) y el Joyero puede romper, crear, engarzar y quitar gemas.
+- [Nuevo] Festival de los Faroles sin conexión: las Bolas del Festival se suman al acabar la partida y se abren con la Anfitriona del Festival; con Incienso encendido el Evil Snake Lord aparece siempre (20% sin él).
+- [Nuevo] El chat de la ciudad funciona sin conexión, con /sit y los emotes.
+- [Cambio] La NPC de la fuente muestra el nombre de tu cuenta.
+- [Cambio] Los stages del tier 3 también se pueden jugar a x2 / x3.
+- [Mejora] Nuevo efecto de Tormenta de meteoros: el daño llega justo cuando cae el meteoro, con un impacto más visible.
+- [Mejora] La tabla «Daño de la partida» también se puede ver en el móvil durante la partida (Opciones › Juego).
+
+### Otros
+- [Equilibrio] Objetivos de Saeta de fuego, Saeta de hielo y Saeta de rayo: hasta 6 cada una, 18 en total.
+- [Cambio] La carta de celebración llega al superar Barco hundido y trae solo el arma +7 Relic.
+
+## Beta 1.01 · 4 dic — 4 de diciembre de 2026
+
+- [Cambio] Jugar a x2 / x3 ya no baja el multiplicador de botín.
+- [Nuevo] Cuentas locales sin conexión: crea varias cuentas, cada una con su partida; al entrar se ve el nombre de la cuenta.
+- [Nuevo] Carta de celebración: cada personaje recoge un arma y una armadura +7 Relic en el Cartero.
+- [Equilibrio] La armadura del Artefacto del baluarte sube según la calidad: Común +1, Poco común +2, Raro +3, Épico +4, Legendario +5.
+- [Equilibrio] Las cartas de objetivos de Saeta de fuego, Saeta de hielo y Saeta de rayo dan +1 a +4 según la calidad (nunca en Legendario).
+- [Nuevo] Botón «Exit game» en Opciones.
+- [Nuevo] Taekwon, Ninja y Gunslinger se pueden elegir al crear personaje.
+- [Cambio] La portada ya no tiene enlaces externos ni pie de página.
+
 ## 1.0 «The Last Ride» — 1 de diciembre de 2026
 
 ### Evento
@@ -2870,6 +2936,72 @@ Same sections as the Spanish file: «Unreleased» is the draft for the next bloc
 block goes live it is renamed to its version and date (\`## Beta 0.2 — November 20, 2026\`; 1.0 is kept for leaving beta).
 Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Improvement]\` or \`[Fix]\` (shown as a coloured badge).
 
+## Beta 1.04 · Dec 7 — December 7, 2026
+
+### Saves
+- [New] Save codes: a new "Saves" button at the top of the title screen and in Options. It turns everything saved on this device (every local account, character, item, gem, festival ball, Kafra preset and setting) into one code starting with DCS1:, so you can move your progress between PC, phone and tablet.
+- [New] Importing shows this device's save and the code's save side by side first; nothing changes until you press "Replace save". The old save is backed up automatically and "Undo last replace" brings it back. Broken or incomplete codes are refused without touching your save. You can't replace a save in the middle of a run.
+
+## Beta 1.03 · Dec 6 — December 6, 2026
+
+### Town
+- [New] A new NPC, "Ms008", stands on the left side of the Prontera square.
+- [Change] The game is now called DC Survivors, with a new subtitle.
+- [New] The Stylist's 4 special dyes (Blood Savage, Bronze Sentry, Black Guard, Shadow) are free offline.
+- [New] Kafra presets work offline: 3 slots per character, kept separately for each account.
+
+### Bosses
+- [New] Mini-bosses: Dragon Fly in Geffen Fields at 4:30 and Goblin Steamrider in Goblin Camp at 2:00.
+- [New] The Evil Snake Lord in the Lantern Festival can drop the Snake Lord pet egg (1% × loot multiplier, half on Easy, not if you already have it).
+
+### Tier 3 loot
+- [Change] Geffen Fields, Goblin Camp and Goblin Throne no longer drop 1st-job weapons and gear. Monsters and mini-bosses drop 2nd-job weapons, new gear and the old tier 3–only pieces; MVPs drop only rare items. Drop chances are unchanged.
+
+### Balance
+- [Balance] 2nd-job damage skills deal ×1.5 damage (the same factor 1st-job skills already had).
+- [Balance] Taekwon: Tornado Kick, Heel Drop, Roundhouse and Counter Kick deal ×2.5 damage.
+- [Balance] Star Gladiator: New Moon Kick and Full Moon Kick get a further ×1.3.
+- [Balance] Soul Linker: kicks now use whichever is higher, STR or INT.
+- [Balance] Ninja: Throw Kunai and Throw Shuriken ×1.3; Lightning Strike and Flaming Petals ×2.
+- [Balance] Fire Wall −25% damage, Sight −15%, Holy Smite −25%.
+
+## Beta 1.02 · Dec 5 — December 5, 2026
+
+### 2nd jobs
+- [Fix] After the job change, talents follow the 2nd job: it starts at Job Lv 1 and earns Job EXP (+1 talent point per level, up to 50); pick a specialization tree first. Your 1st-job 50/50 talents are kept.
+
+### Loot
+- [New] Hidden cards can now be obtained: new monster spawns and new MVPs Orc Hero (Goblin Camp), Osiris (Payon Cave) and Baphomet (Geffen Fields); the Lantern Festival drops cards too.
+- [Change] Boss gear is now picked by each item's base chance, so items late in the list drop too; the overall drop chance is unchanged.
+- [Change] Per-run cap on drops from monsters and elites: 12 gear, 10 cards, 16 in total. Bosses don't count.
+- [Change] On Easy, gear and pet egg drop chances are half of Normal.
+- [Change] Tier 3 no longer drops only Relics; quality is rolled normally. Relic chance: monsters 0.3%, mini-bosses 0.65%, MVPs 1.4%; with all 4 tier 3 options 5% / 10% / 50% (lower on Easy), raised further by Discovery. Up to 4 Relics per run.
+- [Change] The Baphomet Card only comes from winning MVP's Challenge: per character 100% for the 1st, 50% for the 2nd, 25% for the 3rd, 12.5% for the 4th, 4 at most, bound to the character.
+
+### New systems
+- [New] Offline gems: tier 3 bosses drop a green gem (33% on Easy), and the Jeweler can break, craft, socket and remove gems.
+- [New] Offline Lantern Festival: Festival Balls are added at the end of the run and can be opened with the Festival Host; craft and light Incense to make the Evil Snake Lord always appear (20% without).
+- [New] Town chat works offline, with /sit and emote commands.
+- [Change] The fountain NPC shows your account name.
+- [Change] Tier 3 stages can be played at x2 / x3 speed too.
+- [Improvement] New Meteor Storm effect: meteors deal damage the moment they land, with a stronger impact.
+- [Improvement] The "Run damage" table can be shown during a run on phones too (Options › Game).
+
+### Other
+- [Balance] Fire Bolt, Cold Bolt and Lightning Bolt targets: up to 6 each, 18 in total.
+- [Change] The celebration letter now arrives after clearing Sunken Ship and contains only the +7 Relic weapon.
+
+## Beta 1.01 · Dec 4 — December 4, 2026
+
+- [Change] x2 / x3 speed no longer lowers the loot multiplier.
+- [New] Offline local accounts: create several accounts, each with its own save; your account name is shown once you log in.
+- [New] Celebration letter: every character can claim a +7 Relic weapon and armor from the Mail Carrier.
+- [Balance] Artifact of the Bulwark armor now grows with quality: Common +1, Uncommon +2, Rare +3, Epic +4, Legendary +5.
+- [Balance] Target cards for Fire Bolt, Cold Bolt and Lightning Bolt give +1 to +4 by quality (never Legendary).
+- [New] "Exit game" button in Options.
+- [New] Taekwon, Ninja and Gunslinger can be chosen when creating a character.
+- [Change] External links and the footer were removed from the title screen.
+
 ## 1.0 «The Last Ride» — December 1, 2026
 
 ### Event
@@ -4164,6 +4296,72 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 與西班牙文、英文檔案的段落相同：「未發布」是下一個區塊的草稿，玩家看不到；區塊上線時改名為版本與日期
 （\`## Beta 0.2 — 2026 年 11 月 20 日\`）。每個項目以標籤開頭：\`[新增]\`、\`[調整]\`、\`[改善]\` 或 \`[修正]\`（顯示為彩色標籤）。
 
+## Beta 1.04 · 12/7 — 2026 年 12 月 7 日
+
+### 存檔
+- [新增] 存檔碼：標題畫面上方與選項中新增「存檔」按鈕。可以把這台裝置的全部存檔（所有本機帳號、角色、裝備、寶石、扭蛋、卡普拉預設組合與設定）複製成一串 DCS1: 開頭的存檔碼，在電腦、手機、平板之間搬移。
+- [新增] 匯入時會先並排比較這台裝置與存檔碼的內容，按下「取代存檔」才會覆蓋；覆蓋前會自動備份，可用「還原上次」復原。損壞或不完整的存檔碼會被拒絕，現有存檔不受影響。遊戲進行中無法取代存檔。
+
+## Beta 1.03 · 12/6 — 2026 年 12 月 6 日
+
+### 城鎮
+- [新增] 普隆德拉廣場左側新增 NPC「Ms008」。
+- [調整] 遊戲改名為 DC Survivors，副標題改為「最粗的感動」。
+- [新增] 造型師的 4 種特殊染色（Blood Savage、Bronze Sentry、Black Guard、Shadow）離線免費開放。
+- [新增] 卡普拉預設組合可離線使用：每個角色 3 個欄位，每個帳號分開保存。
+
+### 頭目
+- [新增] 小頭目龍蠅於吉芬原野 4:30 出現；蒸汽哥布靈於哥布靈營地 2:00 出現。
+- [新增] 燈籠節的蛇王會掉落蛇王寵物蛋（1% × 掉落倍率，簡單難度減半，已擁有就不會掉）。
+
+### 第 3 階掉落
+- [調整] 吉芬原野、哥布靈營地、哥布靈王座不再掉落一轉武器與裝備。小怪與小頭目改掉二轉武器、新裝備與第 3 階原有的專屬裝備；MVP 只掉稀有裝備。掉落機率不變。
+
+### 平衡
+- [調整] 二轉傷害技能的傷害 ×1.5（與一轉技能相同的係數）。
+- [調整] 跆拳少年：迴旋踢、砸踢、轉身踢、還擊踢傷害 ×2.5。
+- [調整] 拳聖：新月踢、滿月踢傷害再 ×1.3。
+- [調整] 悟靈士：踢技改用 STR 與 INT 中較高的一項計算。
+- [調整] 忍者：投擲飛刀、投擲飛鏢傷害 ×1.3；雷擊碎、火炎花傷害 ×2。
+- [調整] 火焰之壁傷害 −25%、火狩 −15%、神聖重擊 −25%。
+
+## Beta 1.02 · 12/5 — 2026 年 12 月 5 日
+
+### 二轉
+- [修正] 轉職後天賦改為跟隨二轉職業：二轉從 Job Lv 1 開始並可獲得職業經驗（每升一級 +1 天賦點，最高 50），先選一棵專精天賦樹。一轉的 50/50 天賦保留。
+
+### 掉落
+- [新增] 隱藏卡片可以取得了：新增出現的怪物，以及新的 MVP 獸人英雄（哥布靈營地）、俄塞里斯（斐揚洞穴）、巴風特（吉芬原野）；燈籠節也會掉卡片。
+- [調整] 頭目掉落改依每件裝備的基本機率加權抽選，清單後面的裝備也會掉；整體掉落機率不變。
+- [調整] 每局小怪與菁英掉落上限：裝備 12 件、卡片 10 張、合計 16。頭目不計入。
+- [調整] 簡單難度的裝備與寵物蛋掉落率為正常難度的一半。
+- [調整] 第 3 階不再固定掉聖物，改用一般品質判定。聖物機率：小怪 0.3%、小頭目 0.65%、MVP 1.4%；開齊 4 個第 3 階選項時為 5%／10%／50%（簡單難度更低），尋寶率會再提高。每局最多 4 件聖物。
+- [調整] 巴風特卡片只能從 MVP的挑戰 勝利取得：每個角色第 1 張 100%、第 2 張 50%、第 3 張 25%、第 4 張 12.5%，最多 4 張，綁定角色。
+
+### 新系統
+- [新增] 離線寶石：第 3 階頭目掉落綠色寶石（簡單難度 33%），珠寶商可以粉碎、製作、鑲嵌、移除。
+- [新增] 離線燈籠節：節慶扭蛋會在結算時入帳，可找節慶主持人開啟；可以製作並點香，點香後蛇王必定出現（沒點香 20%）。
+- [新增] 城鎮聊天可離線使用，支援 /sit 與表情指令。
+- [調整] 噴水池的 NPC 會顯示目前帳號名稱。
+- [調整] 第 3 階關卡也可以用 x2／x3 速度。
+- [改善] 隕石術新特效：隕石落地的瞬間才造成傷害，撞擊效果更明顯。
+- [改善] 手機也能在戰鬥中顯示「本局傷害」表，可在 選項 › 遊戲 開關。
+
+### 其他
+- [調整] 火箭術、冰箭術、雷擊術目標數上限改為各 6，合計 18。
+- [調整] 慶祝信改為通關失事輪後才寄出，只附 +7 聖物武器。
+
+## Beta 1.01 · 12/4 — 2026 年 12 月 4 日
+
+- [調整] x2／x3 速度不再降低掉落倍率。
+- [新增] 離線本機帳號：可以建立多個帳號，各自有獨立存檔；登入後會顯示帳號名稱。
+- [新增] 慶祝信：每個角色可以在郵差領取 +7 聖物武器與防具。
+- [調整] 堡壘神器的護甲依品質增加：普通 +1、優良 +2、稀有 +3、史詩 +4、傳說 +5。
+- [調整] 火箭術、冰箭術、雷擊術的目標數卡片依品質 +1～+4（傳說不會出現）。
+- [新增] 選項中新增「退出遊戲」按鈕。
+- [新增] 建立角色時可以選擇跆拳少年、忍者、神槍手。
+- [調整] 標題畫面移除外部連結與頁尾。
+
 ## 1.0 «The Last Ride» — 2026 年 12 月 1 日
 
 ### 活動
@@ -5315,7 +5513,7 @@ iPhone 與隊伍遊戲的修補。
 ### 其他
 - 西班牙文與英文介面，手機有觸控操作，可以安裝成 App。
 - 免費且沒有廣告。
-`,y3="ro-survivors.news-seen",Vf=a=>a.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"),fh=a=>Vf(a).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>"),mV=a=>/^(sin publicar|unreleased|para el siguiente push|for the next push|未發布|下次推送)$/i.test(a),fV=[[/^(nuevo|nueva|new|新增)$/i,"new"],[/^(cambio|equilibrio|change|balance|調整)$/i,"change"],[/^(mejora|improvement|improved|改善)$/i,"better"],[/^(arreglo|fix|fixed|修正)$/i,"fix"]];function gV(a){var s;const e=/^\[([^\]]+)\]\s*/.exec(a);return e?`<li><span class="news-tag tag-${((s=fV.find(([n])=>n.test(e[1].trim())))==null?void 0:s[1])??"other"}">${Vf(e[1].trim())}</span> ${fh(a.slice(e[0].length))}</li>`:`<li>${fh(a)}</li>`}function b3(a){const e=[];let t=null,s=null,n=!1;const o=()=>{s!==null&&(t==null||t.parts.push(gV(s))),s=null},i=()=>{o(),n&&(t==null||t.parts.push("</ul>")),n=!1},r=()=>{i(),t&&!mV(t.title)&&e.push({title:t.title,tab:t.title.split(/\s+[—–-]\s+/)[0],html:t.parts.join("")}),t=null};for(const l of a.split(/\r?\n/)){const c=l.trimEnd();if(c.startsWith("## "))r(),t={title:c.slice(3).trim(),parts:[]};else if(t)c.startsWith("### ")?(i(),t.parts.push(`<h3>${fh(c.slice(4).trim())}</h3>`)):c.startsWith("- ")?(o(),n||t.parts.push("<ul>"),n=!0,s=c.slice(2).trim()):s!==null&&/^\s+\S/.test(l)?s+=` ${c.trim()}`:c.trim()?n||t.parts.push(`<p>${fh(c.trim())}</p>`):o();else continue}return r(),e}function v3(){const a=b3(g3).map(t=>t.title+t.html).join("|");let e=0;for(let t=0;t<a.length;t++)e=e*31+a.charCodeAt(t)|0;return String(e)}function yV(){try{return localStorage.getItem(y3)===v3()}catch{return!0}}function bV(){const a=c=>document.getElementById(c),e=a("news-btn"),t=a("news-popup"),s=a("news-tabs"),n=a("news-body");let o=0;const i=c=>{var m;const u=b3(Be.lang==="es"?g3:Be.lang==="zh-TW"?pV:hV);o=Math.min(c,Math.max(0,u.length-1)),s.innerHTML=u.map((f,g)=>`<button role="tab" class="${g===o?"active":""}" data-i="${g}">${Vf(f.tab)}</button>`).join(""),s.classList.toggle("hidden",!u.length);const h=u[o];n.innerHTML=h?`<h2>${fh(h.title)}</h2>${h.html}`:`<p class="news-empty">${Vf(d("Pronto habrá novedades."))}</p>`,n.scrollTop=0,(m=s.querySelector(".active"))==null||m.scrollIntoView({block:"nearest",inline:"nearest"})};s.onclick=c=>{const u=c.target.closest("[data-i]");u&&i(Number(u.dataset.i))},e.classList.toggle("fresh",!yV());const r=()=>{t.classList.add("hidden"),window.removeEventListener("keydown",l,!0)},l=c=>{(c.key==="Escape"||c.key==="Enter")&&(c.stopImmediatePropagation(),c.key==="Escape"&&r())};e.onclick=()=>{i(0),t.classList.remove("hidden"),window.addEventListener("keydown",l,!0),e.classList.remove("fresh");try{localStorage.setItem(y3,v3())}catch{}},a("news-close").onclick=r,t.addEventListener("click",c=>{c.target===t&&r()}),Qc(()=>{t.classList.contains("hidden")||i(o)})}const U0="ro-survivors.perf",iE=500,rE=33;function vV(){const a=new URLSearchParams(location.search).get("perf");try{return a!==null&&(a==="0"?localStorage.removeItem(U0):localStorage.setItem(U0,"1")),localStorage.getItem(U0)==="1"}catch{return a!==null&&a!=="0"}}const lE=()=>({frames:0,frameMs:0,worst:0,slow:0,logic:0,world:0,overlay:0});class z1{constructor(e){w(this,"box",document.createElement("div"));w(this,"win",lE());w(this,"next",performance.now()+iE);w(this,"recent",[]);w(this,"overlayStart",0);this.app=e,this.box.id="perf",this.box.style.cssText="position:fixed;left:calc(8px + env(safe-area-inset-left));top:calc(92px + env(safe-area-inset-top));z-index:1000;pointer-events:none;padding:4px 8px;border-radius:8px;background:rgba(255,255,255,0.88);border:1px solid #c5d3ee;color:#24427e;font:11px/1.35 ui-monospace,Consolas,monospace;white-space:nowrap;box-shadow:0 2px 8px rgba(40,70,140,0.18)",document.body.append(this.box);const t=e.renderer.render.bind(e.renderer);e.renderer.render=(...s)=>{this.overlayStart=performance.now();const n=t(...s);return this.win.overlay+=performance.now()-this.overlayStart,n}}static create(e){return vV()?new z1(e):null}frame(e,t,s,n){const o=this.win;o.frames++,o.frameMs+=e,o.worst=Math.max(o.worst,e),o.logic+=t,o.world+=s;const i=performance.now();e>rE&&(o.slow++,this.recent.push({t:i,ms:e})),!(i<this.next)&&(this.next=i+iE,this.recent=this.recent.filter(r=>i-r.t<1e4),this.paint(n),this.win=lE())}paint(e){const t=this.win,s=Math.max(1,t.frames),n=1e3*s/Math.max(1,t.frameMs),o=c=>(c/s).toFixed(1),i=(t.logic+t.world+t.overlay)/s,r=[`<b>${n.toFixed(0)} FPS</b> · ${(t.frameMs/s).toFixed(1)} ms · peor ${t.worst.toFixed(0)} ms`,`lógica ${o(t.logic)} · 3D ${o(t.world)} · 2D ${o(t.overlay)} ms`,`CPU ${i.toFixed(1)} ms · resto (espera/GPU) ${Math.max(0,t.frameMs/s-i).toFixed(1)} ms`,`tirones >${rE} ms: ${t.slow} ahora · ${this.recent.length} en 10 s${this.recent.length?` (máx ${Math.max(...this.recent.map(c=>c.ms)).toFixed(0)})`:""}`];if(e){const c=e.world3d.renderer.info.render;r.push(`monstruos ${e.enemies.length} · efectos ${e.fx.length} · 3D ${e.world3d.scene.children.length} obj · números ${e.numbers.length}`,`draw calls 3D ${c.calls} · triángulos ${c.triangles}`,`resolución 3D ${e.world3d.renderer.getPixelRatio()}× · 2D ${this.app.renderer.resolution}× · ${window.innerWidth}×${window.innerHeight}`)}const l=performance.memory;l&&r.push(`memoria JS ${(l.usedJSHeapSize/1048576).toFixed(0)} MB`),this.box.innerHTML=r.join("<br>")}}const wV=4e3;let _o=null;function kV(a){var t;const e=[];for(const s of Ff(a).reverse()){const n=We[s];for(const o of[n.story,n.storyOnly?void 0:n.id]){const i=o?(t=pt[o])==null?void 0:t.map:void 0;i&&!e.includes(i)&&e.push(i)}}return e}function xV(a){var n;if(w3(),(n=navigator.connection)!=null&&n.saveData)return;const e=_o=new AbortController,{signal:t}=e,s=kV(a);setTimeout(async()=>{const o="serviceWorker"in navigator?navigator.serviceWorker.controller:null;if(o){const i=[];for(const r of s){if(t.aborted)return;try{i.push(...await re.mapFiles(r,t))}catch{if(t.aborted)return}}!t.aborted&&i.length&&o.postMessage({t:"warm",urls:i}),_o===e&&(_o=null);return}for(const i of s){if(t.aborted)return;try{await re.warmMap(i,t)}catch{if(t.aborted)return}}_o===e&&(_o=null)},wV)}function w3(){var a;_o==null||_o.abort(),_o=null,"serviceWorker"in navigator&&((a=navigator.serviceWorker.controller)==null||a.postMessage({t:"warm-stop"}))}const Bv="ro-survivors.party-run",SV=6e4;function H1(){try{const a=sessionStorage.getItem(Bv);return a?JSON.parse(a):null}catch{return null}}function Oh(a){try{a?sessionStorage.setItem(Bv,JSON.stringify(a)):sessionStorage.removeItem(Bv)}catch{}}function MV(a,e){Oh({char:a,trip:e,seen:Date.now()})}function $V(a,e){const t=H1();t&&t.char===a&&Oh({...t,snap:e,seen:Date.now()})}function k3(a){const e=H1();e&&e.char===a&&Oh({...e,seen:Date.now()})}function x3(a){const e=H1();return!e||e.char!==a?null:Date.now()-(e.seen??0)<=SV?e:(Oh(null),null)}function Wf(){Oh(null)}var EV={commit:"7e733d390"};const cE=.5;function dE(a,e){for(const t of e)if(a.focused.has(t.id))return t;return e[Math.floor(Math.random()*e.length)]}function uE(a,e){for(const t of e)if(a.focusedItems.has(t.item))return t;return e[Math.floor(Math.random()*e.length)]}const Es=new y5;let W=null,ce=null,S3=!1,G1=!document.hasFocus();const M3=()=>S3||G1,Fg=()=>O1.ms=M3()?100:u3;window.addEventListener("blur",()=>(G1=!0,Fg()));window.addEventListener("focus",()=>(G1=!1,Fg()));Fg();let pc=null;const CV=5*6e4,TV=15e3;let Dv=0,yt=null,Ot=null,mu=null,Ht=null,Js=!1,Xf=null;const Nv=[];let $3=!1;U4(a=>{Nv.push(...a),$3&&E3()});function E3(){Nv.length&&g4(Nv.splice(0))}const C3=a=>a.weapons.map(e=>e.id);pB(()=>W&&W.serverDrops&&!Js&&W.state!=="over"?{kills:Object.fromEntries(W.killsBy),secs:W.time,disc:W.lootDisc(),...W.dropCap?{dr:W.dropsOut()}:{},...W.mvpDealt?{mh:W.mvpDealt}:{},sk:C3(W)}:null);const ec=Number(new URLSearchParams(location.search).get("demo"))||0;let Ko=null,Gt;const AV=25e3;
+`,y3="ro-survivors.news-seen",Vf=a=>a.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"),fh=a=>Vf(a).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>"),mV=a=>/^(sin publicar|unreleased|para el siguiente push|for the next push|未發布|下次推送)$/i.test(a),fV=[[/^(nuevo|nueva|new|新增|新規|novo|nova)$/i,"new"],[/^(cambio|equilibrio|change|balance|調整|変更|mudança)$/i,"change"],[/^(mejora|improvement|improved|改善|melhoria)$/i,"better"],[/^(arreglo|fix|fixed|修正|correção)$/i,"fix"]];function gV(a){var s;const e=/^\[([^\]]+)\]\s*/.exec(a);return e?`<li><span class="news-tag tag-${((s=fV.find(([n])=>n.test(e[1].trim())))==null?void 0:s[1])??"other"}">${Vf(e[1].trim())}</span> ${fh(a.slice(e[0].length))}</li>`:`<li>${fh(a)}</li>`}function b3(a){const e=[];let t=null,s=null,n=!1;const o=()=>{s!==null&&(t==null||t.parts.push(gV(s))),s=null},i=()=>{o(),n&&(t==null||t.parts.push("</ul>")),n=!1},r=()=>{i(),t&&!mV(t.title)&&e.push({title:t.title,tab:t.title.split(/\s+[—–-]\s+/)[0],html:t.parts.join("")}),t=null};for(const l of a.split(/\r?\n/)){const c=l.trimEnd();if(c.startsWith("## "))r(),t={title:c.slice(3).trim(),parts:[]};else if(t)c.startsWith("### ")?(i(),t.parts.push(`<h3>${fh(c.slice(4).trim())}</h3>`)):c.startsWith("- ")?(o(),n||t.parts.push("<ul>"),n=!0,s=c.slice(2).trim()):s!==null&&/^\s+\S/.test(l)?s+=` ${c.trim()}`:c.trim()?n||t.parts.push(`<p>${fh(c.trim())}</p>`):o();else continue}return r(),e}function v3(){const a=b3(g3).map(t=>t.title+t.html).join("|");let e=0;for(let t=0;t<a.length;t++)e=e*31+a.charCodeAt(t)|0;return String(e)}function yV(){try{return localStorage.getItem(y3)===v3()}catch{return!0}}var __roNewsJA="\n## Beta 1.04 · 12/7 — 2026年12月7日\n\n### セーブ\n- [新規] セーブコード：タイトル画面の上部とオプションに「Saves」ボタンを追加。この端末のセーブ全体（ローカルアカウント、キャラクター、装備、宝石、祭りの玉、カプラのプリセット、設定）を DCS1: で始まるコードに変換し、PC・スマホ・タブレット間で引き継げます。\n- [新規] 読み込み時は、この端末のセーブとコードの内容を並べて比較します。「Replace save」を押すまで何も変わりません。置き換え前に自動でバックアップされ、「Undo last replace」で復元できます。壊れたコードや不完全なコードは拒否され、今のセーブはそのままです。ラン中は置き換えできません。\n\n## Beta 1.03 · 12/6 — 2026年12月6日\n\n### 街\n- [新規] プロンテラ広場の左側に新しいNPC「Ms008」が登場。\n- [変更] ゲーム名を DC Survivors に変更し、サブタイトルも新しくなりました。\n- [新規] スタイリストの特別な染色4種（Blood Savage、Bronze Sentry、Black Guard、Shadow）をオフラインで無料開放。\n- [新規] カプラのプリセットがオフラインで使えるように：キャラクターごとに3枠、アカウントごとに別保存。\n\n### ボス\n- [新規] 中ボス：ゲフェンフィールドの4:30にドラゴンフライ、ゴブリンの野営地の2:00にスチームゴブリンが出現。\n- [新規] 灯籠祭りのエビルスネークロードがスネークロードのペットの卵を落とすように（1% × ドロップ倍率、イージーは半分、所持済みなら落ちません）。\n\n### ティア3のドロップ\n- [変更] ゲフェンフィールド、ゴブリンの野営地、ゴブリンの玉座では一次職の武器と装備が落ちなくなりました。通常モンスターと中ボスは二次職の武器、新装備、ティア3専用だった装備を落とし、MVPはレア装備のみを落とします。ドロップ率は変わりません。\n\n### バランス\n- [調整] 二次職のダメージスキルのダメージ ×1.5（一次職スキルと同じ係数）。\n- [調整] テコンキッド：旋風蹴り、下段蹴り、回し蹴り、カウンター蹴りのダメージ ×2.5。\n- [調整] 拳聖：朔月脚、満月脚のダメージをさらに ×1.3。\n- [調整] ソウルリンカー：蹴りスキルは STR と INT の高い方で計算。\n- [調整] 忍者：苦無投げ、手裏剣投げ ×1.3、雷撃砕、紅炎華 ×2。\n- [調整] ファイアーウォールのダメージ −25%、サイト −15%、ホーリースマイト −25%。\n\n## Beta 1.02 · 12/5 — 2026年12月5日\n\n### 二次職\n- [修正] 転職後のタレントが二次職に切り替わるように：二次職は Job Lv 1 から始まりジョブEXPを獲得（1レベルごとにタレントポイント +1、最大50）。最初に専門化するツリーを1つ選びます。一次職の50/50タレントはそのまま残ります。\n\n### ドロップ\n- [新規] 隠しカードが入手可能に：新たなモンスターの出現と、新MVPのオークヒーロー（ゴブリンの野営地）、オシリス（フェイヨン洞窟）、バフォメット（ゲフェンフィールド）。灯籠祭りでもカードが落ちます。\n- [変更] ボスの装備は各アイテムの基本確率で抽選されるようになり、リストの後ろの装備も落ちます。全体のドロップ率は変わりません。\n- [変更] 1回のランで通常モンスターとエリートが落とす上限：装備12個、カード10枚、合計16。ボスは数えません。\n- [変更] イージーでは装備とペットの卵のドロップ率が通常の半分に。\n- [変更] ティア3で必ずレリックが落ちる仕様を廃止し、通常の品質抽選に。レリック率：通常モンスター0.3%、中ボス0.65%、MVP 1.4%。ティア3のオプションを4つすべてオンにすると5%／10%／50%（イージーは低め）で、発見率でさらに上がります。1回のランで最大4個。\n- [変更] バフォメットカードはMVPの挑戦の勝利でのみ入手：キャラクターごとに1枚目100%、2枚目50%、3枚目25%、4枚目12.5%、最大4枚でキャラクターに紐づきます。\n\n### 新システム\n- [新規] オフライン宝石：ティア3のボスが緑の宝石を落とします（イージーは33%）。宝石商で粉砕・作成・はめ込み・取り外しができます。\n- [新規] オフライン灯籠祭り：祭りの玉はラン終了時に加算され、灯籠祭りの案内人で開けられます。お香を作って焚くとエビルスネークロードが必ず出現（焚かない場合は20%）。\n- [新規] 街のチャットがオフラインで使えるように。/sit とエモーションコマンドに対応。\n- [変更] 噴水のNPCに今のアカウント名が表示されます。\n- [変更] ティア3のステージでも x2／x3 速度が使えます。\n- [改善] メテオストームの新エフェクト：隕石が着弾した瞬間にダメージが入り、衝撃もより派手に。\n- [改善] スマホでもラン中に「ランのダメージ」表を表示可能（オプション › ゲーム）。\n\n### その他\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数上限：各6、合計18。\n- [変更] お祝いの手紙は沈没船クリア後に届き、+7 レリック武器のみになりました。\n\n## Beta 1.01 · 12/4 — 2026年12月4日\n\n- [変更] x2／x3 速度でもドロップ倍率が下がらなくなりました。\n- [新規] オフラインのローカルアカウント：複数のアカウントを作成でき、それぞれ別のセーブを持てます。ログイン中はアカウント名が表示されます。\n- [新規] お祝いの手紙：各キャラクターが郵便屋で +7 レリックの武器と防具を受け取れます。\n- [調整] 城塞の神器のアーマーが品質で増加：コモン +1、アンコモン +2、レア +3、エピック +4、レジェンダリー +5。\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数カードは品質に応じて +1～+4（レジェンダリーでは出ません）。\n- [新規] オプションに「Exit game」ボタンを追加。\n- [新規] キャラクター作成でテコンキッド、忍者、ガンスリンガーを選べるように。\n- [変更] タイトル画面から外部リンクとフッターを削除。\n",__roNewsPT="\n## Beta 1.04 · 7 dez — 7 de dezembro de 2026\n\n### Saves\n- [Novo] Códigos de save: novo botão \"Saves\" no topo da tela inicial e em Opções. Ele transforma tudo o que está salvo neste aparelho (contas locais, personagens, equipamentos, gemas, bolas do Festival, predefinições Kafra e configurações) em um código que começa com DCS1:, para levar seu progresso entre PC, celular e tablet.\n- [Novo] Ao importar, o save deste aparelho e o do código aparecem lado a lado; nada muda até você tocar em \"Replace save\". O save antigo é copiado automaticamente e \"Undo last replace\" o traz de volta. Códigos quebrados ou incompletos são recusados sem mexer no seu save. Não dá para substituir no meio de uma partida.\n\n## Beta 1.03 · 6 dez — 6 de dezembro de 2026\n\n### Cidade\n- [Novo] Nova NPC, \"Ms008\", no lado esquerdo da praça de Prontera.\n- [Mudança] O jogo agora se chama DC Survivors, com novo subtítulo.\n- [Novo] As 4 tinturas especiais da Estilista (Blood Savage, Bronze Sentry, Black Guard, Shadow) ficam grátis offline.\n- [Novo] As predefinições Kafra funcionam offline: 3 espaços por personagem, separados por conta.\n\n### Chefes\n- [Novo] Minichefes: Libélula nos Campos de Geffen aos 4:30 e Goblin Steamrider no Acampamento Goblin aos 2:00.\n- [Novo] O Senhor Serpente Maligno do Festival das Lanternas pode dropar o ovo do mascote Snake Lord (1% × multiplicador de loot, metade no Fácil, não se você já tiver).\n\n### Loot do tier 3\n- [Mudança] Campos de Geffen, Acampamento Goblin e Trono Goblin não dropam mais armas e equipamentos de 1ª classe. Monstros e minichefes dropam armas de 2ª classe, equipamentos novos e as peças que já eram exclusivas do tier 3; os MVPs dropam só itens raros. As chances não mudam.\n\n### Balanceamento\n- [Mudança] Skills de dano de 2ª classe causam ×1,5 de dano (o mesmo fator que as de 1ª já tinham).\n- [Mudança] Taekwon: Chute do Tornado, Patada Voadora, Rasteira e Contrachute causam ×2,5 de dano.\n- [Mudança] Mestre Taekwon: Eclipse Lunar e Chute Lunar recebem mais ×1,3.\n- [Mudança] Espiritualista: os chutes usam o maior valor entre STR e INT.\n- [Mudança] Ninja: Arremessar Kunai e Arremessar Shuriken ×1,3; Descarga Elétrica e Pétalas Flamejantes ×2.\n- [Mudança] Barreira de Fogo −25% de dano, Chama Reveladora −15%, Golpe Sagrado −25%.\n\n## Beta 1.02 · 5 dez — 5 de dezembro de 2026\n\n### 2ª classe\n- [Correção] Depois da troca de classe, os talentos seguem a 2ª classe: ela começa no Job Lv 1 e ganha EXP de classe (+1 ponto de talento por nível, até 50); primeiro escolha uma árvore de especialização. Os talentos 50/50 da 1ª classe são mantidos.\n\n### Loot\n- [Novo] As cartas ocultas agora podem ser obtidas: novos monstros e novos MVPs Orc Herói (Acampamento Goblin), Osíris (Caverna de Payon) e Bafomé (Campos de Geffen); o Festival das Lanternas também dropa cartas.\n- [Mudança] O equipamento dos chefes é sorteado pela chance base de cada peça, então as do fim da lista também caem; a chance total não muda.\n- [Mudança] Limite por partida para drops de monstros e elites: 12 equipamentos, 10 cartas, 16 no total. Chefes não contam.\n- [Mudança] No Fácil, equipamentos e ovos de mascote caem com metade da chance do Normal.\n- [Mudança] O tier 3 não dropa mais só Relíquia; a qualidade é sorteada normalmente. Chance de Relíquia: monstros 0,3%, minichefes 0,65%, MVPs 1,4%; com as 4 opções do tier 3, 5% / 10% / 50% (menor no Fácil), e a Descoberta aumenta ainda mais. No máximo 4 Relíquias por partida.\n- [Mudança] A Carta Bafomé só vem ao vencer o Desafio de MVP: por personagem 100% na 1ª, 50% na 2ª, 25% na 3ª, 12,5% na 4ª, no máximo 4, vinculadas ao personagem.\n\n### Sistemas novos\n- [Novo] Gemas offline: chefes do tier 3 dropam uma gema verde (33% no Fácil) e o Joalheiro pode quebrar, criar, encaixar e remover gemas.\n- [Novo] Festival das Lanternas offline: as Bolas do Festival entram na conta no fim da partida e são abertas com a Anfitriã do Festival; com Incenso aceso o Senhor Serpente Maligno sempre aparece (20% sem).\n- [Novo] O chat da cidade funciona offline, com /sit e os comandos de expressão.\n- [Mudança] A NPC da fonte mostra o nome da sua conta.\n- [Mudança] Os estágios do tier 3 também podem ser jogados em x2 / x3.\n- [Melhoria] Novo efeito da Chuva de Meteoros: o dano acontece no instante em que o meteoro cai, com impacto mais visível.\n- [Melhoria] A tabela \"Dano da partida\" também aparece no celular durante a partida (Opções › Jogo).\n\n### Outros\n- [Mudança] Alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago: até 6 cada, 18 no total.\n- [Mudança] A carta de comemoração chega depois de vencer o Navio Naufragado e traz só a arma +7 Relíquia.\n\n## Beta 1.01 · 4 dez — 4 de dezembro de 2026\n\n- [Mudança] Jogar em x2 / x3 não reduz mais o multiplicador de loot.\n- [Novo] Contas locais offline: crie várias contas, cada uma com seu save; o nome da conta aparece quando você entra.\n- [Novo] Carta de comemoração: cada personagem pega uma arma e uma armadura +7 Relíquia com o Carteiro.\n- [Mudança] A armadura do Artefato do Baluarte cresce com a qualidade: Comum +1, Incomum +2, Raro +3, Épico +4, Lendário +5.\n- [Mudança] As cartas de alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago dão +1 a +4 conforme a qualidade (nunca no Lendário).\n- [Novo] Botão \"Exit game\" em Opções.\n- [Novo] Taekwon, Ninja e Justiceiro podem ser escolhidos na criação de personagem.\n- [Mudança] Links externos e o rodapé foram removidos da tela inicial.\n";function __roNewsTail(a){const i=a.indexOf("\n## 1.0 ");return i<0?"":a.slice(i)}function bV(){const a=c=>document.getElementById(c),e=a("news-btn"),t=a("news-popup"),s=a("news-tabs"),n=a("news-body");let o=0;const i=c=>{var m;const u=b3(Be.lang==="es"?g3:Be.lang==="zh-TW"?pV:Be.lang==="ja"?__roNewsJA+__roNewsTail(hV):Be.lang==="pt-BR"?__roNewsPT+__roNewsTail(hV):hV);o=Math.min(c,Math.max(0,u.length-1)),s.innerHTML=u.map((f,g)=>`<button role="tab" class="${g===o?"active":""}" data-i="${g}">${Vf(f.tab)}</button>`).join(""),s.classList.toggle("hidden",!u.length);const h=u[o];n.innerHTML=h?`<h2>${fh(h.title)}</h2>${h.html}`:`<p class="news-empty">${Vf(d("Pronto habrá novedades."))}</p>`,n.scrollTop=0,(m=s.querySelector(".active"))==null||m.scrollIntoView({block:"nearest",inline:"nearest"})};s.onclick=c=>{const u=c.target.closest("[data-i]");u&&i(Number(u.dataset.i))},e.classList.toggle("fresh",!yV());const r=()=>{t.classList.add("hidden"),window.removeEventListener("keydown",l,!0)},l=c=>{(c.key==="Escape"||c.key==="Enter")&&(c.stopImmediatePropagation(),c.key==="Escape"&&r())};e.onclick=()=>{i(0),t.classList.remove("hidden"),window.addEventListener("keydown",l,!0),e.classList.remove("fresh");try{localStorage.setItem(y3,v3())}catch{}},a("news-close").onclick=r,t.addEventListener("click",c=>{c.target===t&&r()}),Qc(()=>{t.classList.contains("hidden")||i(o)})}const U0="ro-survivors.perf",iE=500,rE=33;function vV(){const a=new URLSearchParams(location.search).get("perf");try{return a!==null&&(a==="0"?localStorage.removeItem(U0):localStorage.setItem(U0,"1")),localStorage.getItem(U0)==="1"}catch{return a!==null&&a!=="0"}}const lE=()=>({frames:0,frameMs:0,worst:0,slow:0,logic:0,world:0,overlay:0});class z1{constructor(e){w(this,"box",document.createElement("div"));w(this,"win",lE());w(this,"next",performance.now()+iE);w(this,"recent",[]);w(this,"overlayStart",0);this.app=e,this.box.id="perf",this.box.style.cssText="position:fixed;left:calc(8px + env(safe-area-inset-left));top:calc(92px + env(safe-area-inset-top));z-index:1000;pointer-events:none;padding:4px 8px;border-radius:8px;background:rgba(255,255,255,0.88);border:1px solid #c5d3ee;color:#24427e;font:11px/1.35 ui-monospace,Consolas,monospace;white-space:nowrap;box-shadow:0 2px 8px rgba(40,70,140,0.18)",document.body.append(this.box);const t=e.renderer.render.bind(e.renderer);e.renderer.render=(...s)=>{this.overlayStart=performance.now();const n=t(...s);return this.win.overlay+=performance.now()-this.overlayStart,n}}static create(e){return vV()?new z1(e):null}frame(e,t,s,n){const o=this.win;o.frames++,o.frameMs+=e,o.worst=Math.max(o.worst,e),o.logic+=t,o.world+=s;const i=performance.now();e>rE&&(o.slow++,this.recent.push({t:i,ms:e})),!(i<this.next)&&(this.next=i+iE,this.recent=this.recent.filter(r=>i-r.t<1e4),this.paint(n),this.win=lE())}paint(e){const t=this.win,s=Math.max(1,t.frames),n=1e3*s/Math.max(1,t.frameMs),o=c=>(c/s).toFixed(1),i=(t.logic+t.world+t.overlay)/s,r=[`<b>${n.toFixed(0)} FPS</b> · ${(t.frameMs/s).toFixed(1)} ms · peor ${t.worst.toFixed(0)} ms`,`lógica ${o(t.logic)} · 3D ${o(t.world)} · 2D ${o(t.overlay)} ms`,`CPU ${i.toFixed(1)} ms · resto (espera/GPU) ${Math.max(0,t.frameMs/s-i).toFixed(1)} ms`,`tirones >${rE} ms: ${t.slow} ahora · ${this.recent.length} en 10 s${this.recent.length?` (máx ${Math.max(...this.recent.map(c=>c.ms)).toFixed(0)})`:""}`];if(e){const c=e.world3d.renderer.info.render;r.push(`monstruos ${e.enemies.length} · efectos ${e.fx.length} · 3D ${e.world3d.scene.children.length} obj · números ${e.numbers.length}`,`draw calls 3D ${c.calls} · triángulos ${c.triangles}`,`resolución 3D ${e.world3d.renderer.getPixelRatio()}× · 2D ${this.app.renderer.resolution}× · ${window.innerWidth}×${window.innerHeight}`)}const l=performance.memory;l&&r.push(`memoria JS ${(l.usedJSHeapSize/1048576).toFixed(0)} MB`),this.box.innerHTML=r.join("<br>")}}const wV=4e3;let _o=null;function kV(a){var t;const e=[];for(const s of Ff(a).reverse()){const n=We[s];for(const o of[n.story,n.storyOnly?void 0:n.id]){const i=o?(t=pt[o])==null?void 0:t.map:void 0;i&&!e.includes(i)&&e.push(i)}}return e}function xV(a){var n;if(w3(),(n=navigator.connection)!=null&&n.saveData)return;const e=_o=new AbortController,{signal:t}=e,s=kV(a);setTimeout(async()=>{const o="serviceWorker"in navigator?navigator.serviceWorker.controller:null;if(o){const i=[];for(const r of s){if(t.aborted)return;try{i.push(...await re.mapFiles(r,t))}catch{if(t.aborted)return}}!t.aborted&&i.length&&o.postMessage({t:"warm",urls:i}),_o===e&&(_o=null);return}for(const i of s){if(t.aborted)return;try{await re.warmMap(i,t)}catch{if(t.aborted)return}}_o===e&&(_o=null)},wV)}function w3(){var a;_o==null||_o.abort(),_o=null,"serviceWorker"in navigator&&((a=navigator.serviceWorker.controller)==null||a.postMessage({t:"warm-stop"}))}const Bv="ro-survivors.party-run",SV=6e4;function H1(){try{const a=sessionStorage.getItem(Bv);return a?JSON.parse(a):null}catch{return null}}function Oh(a){try{a?sessionStorage.setItem(Bv,JSON.stringify(a)):sessionStorage.removeItem(Bv)}catch{}}function MV(a,e){Oh({char:a,trip:e,seen:Date.now()})}function $V(a,e){const t=H1();t&&t.char===a&&Oh({...t,snap:e,seen:Date.now()})}function k3(a){const e=H1();e&&e.char===a&&Oh({...e,seen:Date.now()})}function x3(a){const e=H1();return!e||e.char!==a?null:Date.now()-(e.seen??0)<=SV?e:(Oh(null),null)}function Wf(){Oh(null)}var EV={commit:"7e733d390"};const cE=.5;function dE(a,e){for(const t of e)if(a.focused.has(t.id))return t;return e[Math.floor(Math.random()*e.length)]}function uE(a,e){for(const t of e)if(a.focusedItems.has(t.item))return t;return e[Math.floor(Math.random()*e.length)]}const Es=new y5;let W=null,ce=null,S3=!1,G1=!document.hasFocus();const M3=()=>S3||G1,Fg=()=>O1.ms=M3()?100:u3;window.addEventListener("blur",()=>(G1=!0,Fg()));window.addEventListener("focus",()=>(G1=!1,Fg()));Fg();let pc=null;const CV=5*6e4,TV=15e3;let Dv=0,yt=null,Ot=null,mu=null,Ht=null,Js=!1,Xf=null;const Nv=[];let $3=!1;U4(a=>{Nv.push(...a),$3&&E3()});function E3(){Nv.length&&g4(Nv.splice(0))}const C3=a=>a.weapons.map(e=>e.id);pB(()=>W&&W.serverDrops&&!Js&&W.state!=="over"?{kills:Object.fromEntries(W.killsBy),secs:W.time,disc:W.lootDisc(),...W.dropCap?{dr:W.dropsOut()}:{},...W.mvpDealt?{mh:W.mvpDealt}:{},sk:C3(W)}:null);const ec=Number(new URLSearchParams(location.search).get("demo"))||0;let Ko=null,Gt;const AV=25e3;
 function isStandaloneGame() {
   return document.documentElement.dataset.gameMode === "standalone" ||
     location.hostname === "127.0.0.1";
