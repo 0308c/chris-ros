@@ -1,8 +1,8 @@
 // generado por game/pwa-plugin.ts: no editar a mano
-const SHELL = 'ro-shell-a92db158671c-chris32';
+const SHELL = 'ro-shell-a92db158671c-chris33';
 const ASSETS = 'ro-assets-0fc5a76e4765';
 const FONTS = 'ro-fonts';
-const PRECACHE = JSON.parse(atob('W1siaW5kZXguaHRtbCIsNTE0ODJdLFsiYXBwLW1hbmlmZXN0Lmpzb24iLDY2NV0sWyJidWlsZC9CaXRtYXBGb250LUIyTUlxNTZOLmpzIiwxMzM2NF0sWyJidWlsZC9DYW52YXNQb29sLWJMcURXYlVxLmpzIiw3ODYyXSxbImJ1aWxkL0NhbnZhc1JlbmRlcmVyLUNWdEhtaTZZLmpzIiwxODgyN10sWyJidWlsZC9GaWx0ZXItQ2RnSFlVMHouanMiLDExMzFdLFsiYnVpbGQvUmVuZGVyVGFyZ2V0U3lzdGVtLURGdmhwNWR0LmpzIiw1NDIyNF0sWyJidWlsZC9UZXh0U3R5bGUtQ0s5TUs3dk8uanMiLDIyMTUyXSxbImJ1aWxkL1dlYkdMUmVuZGVyZXItRGphWlZQak0uanMiLDc0MTg5XSxbImJ1aWxkL1dlYkdQVVJlbmRlcmVyLURrd3drVl9TLmpzIiw1Njc3Nl0sWyJidWlsZC9icm93c2VyQWxsLTFRUXNpQXpHLmpzIiw0NDQ1NV0sWyJidWlsZC9nZXRQbzJUZXh0dXJlRnJvbVNvdXJjZS1CaUh3MDViay5qcyIsNzAwXSxbImJ1aWxkL2dldFRleGVsUmFuZ2VSZWN0cy1ENjRGZlRlVC5qcyIsMTA1NjJdLFsiYnVpbGQvbWFpbi1CNWZQWkgxTS5qcyIsMTk4MjYyNl0sWyJidWlsZC9tYWluLWhPY082cHp1LmNzcyIsMjUzMTQ1XSxbImJ1aWxkL3NvdWxfbGlua2VyLUpJN19aekZ3LmpzIiwzMzAxNTk0XSxbImJ1aWxkL3RhbGVudHMtQzNxZ2VhMDMuanMiLDk0NzZdLFsiYnVpbGQvd2Vid29ya2VyQWxsLUNLT1BOTm5WLmpzIiwxNTUwMl0sWyJhcHAtaWNvbnMvYXBwLXJvLTE5Mi5wbmciLDMwOTk0XSxbImFwcC1pY29ucy9hcHAtcm8tNTEyLnBuZyIsMTM3NjU0XSxbImFwcC1pY29ucy9hcHAtcm8tYXBwbGUtMTgwLnBuZyIsMjQ1OTFdLFsiYXBwLWljb25zL2FwcC1yby1tYXNrYWJsZS01MTIucG5nIiwxMDgwNzddLFsiYXBwLWljb25zL2Zhdmljb24tcm8tNjQucG5nIiw1MDA5XV0='));
+const PRECACHE = JSON.parse(atob('W1siaW5kZXguaHRtbCIsNTE0ODJdLFsiYXBwLW1hbmlmZXN0Lmpzb24iLDY2NV0sWyJidWlsZC9CaXRtYXBGb250LUIyTUlxNTZOLmpzIiwxMzM2NF0sWyJidWlsZC9DYW52YXNQb29sLWJMcURXYlVxLmpzIiw3ODYyXSxbImJ1aWxkL0NhbnZhc1JlbmRlcmVyLUNWdEhtaTZZLmpzIiwxODgyN10sWyJidWlsZC9GaWx0ZXItQ2RnSFlVMHouanMiLDExMzFdLFsiYnVpbGQvUmVuZGVyVGFyZ2V0U3lzdGVtLURGdmhwNWR0LmpzIiw1NDIyNF0sWyJidWlsZC9UZXh0U3R5bGUtQ0s5TUs3dk8uanMiLDIyMTUyXSxbImJ1aWxkL1dlYkdMUmVuZGVyZXItRGphWlZQak0uanMiLDc0MTg5XSxbImJ1aWxkL1dlYkdQVVJlbmRlcmVyLURrd3drVl9TLmpzIiw1Njc3Nl0sWyJidWlsZC9icm93c2VyQWxsLTFRUXNpQXpHLmpzIiw0NDQ1NV0sWyJidWlsZC9nZXRQbzJUZXh0dXJlRnJvbVNvdXJjZS1CaUh3MDViay5qcyIsNzAwXSxbImJ1aWxkL2dldFRleGVsUmFuZ2VSZWN0cy1ENjRGZlRlVC5qcyIsMTA1NjJdLFsiYnVpbGQvbWFpbi1CNWZQWkgxTS5qcyIsMTk4NTIyNV0sWyJidWlsZC9tYWluLWhPY082cHp1LmNzcyIsMjUzMTQ1XSxbImJ1aWxkL3NvdWxfbGlua2VyLUpJN19aekZ3LmpzIiwzMzAxNTg4XSxbImJ1aWxkL3RhbGVudHMtQzNxZ2VhMDMuanMiLDk0NzZdLFsiYnVpbGQvd2Vid29ya2VyQWxsLUNLT1BOTm5WLmpzIiwxNTUwMl0sWyJhcHAtaWNvbnMvYXBwLXJvLTE5Mi5wbmciLDM2MTkzXSxbImFwcC1pY29ucy9hcHAtcm8tNTEyLnBuZyIsMTE3MTk5XSxbImFwcC1pY29ucy9hcHAtcm8tYXBwbGUtMTgwLnBuZyIsMjI1NDBdLFsiYXBwLWljb25zL2FwcC1yby1tYXNrYWJsZS01MTIucG5nIiw4ODM5M10sWyJhcHAtaWNvbnMvZmF2aWNvbi1yby02NC5wbmciLDcwNTNdLFsiZmF2aWNvbi5pY28iLDE1MDQ2XV0='));
 const SCOPE = new URL(self.registration.scope);
 const INDEX = new URL('index.html', SCOPE).href;
 
@@ -21,11 +21,24 @@ async function report(force) {
 
 // cada archivo se cuenta mientras llega (leyendo una copia) y se guarda entero; si falla uno, falla la instalación
 // (como addAll) y se queda la versión de antes
+// iconos guardados como texto (app-icons-dc/X.gz.b64): se descomprimen aquí y se guardan con su nombre normal
+const ICON_TXT = /^(?:app-icons\/(app-ro-[\w-]+\.png)|(favicon\.ico))$/;
+async function iconFetch(u) {
+  const m = u.match(ICON_TXT);
+  if (!m) return fetch(new Request(u, { cache: 'reload' }));
+  const name = m[1] || m[2];
+  const t = await fetch(new Request('app-icons-dc/' + name + '.gz.b64', { cache: 'reload' }));
+  if (!t.ok) return fetch(new Request(u, { cache: 'reload' }));
+  const bin = Uint8Array.from(atob((await t.text()).trim()), (c) => c.charCodeAt(0));
+  const data = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  return new Response(data, { status: 200, headers: { 'content-type': name.endsWith('.ico') ? 'image/x-icon' : 'image/png' } });
+}
+
 async function precache() {
   const cache = await caches.open(SHELL);
   await Promise.all(PRECACHE.map(async ([u]) => {
     // cache: 'reload' para no meter en la caché nueva una copia vieja de la caché HTTP
-    const res = await fetch(new Request(u, { cache: 'reload' }));
+    const res = await iconFetch(u);
     if (!res.ok) throw new Error(u + ': ' + res.status);
     const body = res.clone().body;
     if (body) {

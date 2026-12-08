@@ -58,6 +58,30 @@ def decode_text_assets():
 
 decode_text_assets()
 
+def decode_icons():
+    """www/app-icons-dc/X.gz.b64 -> www/app-icons/X (favicon.ico -> www/favicon.ico) + launcher icon."""
+    import base64, gzip, shutil
+    d = os.path.join(www, 'app-icons-dc')
+    if not os.path.isdir(d):
+        return
+    n = 0
+    for f in sorted(os.listdir(d)):
+        if not f.endswith('.gz.b64'):
+            continue
+        with open(os.path.join(d, f), 'rb') as fh:
+            data = gzip.decompress(base64.b64decode(fh.read()))
+        name = f[:-7]
+        out = os.path.join(www, name) if name == 'favicon.ico' else os.path.join(www, 'app-icons', name)
+        with open(out, 'wb') as fh:
+            fh.write(data)
+        n += 1
+    res = os.path.join(www, '..', '..', 'res', 'mipmap-xxxhdpi', 'ic_launcher.png')
+    shutil.copyfile(os.path.join(www, 'app-icons', 'app-ro-512.png'), res)
+    shutil.rmtree(d)
+    print('icons: decoded %d, launcher icon replaced' % n)
+
+decode_icons()
+
 try:
     main()
 except Exception as e:
