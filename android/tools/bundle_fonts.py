@@ -40,6 +40,24 @@ def main():
         f.write(html)
     print('fonts: bundled %d font files' % len(urls))
 
+def decode_text_assets():
+    """Turn assets/**/X.gz.b64 (text copies of binary files) back into X for the APK."""
+    import base64, gzip
+    n = 0
+    for root, _, files in os.walk(os.path.join(www, 'assets')):
+        for f in files:
+            if f.endswith('.gz.b64'):
+                p = os.path.join(root, f)
+                with open(p, 'rb') as fh:
+                    data = gzip.decompress(base64.b64decode(fh.read()))
+                with open(p[:-7], 'wb') as fh:
+                    fh.write(data)
+                os.remove(p)
+                n += 1
+    print('assets: decoded %d text-encoded files' % n)
+
+decode_text_assets()
+
 try:
     main()
 except Exception as e:
