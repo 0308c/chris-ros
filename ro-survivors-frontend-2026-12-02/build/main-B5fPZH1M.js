@@ -1716,7 +1716,7 @@ Cómo se usa:
 - «Sin publicar» es el borrador del próximo bloque: ahí se apunta según se va haciendo y los jugadores no lo ven.
 - «Para el siguiente push» guarda lo que ya está hecho pero apagado en producción hasta el push de después
   (game/src/nextrelease.ts); tampoco se ve. Al encenderlo, sus líneas pasan a «Sin publicar».
-- Al subir el bloque a live, esa sección se renombra a su versión y fecha (\`## Beta 0.2 — 20 de noviembre de 2026\`; la 1.0 queda para cuando salga de beta), se
+- Al subir el bloque a live, esa sección se renombra a su versión y fecha (\`## 0.2 — 20 de noviembre de 2026\`; la 1.0 queda para cuando salga de beta), se
   abre otra «Sin publicar» vacía encima y en el juego sale la pestaña nueva con el aviso de novedades.
 - Dentro de cada versión: \`### Nuevo\`, \`### Clases\`, \`### Equilibrio\`, \`### Mejoras\`, \`### Arreglos\` (los que hagan
 - [Arreglo] Merchant: Zeny Rain ya no gasta una carga de Crazy Uproar (no le daba un enemigo más: es una zona). La carga queda para la siguiente skill que sí la aprovecha.
@@ -1725,7 +1725,7 @@ Cómo se usa:
   etiqueta: \`[Nuevo]\`, \`[Cambio]\`, \`[Mejora]\` o \`[Arreglo]\` (en inglés \`[New]\`, \`[Change]\`, \`[Improvement]\`, \`[Fix]\`);
   en el juego sale como una chapita de color.
 
-## Beta 1.23 · 16 dic — 16 de diciembre de 2026
+## 1.23 · 16 dic — 16 de diciembre de 2026
 
 ### Correcciones
 - [Corrección] Cloaking del asesino y Hiding del ladrón ahora comparten un mismo temporizador de sigilo, usando el que dure más: atacar y relanzar ya no te revelan ni acortan tu sigilo. Los efectos al salir (el crítico de Cloaking, la emboscada y el abanico de cuchillos de Hiding) se activan una sola vez por skill: relanzar sin pausa no los repite ni los salta.
@@ -1747,10 +1747,12 @@ Cómo se usa:
 - [Cambio] Con la especialización Venenos, Venom Splasher pasa los venenos a 2 enemigos a 3,5 m o menos.
 - [Corrección] Los rayos de Hindsight del Sabio ahora escalan con el MATK lleves o no la skill (antes, llevándola, no comían MATK); daño base de 24 a 12. Los mini-jefes y MVP reciben un 40% del daño de los rayos de Hindsight y un 65% de Volcano.
 - [Cambio] La pantalla de título ya no muestra la insignia BETA.
+- [Arreglo] Arreglado el fallo que impedía cargar el juego: faltaban los iconos de los tres aspectos de los logros de Ant Hell y la carga se interrumpía; los iconos ya están incluidos y un solo icono fallido ya no bloqueará la entrada al juego.
+- [Cambio] Los títulos de versión de las noticias ya no muestran la palabra Beta, solo el número de versión.
 
 
 
-## Beta 1.22 · 14 dic — 14 de diciembre de 2026
+## 1.22 · 14 dic — 14 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] La joyería ya puede fabricar gemas de skills de segundo job: las gemas rojas y amarillas también se pueden hacer para skills de segundo job (la lista de fabricación muestra juntas las skills de primer y segundo job). También se añaden las gemas de skills de primer job de Taekwon, Ninja y Gunslinger.
@@ -1767,7 +1769,7 @@ Cómo se usa:
 - [Mejora] Arquero: el máximo de andanadas de Arrow Shower sube a 10 (niveles, cartas, talentos y mejoras de la Endless Tower en total).
 - [Mejora] Cronista: Banish card improvement gana 2 rangos; al máximo se puede usar 4 veces por partida (antes como mucho 2).
 
-## Beta 1.21 · 14 dic — 14 de diciembre de 2026
+## 1.21 · 14 dic — 14 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] La reina del Hormiguero infernal en tres fases: al 66% de vida pone huevos que eclosionan en Andre si no se rompen a tiempo, y sigue poniendo después; al 33% toma su forma de ilusión, pega y se mueve más rápido, ataca más a menudo, y solo entonces usa Carga de la reina.
@@ -1782,7 +1784,7 @@ Cómo se usa:
 ### Correcciones
 - [Corrección] Campos de Geffen: ya no están los dos trozos de roca a los lados del camino del nordeste, al este del punto de partida, ni las casillas invisibles que cortaban el paso junto a ellos. Eran restos de un portón que ya no está en el mapa.
 
-## Beta 1.20 · 13 dic — 13 de diciembre de 2026
+## 1.20 · 13 dic — 13 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] Carta Dark Lord: se encaja en calzado. Al recibir daño, 10% de probabilidad de lanzar Meteor Storm Nv 5; los meteoros pueden aturdir. La suelta Dark Lord.
@@ -1795,21 +1797,21 @@ Cómo se usa:
 ### Correcciones
 - [Corrección] Reliquia ★ / Legendario ★: el afijo de habilidad ahora también puede caer en una skill de segunda clase que lleves en la partida. Antes solo contaban las de primera clase, así que los personajes que solo llevaban skills de segunda clase —y todas las katar, libros, nudillos, instrumentos y látigos— siempre recibían un ★ de ataque normal. Las reliquias y legendarios que ya tienes no cambian.
 
-## Beta 1.19 · 12 dic — 12 de diciembre de 2026
+## 1.19 · 12 dic — 12 de diciembre de 2026
 
 ### Correcciones
 - [Corrección] Reliquia ★ / Legendario ★: cuando un objeto obtenido no puede usarlo la clase del jugador, su afijo de habilidad ahora sale al azar de las habilidades de las clases que sí pueden usarlo (también puede salir un afijo de ataque normal) en lugar de ser siempre de ataque normal, así el ★ sigue siendo útil para otro personaje; las reliquias y legendarios que ya tienes no cambian.
 - [Corrección] Bash: ya no aparece un cuadrado blanco semitransparente junto al impacto.
 - [Corrección] Aspecto de escudos: Stone Buckler y Thorny Buckler usan ahora el aspecto de Buckler, y Holy Guard y Valkyrie Shield el de Mirror Shield, en lugar de mostrarse todos como Guard.
 
-## Beta 1.18 · 11 dic — 11 de diciembre de 2026
+## 1.18 · 11 dic — 11 de diciembre de 2026
 
 ### Correcciones
 - [Corrección] Reliquia ★ / Legendario ★: los afijos de habilidad ahora solo salen de las habilidades activas que el jugador llevó a la partida; si ninguna es aplicable, el afijo pasa a ser de ataque normal, así que ya no puede salir una habilidad que no llevabas y quedar inútil.
 - [Corrección] Reliquia ★ / Legendario ★: los objetos obtenidos fuera de una partida (gacha, recomendaciones de la tienda, correo, liquidación de fin de partida, reafijado) usan las habilidades equipadas del personaje; las reliquias y legendarios que ya tienes no cambian.
 - [Corrección] Equipo ★: Blade, Combat Knife y Hurricane Fury ya tienen su ★: Blade otorga armadura, Combat Knife reduce el daño recibido y Hurricane Fury reduce el daño recibido y aumenta el alcance; las armas que ya tienes la obtienen de inmediato.
 
-## Beta 1.17 · 10 dic — 10 de diciembre de 2026
+## 1.17 · 10 dic — 10 de diciembre de 2026
 
 ### Correcciones
 - [Corrección] Reanudar en la 3.ª fase: al continuar una partida interrumpida, los tótems y lanzadores chamánicos ya no aparecen todos a la vez; los que ya estaban se quedan y los siguientes aparecen según el horario.
@@ -1820,46 +1822,46 @@ Cómo se usa:
 - [Corrección] Protección de guardado: los datos antiguos de un personaje ya no pueden sobrescribir cambios más recientes.
 - [Corrección] Móviles estrechos: el ancho de las cartas de subida de nivel está alineado, sin desbordamiento leve.
 
-## Beta 1.16 · 10 dic — 10 de diciembre de 2026
+## 1.16 · 10 dic — 10 de diciembre de 2026
 
 ### Mejoras
 - [Mejora] Reciclador de cartas: ahora se puede seleccionar cualquier carta del álbum para reciclarla. Toca una carta para seleccionar 1, toca de nuevo para cancelar; usa ＋ － o escribe la cantidad. Los puntos del reciclador ahora son puntos Kafra: los puntos antiguos se convierten a puntos Kafra 1:1 automáticamente, y los precios de los sorteos no cambian (100 por 1 sorteo, 1.000 por 10). La carta de Baphomet y las cartas de premio siguen sin poder reciclarse.
 - [Cambio] El automático de 008的牽手 ahora prioriza los tótems chamánicos, los lanzadores chamánicos, los estandartes kobold y los huevos de hormiga; cuando ningún monstruo puede alcanzar al jugador, se queda quieto en vez de vagar.
 - [Corrección] Castillo de Prontera: si un personaje superó el Castillo de Prontera pero se fue antes de elegir su 2ª clase, al entrar en la plaza se le preguntará de nuevo para poder elegirla allí. A los personajes sin 2ª clase (ninja, pistolero) no se les pregunta.
 
-## Beta 1.15 · 9 dic — 9 de diciembre de 2026
+## 1.15 · 9 dic — 9 de diciembre de 2026
 
 ### Correcciones
 - [Corrección] El automático de 008的牽手 ahora sale de los avisos en el suelo de jefes y monstruos (círculos, conos, líneas, anillos), de la lluvia de meteoritos y de los trazos de tinta, y resuelve mecánicas especiales: se pone bajo la campana de Moonlight Flower; con la campana sellada persigue primero a Cat O' Nine Tails y luego entra cuando se abre; también resuelve los sellos de tinta, lavarse la tinta, el lienzo que se cierra y el trazo limpio del Festival de los Faroles.
 - [Cambio] Mejor movimiento del automático: rodea a los grupos de monstruos, busca espacio libre en vez de esquinas y paredes, y con menos de la mitad de vida deja de recoger botín para sobrevivir.
 - [Mejora] Los textos en chino del juego (tienda, automático, código de guardado, joyero, gachapón, cartas, avisos) usan ahora chino escrito estándar.
 
-## Beta 1.14 · 9 dic — 9 de diciembre de 2026
+## 1.14 · 9 dic — 9 de diciembre de 2026
 
 ### Cambios
 - [Cambio] El automático de 008的牽手 ya no es solo para el nivel 3: puedes usarlo en cualquier zona normal que este personaje haya superado (MVP vencido), incluidos los niveles 1 y 2, Ant Hell y el Festival de los Faroles. Las historias, el Desafío de MVP, la Endless Tower y los grupos no se pueden automatizar. En los niveles 1 y 2 sigues eligiendo dificultad y los 5 controles (las 4 casillas son solo del nivel 3).
 
-## Beta 1.13 · 9 dic — 9 de diciembre de 2026
+## 1.13 · 9 dic — 9 de diciembre de 2026
 
 ### Cambios
 - [Cambio] Los cofres automáticos ahora eligen en este orden: Focus > mayor calidad > mayor nivel (las veces que ya acumulaste ese mismo objeto); si todo empata, la carta de más a la izquierda. Las habilidades automáticas siguen igual: Focus > +objetivos / +proyectiles > mayor nivel > mayor calidad.
 - [Nuevo] 008的賞賜, en la plaza, ahora es una tienda de Puntos Kafra: 008的祈禱 (1000, del personaje: revives allí con la vida llena una vez al caer, máx. 1 por partida), 008的牽手 (automático, solo zonas de nivel 3: eliges dificultad, los 5 controles y las 4 casillas y tu personaje juega solo partida tras partida, 1000 por partida, se para cuando quieras), 008的秘密 (10000).
 - [Nuevo] El equipo de monstruos normales que quita el filtro de recogida se convierte en Puntos Kafra al 80% del precio del Vendedor de minerales, al acabar la partida (sale en el resumen).
 
-## Beta 1.12 · 9 dic — 9 de diciembre de 2026
+## 1.12 · 9 dic — 9 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] Opciones → Juego tiene un nuevo interruptor «Deity automática» (apagado por defecto). Si está encendido y las habilidades automáticas están activas en la partida, al llegar a Nv 20 ya no se abre el selector de Deity: se elige sola la habilidad con más nivel (si empatan, la que aprendiste primero) y un texto a la derecha de la pantalla dice cuál. Si la Deity sigue pendiente (la casilla «!») cuando activas las habilidades automáticas o este interruptor, o al reanudar una partida guardada, se elige al momento. Con el interruptor apagado, o sin habilidades automáticas, se elige a mano como antes.
 - [Cambio] Las habilidades y cofres automáticos ya no eligen al azar. Siguen una prioridad: Focus > +objetivos / +proyectiles > mayor nivel > mayor calidad; si todo empata, la carta de más a la izquierda. En las cartas de habilidad, el nivel es el que tiene la habilidad en esta partida (una nueva cuenta como 0); en los cofres, las veces que ya acumulaste ese mismo objeto. Los objetos de cofre nunca dan objetivos ni proyectiles, así que los cofres comparan nivel y calidad.
 - [Cambio] Plaza de Prontera: la NPC del Desafío de MVP ahora se llama «008的追求者» y está a la izquierda del Guardián de la Torre; «Ms008» ahora es «008的賞賜» y anuncia que la tienda llegará pronto.
 
-## Beta 1.11 · 8 dic — 8 de diciembre de 2026
+## 1.11 · 8 dic — 8 de diciembre de 2026
 
 ### Cambios
 - [Cambio] Reliquias en la fase 3 (Campos de Geffen, Campamento goblin, Trono goblin): solo caen si las 4 opciones de la fase 3 están marcadas; con menos, no cae ninguna. Las probabilidades base con las 4 marcadas no cambian (monstruos 5%, minijefes 10%, MVP 50%).
 - [Cambio] La tasa de tesoro aumenta más las Reliquias: probabilidad ×(1 + 4 × tasa de tesoro ÷ (1 + tasa de tesoro)), hasta un 95%. El límite de 4 Reliquias por partida no cambia.
 
-## Beta 1.10 · 8 dic — 8 de diciembre de 2026
+## 1.10 · 8 dic — 8 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] Nueva fase: Hormiguero infernal (bajo el desierto de Morroc, Nv 30–33, GS 230), entre la Cueva de Payon y los Campos de Geffen. Se abre al vencer al MVP de la Cueva de Payon (los Campos de Geffen se abren igual que antes). Andre, Piere, Deniro, Vitata y Huevos de hormiga que eclosionan, con Giearth y Maya Purple como minijefes y Maya como MVP; 6 cartas nuevas y botín nuevo (p. ej. Tiara, Anillo de seguridad, Orejas élficas).
@@ -1871,7 +1873,7 @@ Cómo se usa:
 - [Arreglo] El Kobold del martillo y el Kobold de la maza soltaban la carta del otro; ahora cada uno suelta la carta que corresponde a su aspecto.
 - [Arreglo] Los afijos de habilidad de Legendario/Reliquia podían salir con una habilidad de otro job (inútil para ti) en dagas de Arquero y escudos de Pistolero/Arquero; ahora solo salen habilidades de tu línea de job o, si no hay, daño de ataque básico. El equipo que ya tienes no cambia.
 
-## Beta 1.09 · 7 dic — 7 de diciembre de 2026
+## 1.09 · 7 dic — 7 de diciembre de 2026
 
 ### Novedades
 - [Nuevo] El Armero ofrece un Sorteo de armas: 500 Puntos Kafra por una, 4.500 por diez (antes 5.000, -10%). Solo armas de nivel 3 que tu job actual puede usar, sin vincular, directas a la mochila. Hay Reliquia garantizada; las probabilidades y la garantía exactas están en la tabla del Armero.
@@ -1882,14 +1884,14 @@ Cómo se usa:
 - [Arreglo] Las armas y el equipo exclusivos de 2º job (p. ej. libros de Sabio/Sacerdote, katares de Asesino, nudilleras de Monje, látigos de Bardo) no se podían equipar; ahora funcionan al tener ese 2º job.
 - [Arreglo] Al cambiar de 2º job, el equipo que el nuevo job no puede usar se quita y vuelve a la mochila.
 
-## Beta 1.08 · 7 dic — 7 de diciembre de 2026
+## 1.08 · 7 dic — 7 de diciembre de 2026
 
 ### Equilibrio
 - [Cambio] Difícil: la vida y el daño de los monstruos bajan de ×2 a ×1,5 respecto a Normal.
 - [Cambio] Infierno: la vida y el daño de los monstruos bajan de ×4 a ×3 respecto a Normal.
 - Las reglas de botín, las condiciones de desbloqueo y los límites por partida no cambian.
 
-## Beta 1.07 · 7 dic — 7 de diciembre de 2026
+## 1.07 · 7 dic — 7 de diciembre de 2026
 
 ### Arreglos
 - [Arreglo] El árbol de especialización a caballo de Caballero y de Cruzado (el primero de sus tres) se quedaba bloqueado: su primera fila solo admite 2 puntos, pero la segunda pedía 5, así que nunca se abría. Ahora la siguiente fila se abre al completar la primera, y cada fila posterior sigue pidiendo 5 puntos más. El resto de árboles no cambia.
@@ -1898,7 +1900,7 @@ Cómo se usa:
 - [Cambio] Los personajes de la cuenta de prueba ahora son Base Nv 99 (con todos los puntos de estado sin repartir), y los de 2º job empiezan con el 2º job en Job Nv 50 y 50 puntos de talento libres.
 - [Cambio] En la cuenta de prueba todos los stages están desbloqueados y marcados como superados, y el Gearscore cuenta como suficiente, así que se pueden elegir las opciones de nivel 3 desde el principio. El modo Infierno no se desbloquea solo.
 
-## Beta 1.06 · 7 dic — 7 de diciembre de 2026
+## 1.06 · 7 dic — 7 de diciembre de 2026
 
 ### Arreglos
 - [Arreglo] Arreglado un fallo de la Beta 1.05 por el que los monstruos derrotados no soltaban nada: ni EXP, ni Zeny, ni cartas, equipo, huevos de mascota o gemas, así que las habilidades no subían de nivel en la partida.
@@ -1912,7 +1914,7 @@ Cómo se usa:
 ### Cuentas
 - [Nuevo] En la pantalla de inicio de sesión hay un botón «Entrar en la cuenta de prueba»: un personaje de cada uno de los 9 jobs, todos con 2º job salvo Ninja y Gunslinger (el modo Difícil está disponible desde el principio), y 100.000 Puntos Kafra. La cuenta de prueba nunca guarda el progreso: se reinicia cada vez que entras o reinicias el juego, y en ella no se pueden usar códigos ni archivos de guardado.
 
-## Beta 1.05 · 7 dic — 7 de diciembre de 2026
+## 1.05 · 7 dic — 7 de diciembre de 2026
 
 ### Botín
 - [Cambio] Dentro de una partida, repetir la misma carta o el mismo equipo (armas y armaduras) es cada vez más difícil: el primero cae con la probabilidad normal, después el 50 % de ella tras caer 1, el 25 % tras 2 y solo el 1 % tras 3 o más. Vale para todos los monstruos, jefes y MVP incluidos, sea cual sea la calidad. Lo que no recojas también cuenta, y se reinicia en cada partida.
@@ -1939,13 +1941,13 @@ Cómo se usa:
 ### Ciudad
 - [Nuevo] Nuevo NPC en la plaza de la fuente de Prontera, el «Reciclador de cartas»: convierte las cartas que no uses en puntos (normales 1, de minijefe 2, de MVP 10) y gasta 100 puntos por tirada para una carta al azar directa a tu álbum. Hasta 20 tiradas al día (se reinicia a las 00:00 hora de Taiwán); si en 50 tiradas seguidas no sale ninguna carta MVP, la 50.ª es una carta MVP. La tabla de probabilidades está en la pestaña de tiradas; las cartas de nivel 3 salen la mitad que las de nivel 1–2 del mismo grado. Los puntos van por cuenta.
 
-## Beta 1.04 · 7 dic — 7 de diciembre de 2026
+## 1.04 · 7 dic — 7 de diciembre de 2026
 
 ### Partidas guardadas
 - [Nuevo] Códigos de guardado: nuevo botón «Saves» arriba en la portada y en Opciones. Convierte todo lo guardado en este dispositivo (cuentas locales, personajes, objetos, gemas, bolas del Festival, presets de Kafra y ajustes) en un código que empieza por DCS1:, para llevar tu progreso entre PC, móvil y tablet.
 - [Nuevo] Al importar se comparan lado a lado la partida de este dispositivo y la del código; no cambia nada hasta pulsar «Replace save». La partida anterior se copia sola y «Undo last replace» la recupera. Los códigos rotos o incompletos se rechazan sin tocar tu partida. No se puede reemplazar a mitad de una partida.
 
-## Beta 1.03 · 6 dic — 6 de diciembre de 2026
+## 1.03 · 6 dic — 6 de diciembre de 2026
 
 ### Ciudad
 - [Nuevo] Nueva NPC, «Ms008», en el lado izquierdo de la plaza de Prontera.
@@ -1968,7 +1970,7 @@ Cómo se usa:
 - [Equilibrio] Ninja: Lanzar kunai y Lanzar shuriken ×1,3; Golpe de rayo y Pétalos llameantes ×2.
 - [Equilibrio] Muro de fuego −25% de daño, Visión −15%, Golpe sagrado −25%.
 
-## Beta 1.02 · 5 dic — 5 de diciembre de 2026
+## 1.02 · 5 dic — 5 de diciembre de 2026
 
 ### Segundas clases
 - [Arreglo] Tras el cambio de clase, los talentos siguen a la segunda clase: empieza en Job Lv 1 y gana EXP de job (+1 punto de talento por nivel, hasta 50); primero se elige un árbol de especialización. Los talentos 50/50 de la primera clase se conservan.
@@ -1994,7 +1996,7 @@ Cómo se usa:
 - [Equilibrio] Objetivos de Saeta de fuego, Saeta de hielo y Saeta de rayo: hasta 6 cada una, 18 en total.
 - [Cambio] La carta de celebración llega al superar Barco hundido y trae solo el arma +7 Relic.
 
-## Beta 1.01 · 4 dic — 4 de diciembre de 2026
+## 1.01 · 4 dic — 4 de diciembre de 2026
 
 - [Cambio] Jugar a x2 / x3 ya no baja el multiplicador de botín.
 - [Nuevo] Cuentas locales sin conexión: crea varias cuentas, cada una con su partida; al entrar se ve el nombre de la cuenta.
@@ -2012,7 +2014,7 @@ Cómo se usa:
 - [Nuevo] Desafío de MVP: habla con MVP en el centro de la plaza de Prontera. Primero, 45 segundos de porings con porings élite que sueltan cofres de 1 z; al minuto salen a la vez todos los MVP y jefes del juego, repartidos por el mapa, y vienen a por ti. Sin límite de tiempo ni dificultad, solo o en grupo, con las subidas al momento o acumuladas.
 - [Nuevo] Si caen todos los jefes, cada jugador recibe una Baphomet Card [Premio] por el Cartero (una por cuenta). En el Desafío no hay botín ni EXP de personaje.
 
-## Beta 0.9.1 — 30 de noviembre de 2026
+## 0.9.1 — 30 de noviembre de 2026
 
 ### Tier 3: Geffen
 - [Cambio] Equipo de tier 3: menos dagas, mazas y espadas de una mano (fuera Gladius, Dirk, Flail, Rapier, Mace, Stiletto y Chain). En su lugar, con la misma probabilidad, Two-Handed Sword, Tjungkuletti, Guisarme, Eagle Eyes, Glove y Gangster Mask.
@@ -2053,7 +2055,7 @@ Cómo se usa:
 ### Arreglos
 - [Arreglo] Los empujones fuertes ya no sacan a los monstruos del mapa ni los meten en las paredes.
 
-## Beta 0.9 — 29 de noviembre de 2026
+## 0.9 — 29 de noviembre de 2026
 
 Llega el tier 3: Geffen.
 
@@ -2091,7 +2093,7 @@ Llega el tier 3: Geffen.
 - [Arreglo] Festival: al caer White Lady la cuenta atrás se para mientras se decide el jefe raro (caían los meteoritos sin victoria).
 - [Arreglo] Reparto en grupo: ya no se pierde el botín de una partida que sigue en marcha.
 
-## Beta 0.8.6 — 27 de noviembre de 2026
+## 0.8.6 — 27 de noviembre de 2026
 
 ### Stages
 - [Nuevo] Modo fácil en cada stage: monstruos a la mitad de vida y de daño, con menos botín (menos piezas épicas y legendarias, los jefes sin carta y la carta de los normales a la mitad). Superarlo también abre el siguiente stage.
@@ -2125,7 +2127,7 @@ Llega el tier 3: Geffen.
 - [Cambio] Shield Bash: sin Deity; hace +40 % al jefe al que apunta.
 - [Cambio] Vending: a los jefes de su círculo les tira una cápsula cada 0,5 s aunque no golpeen la máquina.
 
-## Beta 0.8.5 — 26 de noviembre de 2026
+## 0.8.5 — 26 de noviembre de 2026
 
 ### Estadísticas
 - [Cambio] STR, INT y DEX cuentan enteras para el ATK y el MATK hasta 50; a partir de ahí cada punto suma cada vez menos.
@@ -2158,7 +2160,7 @@ Llega el tier 3: Geffen.
 - [Cambio] Merchant: Vending rehecho. La máquina atrae 40 monstruos de base (sus cartas suman de +5 a +15) y va rellenando con los que entran en su círculo. El reventón pega entero hasta un tercio del círculo y baja al 50 % en el borde; con la Deity se ve su área. Las cápsulas pegan al 30 % (a los jefes, al 25 %).
 - [Cambio] Merchant y Thief: Deities rehechas (rebotes al 60 % y al 30 %, Herida sin cerrar y Abanico mayor). Cart Termination da +50 % de velocidad del carro en vez de +20 % de área.
 
-## Beta 0.8.4 — 25 de noviembre de 2026
+## 0.8.4 — 25 de noviembre de 2026
 
 ### Prontera
 - [Nuevo] Kafra de presets: 3 huecos por personaje para guardar y cargar de una vez stats, talentos, equipo con cartas, cosméticos, tinte y pet. Lo que ya no se pueda poner te lo avisa al cargar.
@@ -2181,7 +2183,7 @@ Llega el tier 3: Geffen.
 ### Stages
 - [Cambio] En una esquina o pegado a un borde, si casi todo el sitio por donde salen los monstruos queda fuera del mapa, salen donde quepan: también por detrás de ti y, si hace falta, más cerca (hasta a 4 m).
 
-## Beta 0.8.3 — 25 de noviembre de 2026
+## 0.8.3 — 25 de noviembre de 2026
 
 ### General
 - [Arreglo] Partida retomada en un stage: si la guardada era de antes de la Beta 0.8.2, ya no trae una Deity de skill en el hueco de los Artefactos.
@@ -2194,7 +2196,7 @@ Llega el tier 3: Geffen.
 ### Stages
 - [Cambio] Cueva de Payon con menos dagas: la Sohee suelta el Stiletto [4] y el Poporing el Main Gauche.
 
-## Beta 0.8.2 — 24 de noviembre de 2026
+## 0.8.2 — 24 de noviembre de 2026
 
 ### General
 - [Cambio] Deity: ya no salen en los cofres. Al llegar a Nv 20 eliges la Deity de una de tus skills (todas las que llevas) y sube un rango cada 10 niveles (Nv 30, 40, 50…), sin tope. Tiene su propio hueco en la lista de objetos, cerrado hasta el Nv 20. Con «Auto skills» la elección no se salta: el hueco se marca con «!» y la eliges al pulsarlo. En la Endless Tower no cambia nada.
@@ -2250,7 +2252,7 @@ Llega el tier 3: Geffen.
 - [Cambio] Vending: un 25 % más de daño, se queda 3,5 s en vez de 2 y el enfriamiento baja de 16 a 13 s. El reventón llega hasta el círculo que se ve, que es un 15 % más grande y crece con el área.
 - [Cambio] Enlarge Weight Limit: al saltar te cura un 20 % de la vida máxima y solo te frena un 25 % (antes un 80 %).
 
-## Beta 0.8.1 — 23 de noviembre de 2026
+## 0.8.1 — 23 de noviembre de 2026
 
 ### General
 - [Cambio] En todos los stages, todos los monstruos tienen un 5% menos de vida, también los jefes y los MVP. La Endless Tower no cambia.
@@ -2262,7 +2264,7 @@ Llega el tier 3: Geffen.
 - [Cambio] Las cartas de los minis y de los MVP vuelven a dar lo mismo que antes de la Beta 0.8: ya no bajan con el tier.
 - [Mejora] Equipo: botón «Quitar cartas» para sacar de una vez todas las cartas de una pieza; vuelven al álbum. En la ventana de encajar cartas, «Quitar todas» hace lo mismo.
 
-## Beta 0.8 — 23 de noviembre de 2026
+## 0.8 — 23 de noviembre de 2026
 
 Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pegan un 25 % más que su 1st job y llegan el daño elemental y las cartas con tier.
 
@@ -2375,14 +2377,14 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] Botín en grupo: el reparto de lo ganado en grupo se atascaba con las partidas vacías de la Endless Tower y muchas cosas ganadas no llegaban. Ya se reparte bien.
 - [Arreglo] Festival de los Faroles: la campana de la luna ya no queda tapada si cae en el lago, y la bola de fuego del Stone Shooter vuela un 35% más lenta.
 
-## Beta 0.7.8 — 20 de noviembre de 2026
+## 0.7.8 — 20 de noviembre de 2026
 
 ### Personajes
 - [Nuevo] Selección de personaje: botón «Renombrar» para cambiar el nombre cuando quieras (el nombre viejo queda libre para otros).
 - [Nuevo] Selección de personaje: botón «Mover» para cambiar un personaje de hueco (si el hueco está ocupado, los dos se cambian de sitio). Con ratón también puedes arrastrarlo; con mando, la cruceta elige el hueco, A lo deja y B cancela.
 - [Nuevo] Selección de personaje: botón «Ordenar» para colocarlos por clase (cada 1st job antes que sus 2nd jobs) y, dentro de cada clase, de más nivel a menos.
 
-## Beta 0.7.7 — 20 de noviembre de 2026
+## 0.7.7 — 20 de noviembre de 2026
 
 ### Prontera
 - [Nuevo] Chat de la plaza: Shift+clic en una pieza tuya o en una carta (inventario, tienda, comercio...) la enlaza en el mensaje, y quien la ve puede abrir su ficha. Hasta 3 por mensaje. En el móvil, botón «Al chat» en la ficha de la pieza.
@@ -2402,7 +2404,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Cambio] Cada bola tiene su propio reparto: la del Festival, 28 % cosmético, 71 % pieza (rara 60 % / épica 40 %) y 1 % carta; la de White Lady, 35 % cosmético, 63 % pieza (épica 80 % / legendaria 20 %) y 2 % carta; la de Evil Snake Lord, 60 % cosmético, 38 % pieza legendaria y 2 % carta.
 - [Cambio] La colección del Festival solo cuenta los cosméticos; las cartas siguen saliendo en las tiradas.
 
-## Beta 0.7.6 — 19 de noviembre de 2026
+## 0.7.6 — 19 de noviembre de 2026
 
 ### Festival de los Faroles
 - [Cambio] Evil Snake Lord sale en más partidas del Festival: en el 16 % (antes 12,5 %). Con incienso, sigue en el 50 %.
@@ -2441,13 +2443,13 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] La lista de canales ya no se sale de la pantalla en monitores grandes.
 - [Arreglo] Estilista: si ya superaste el piso 50 de la Endless Tower, el tinte Blood Savage se desbloquea al abrirlo, sin tener que pasar antes por el Guardián de la torre.
 
-## Beta 0.7.4 — 18 de noviembre de 2026
+## 0.7.4 — 18 de noviembre de 2026
 
 ### Comercio y amigos
 - [Cambio] Afinidad: basta con jugar juntos en grupo hasta que caiga el MVP; ya no hace falta que los dos le peguen.
 - [Arreglo] La afinidad con tus amigos también sube jugando el Festival en grupo (antes solo contaban los demás stages).
 
-## Beta 0.7.3 — 17 de noviembre de 2026
+## 0.7.3 — 17 de noviembre de 2026
 
 ### Festival de los Faroles
 - [Cambio] Evil Snake Lord sale en más partidas del Festival: en el 12,5 % (antes 7,5 %). Con incienso, en el 50 %.
@@ -2489,7 +2491,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] Móvil y tablet: al volver de minimizar el juego o de la pantalla dividida, la pantalla se vuelve a ajustar a su tamaño. Antes podía quedarse con el de antes y parte de la pantalla no respondía al dedo.
 - [Arreglo] Mando: ya se manejan el comercio (B lo cancela), el retrato del perfil, Novedades, el aviso legal y las preguntas de seguridad; antes se movía la ventana de detrás. En partida, Y abre las Subidas guardadas. En las ventanas sin nada que pulsar (Cuidadora de pets, Cronista…), ↑/↓ mueve la lista.
 
-## Beta 0.7.2 — 16 de noviembre de 2026
+## 0.7.2 — 16 de noviembre de 2026
 
 ### Festival de los Faroles
 - [Cambio] Más vida en el Festival: los monstruos empiezan igual pero ganan vida antes y acaban con ×2,5 más; los jefes tienen ×1,75 de vida, y White Lady y Evil Snake Lord ×1,25.
@@ -2497,7 +2499,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] Las legendarias del gacha del Festival salen con su «+% de daño» a una skill, como las demás legendarias. Las que ya tenías lo reciben (te llega una carta del Cartero con el aviso).
 - [Arreglo] Si una partida del Festival dura más de lo normal (pausas, juego en segundo plano), las bolas de los jefes que matas al final ya entran al acabar. Antes se quedaba solo con las de hasta el último aviso al servidor.
 
-## Beta 0.7.1 — 15 de noviembre de 2026
+## 0.7.1 — 15 de noviembre de 2026
 
 ### Festival de los Faroles
 - [Arreglo] En grupo, cada uno cobra sus bolas al acabar la partida, como en solitario. Antes el cobro fallaba y las bolas acababan en una carta del Cartero que llegaba vacía.
@@ -2511,7 +2513,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Mejora] En grupo, lo que se escribe en el chat sale también en un bocadillo encima de quien lo dice.
 - [Arreglo] El botón Subidas se puede pulsar con el dedo (móvil y tablet) y con el ratón; antes solo respondía a la tecla B.
 
-## Beta 0.7 — 15 de noviembre de 2026
+## 0.7 — 15 de noviembre de 2026
 
 ### Botín
 - [Cambio] Botín: lo que suelta un monstruo vuelve a caer al suelo como la pieza, con su calidad, o la carta, y se recoge al acercarte desde mucho más lejos (un 250 % más de radio) sin que la partida se pare; al cogerlo te dice qué es. Lo que no recojas también es tuyo. Nada va ya por el Cartero: si una partida no se puede cobrar al terminar, lo suyo entra en tu cuenta al volver a entrar y te lo enseña «Tu última partida». En grupo, cada uno recoge la suya y al final se reparte como siempre.
@@ -2575,20 +2577,20 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 ### Partidas
 - [Nuevo] Subidas acumuladas: antes de salir a un stage (también al Festival de los Faroles) eliges si subes de nivel «Al momento», como siempre, o «Acumular». Acumulando, los niveles y los cofres no paran la partida: se guardan y el botón «Subidas» (tecla B) dice cuántos llevas. Al pulsarlo eliges todos seguidos, primero los cofres y luego los niveles, y no se cierra hasta el último. Los cofres se pagan al cogerlos y la cura al subir de nivel llega en el momento. En grupo lo elige el líder y es él quien abre las subidas, a la vez para todos; si se va, las abre el siguiente líder. En las historias y en la Endless Tower se sigue subiendo nivel a nivel.
 
-## Beta 0.6.10 — 15 de noviembre de 2026
+## 0.6.10 — 15 de noviembre de 2026
 
 - [Arreglo] Si al acabar una partida se corta la conexión y no se puede cobrar, el juego guarda lo que llevaba y lo vuelve a mandar al recuperar la conexión: si el Cartero ya había mandado la partida, lo que faltaba (por ejemplo, el «?» del MVP) llega en otra carta. El «?» de un jefe se avisa al momento.
 - [Arreglo] Las partidas con muchas pausas (por ejemplo, al elegir cartas al subir de nivel) ya no llegan por el Cartero mientras las sigues jugando: antes se mandaban a mitad y lo que caía después, como el «?» del MVP, no entraba.
 - [Cambio] El Thief y el Rogue pueden llevar todos los arcos y ballestas (Composite Bow, Hunter Bow, Cross Bow, Ballista, Orc Archer Bow…), no solo el Bow y el Great Bow. El Assassin sigue sin arco.
 - [Arreglo] En grupo ya no sale el huevo de un pet que tienen todos los del grupo (nadie se lo podía llevar y el reparto decía «nadie»). Si alguno no lo tiene, sale y va entre los que no lo tienen, como hasta ahora.
 
-## Beta 0.6.9 — 14 de noviembre de 2026
+## 0.6.9 — 14 de noviembre de 2026
 
 ### Arreglos
 - [Arreglo] Cuando cae un «?», el juego se lo dice al servidor a los pocos segundos y no al siguiente aviso de la partida: si al acabar no se puede cobrar (servidor saturado o sin conexión), ese objeto ya cuenta para lo que llega por el Cartero. Las partidas que el juego no pudo cobrar llegan antes al Cartero.
 - [Arreglo] Si al entrar la cuenta sale vacía porque el servidor no ha contestado a tiempo, el juego vuelve a pedirla sola cada pocos segundos, y recargar la página ya la baja del servidor (antes había que entrar por otra dirección).
 
-## Beta 0.6.8 — 14 de noviembre de 2026
+## 0.6.8 — 14 de noviembre de 2026
 
 ### Pets
 - [Nuevo] Tu pet comenta la partida cuando juegas solo: te saluda al empezar con su sonido de RO y un emote, se preocupa si te queda poca vida, te anima en las buenas rachas y lo siente si caes. Como mucho una frase cada medio minuto, para no molestar. En grupo no dice nada.
@@ -2624,7 +2626,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] Mandos genéricos en Windows (ni de Xbox, ni de PlayStation ni de Switch): hemos trabajado en los avisos de cámara que se acerca sola, listas que bajan solas y L2/R2 que hacían zoom y Select/Start a la vez. Ahora un eje que en reposo no está en 0 no se lee, y si L2 y R2 mueven además un eje, al pulsarlos se usan como LT/RT y ese eje se deja de leer. Si tienes uno de estos mandos, pruébalo y cuéntanos si se ha arreglado. Nuevo en Opciones › Controles: «Usar mando», para apagarlo sin desconectarlo.
 - [Arreglo] Mientras un Willow, un Elder Willow o un Poporing hacen la animación de morir, los monstruos y el botín del suelo que quedan detrás ya no desaparecen.
 - [Arreglo] Grupo: si la partida acaba con una tirada de Need / Greed todavía abierta, la pieza, la carta o el huevo entran en el botín del que gana la tirada (antes se quedaba sin ellos).
-## Beta 0.6.7 — 13 de noviembre de 2026
+## 0.6.7 — 13 de noviembre de 2026
 
 ### Equipo y cartas
 - [Cambio] Legendarios: la mejora de daño de skill es de una skill de 1st job hasta el tier 2, y de 1st o de 2nd job desde el tier 3. Las piezas que solo lleva un 2nd job (como la Katar of Raging Blaze del Assassin) mejoran una skill de su 1st job: hasta ahora caían sin mejora de skill. Las de tier 1 o 2 que ya tenías con una skill de 2nd job pasan a mejorar una skill de 1st job, con el mismo porcentaje.
@@ -2648,7 +2650,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] En algunos iPhone y iPad, al acabar cada partida la página se volvía a cargar entera antes de volver a Prontera, como si se hubiera cerrado la sesión. Ya no se recarga.
 - [Arreglo] Con el servidor lleno, al acabar una partida de la Endless Tower en iPhone o iPad se podía caer en la cola de entrada como si se acabara de llegar. Ahora quien está jugando conserva su sitio.
 
-## Beta 0.6.6 — 13 de noviembre de 2026
+## 0.6.6 — 13 de noviembre de 2026
 
 ### Equilibrio
 - [Cambio] Dificultad: jugando solo, los controles llegan más lejos (más enemigos, más vida, más daño, más velocidad y más eventos) y el botín sube hasta ×2,5 con todo al máximo. En grupo sigue hasta ×2.
@@ -2686,7 +2688,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 - [Arreglo] Con un legendario sin mejora de skill en el inventario (casi siempre la Katar of Raging Blaze de Eddga), el botín de las partidas siguientes podía no llegar a la cuenta. El juego ya no le vuelve a sortear los affixes a esas piezas al cargar.
 - [Cambio] Legendarios: la mejora de daño de skill es de una skill de 1st job hasta el tier 2, y de 1st o de 2nd job desde el tier 3. Las piezas que solo lleva un 2nd job (como la Katar of Raging Blaze del Assassin) mejoran una skill de su 1st job: hasta ahora caían sin mejora de skill. Las que ya tienes se quedan como están.
 
-## Beta 0.6.5 — 12 de noviembre de 2026
+## 0.6.5 — 12 de noviembre de 2026
 
 ### En grupo
 - [Arreglo] Si al líder se le corta la conexión y la partida pasa a otro del grupo, al volver ya no sigue con sus propios monstruos y su propia EXP: pasa a ver los del nuevo líder, con el mismo nivel y la misma EXP que el resto. Antes cada uno podía subir de nivel a su ritmo y la partida se paraba muchas más veces para elegir carta.
@@ -2701,12 +2703,12 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 ### Cuentas
 - [Arreglo] Como invitado, Salir en la selección de personaje ya no hace perder tus personajes: vuelve a la portada y al pulsar ¡Jugar! siguen ahí. Para jugar con ellos desde otro sitio, usa Crear cuenta.
 
-## Beta 0.6.4 — 11 de noviembre de 2026
+## 0.6.4 — 11 de noviembre de 2026
 
 ### Equilibrio
 - [Cambio] Grupo: caen las mismas cartas y huevos de pet que jugando solo. Como en grupo salen más monstruos, antes caían casi el cuádruple a 3 jugadores. Las élites y los jefes siguen igual.
 
-## Beta 0.6.3 — 11 de noviembre de 2026
+## 0.6.3 — 11 de noviembre de 2026
 
 ### Idioma
 - [Nuevo] Portugués de Brasil (Português (BR)) en Opciones › Idioma y en el selector de la portada, sobre la traducción de alıson, de la comunidad: textos del juego, Bibliotecario y nombres de skills, monstruos y objetos de bRO. Si tu navegador está en portugués, el juego arranca en él. Las Novedades salen en inglés.
@@ -2727,7 +2729,7 @@ Parche de equilibrio de clases: casi todas las skills cambian, los 2nd jobs pega
 ### Endless Tower
 - [Arreglo] A x2 o x4, el rato de elegir carta o Deity contaba también acelerado y el servidor podía anular la partida por ir demasiado deprisa, con el aviso de que se había cortado la conexión. Ahora, mientras eliges, la torre va a x1, y si el servidor anula una partida el final lo dice.
 
-## Beta 0.6.2 — 11 de noviembre de 2026
+## 0.6.2 — 11 de noviembre de 2026
 
 Arreglos de las partidas en grupo cuando el líder se va y del aviso al entrar con una contraseña corta.
 
@@ -2738,14 +2740,14 @@ Arreglos de las partidas en grupo cuando el líder se va y del aviso al entrar c
 - [Arreglo] Partidas en grupo: si el líder se iba a mitad de partida, el que pasaba a llevarla volvía a soltar piezas de los monstruos normales como si empezara, y el grupo podía acabar con más de las que permite la partida. Quien se las llevaba podía quedar bloqueado sin haber hecho trampa. Ahora el nuevo líder sigue con la cuenta del grupo.
 - [Arreglo] Partidas en grupo: si el líder se iba después de algún jefe, el que pasaba a llevar la partida volvía a sacar los jefes que ya habían salido y muerto, y quien se llevaba sus piezas de más podía quedar bloqueado sin haber hecho trampa. Ahora el nuevo líder sabe qué jefes han salido ya.
 
-## Beta 0.6.1 — 11 de noviembre de 2026
+## 0.6.1 — 11 de noviembre de 2026
 
 Arreglado lo que dejaba la plaza a medias después de actualizar.
 
 ### Prontera
 - [Arreglo] Después de una actualización, a algunos jugadores les faltaban NPC en la plaza (el Guardián de la Torre) y no respondían algunos clics, como el de abrir la ficha del personaje, hasta pasadas unas horas. Ahora el juego pide siempre la lista de sprites de su versión, y si falta uno, los demás NPC salen igual.
 
-## Beta 0.6 — 11 de noviembre de 2026
+## 0.6 — 11 de noviembre de 2026
 
 La plaza se reparte en varios lobbies con nombre propio, llega el Cartero con el correo del juego, velocidad x2 y x4 en los pisos de la torre ya superados, historias que se pueden saltar y muchos arreglos.
 
@@ -2795,7 +2797,7 @@ La plaza se reparte en varios lobbies con nombre propio, llega el Cartero con el
 - [Mejora] Zeny Rain, la lluvia de flechas del Archer, Sand Attack y las columnas de luz del Acolyte (Holy Light, Juicio divino…) siguen la calidad de efectos de Opciones: en media sueltan la mitad de monedas, flechas, granos y chispas, y en baja una cuarta parte, sin estelas; en el móvil, la mitad. Golpean igual.
 - [Mejora] Volver a Prontera después de una partida necesita mucha menos memoria de golpe: el mapa de la plaza ya no se vuelve a cargar entero de golpe, sino que se prepara poco a poco tras la pantalla de carga, y los demás jugadores aparecen justo después. La descarga de los mapas de tus stages mientras estás en la plaza ya no ocupa memoria del juego.
 
-## Beta 0.5.4 — 10 de noviembre de 2026
+## 0.5.4 — 10 de noviembre de 2026
 
 Puntuaciones de la Endless Tower arregladas y el chino tradicional repasado.
 
@@ -2807,7 +2809,7 @@ Puntuaciones de la Endless Tower arregladas y el chino tradicional repasado.
 
 - [Arreglo] En las partidas que llegaban a los pisos más altos, el ladder se quedaba con más o menos la mitad de la puntuación. Ahora cuenta entera, y las partidas que se habían quedado cortas ya tienen la suya.
 
-## Beta 0.5.3 — 9 de noviembre de 2026
+## 0.5.3 — 9 de noviembre de 2026
 
 Un servidor nuevo y más potente, una plaza para muchos más jugadores con cola para entrar cuando está llena, y arreglos para cuando el servidor iba saturado.
 
@@ -2836,7 +2838,7 @@ Un servidor nuevo y más potente, una plaza para muchos más jugadores con cola 
 - [Arreglo] En las partidas en grupo, recoger muchas gemas a la vez o jugar con muchísimos monstruos en pantalla podía cortar la conexión con el grupo («Se ha perdido la conexión»). Lo que se recoge sale ahora todo junto y el servidor ya no corta por eso.
 - [Arreglo] Una partida de la Endless Tower que se cortaba justo al acabar (por la conexión o con el servidor saturado) podía quedarse sin contar: ni pisos ni puntos de la torre. Ahora el juego va avisando al servidor de cómo va la partida y sigue intentando mandar el final un rato más. Las partidas del 8 y 9 de noviembre que se quedaron así recuperan los pisos que caben en el tiempo que se jugaron y sus puntos de la torre.
 
-## Beta 0.5.2 — 9 de noviembre de 2026
+## 0.5.2 — 9 de noviembre de 2026
 
 El juego en chino tradicional, el chat por pestañas, una plaza más grande y ajustes en la Endless Tower.
 
@@ -2860,7 +2862,7 @@ El juego en chino tradicional, el chat por pestañas, una plaza más grande y aj
 
 - [Arreglo] Una partida de la Endless Tower que te reenganchabas tras un corte de conexión o una actualización podía anularse sin motivo. Ahora sigue contando.
 
-## Beta 0.5.1 — 8 de noviembre de 2026
+## 0.5.1 — 8 de noviembre de 2026
 
 La Perforación se vuelve más potente, la Endless Tower carga el equipo y las cartas de tu cuenta, y varios arreglos.
 
@@ -2884,7 +2886,7 @@ La Perforación se vuelve más potente, la Endless Tower carga el equipo y las c
 - [Arreglo] Algunos golpes (como el rayo del arma cargada) podían volver a matar a un monstruo que ya estaba muriendo: un jefe soltaba dos piezas, la EXP contaba dos veces y en la Endless Tower el monstruo puntuaba doble. Ahora cada monstruo cuenta una sola vez al morir.
 - [Arreglo] En navegadores con protección contra el rastreo (como Helium o Brave), los personajes de los jugadores podían verse con píxeles de colores sueltos, mientras que monstruos y NPC salían bien. Ahora los colores de los personajes se leen directamente de sus imágenes, sin pasar por el lienzo que esos navegadores alteran.
 
-## Beta 0.5 — 8 de noviembre de 2026
+## 0.5 — 8 de noviembre de 2026
 
 Llega la Endless Tower, el Bibliotecario con la wiki del juego, mucho equilibrio del melee y más optimización para el móvil.
 
@@ -2962,7 +2964,7 @@ Llega la Endless Tower, el Bibliotecario con la wiki del juego, mucho equilibrio
 - [Mejora] En las partidas en grupo, el líder manda muchos menos datos de los monstruos: en los demás jugadores los monstruos siguen andando solos entre mensajes y el líder solo los vuelve a mandar cuando hace falta corregirlos. Con muchos monstruos a la vez se mandan unas cuatro veces menos datos.
 - [Arreglo] Al volver a la plaza y empezar otra partida, la plaza y las partidas anteriores se quedaban en memoria, y cada escena se sumaba a la anterior. Ahora se sueltan al salir de ellas. En el móvil, sobre todo en iPhone, la segunda partida de la sesión empezaba con mucha menos memoria libre que la primera.
 
-## Beta 0.4.2 — 6 de noviembre de 2026
+## 0.4.2 — 6 de noviembre de 2026
 
 Jefes sin daño por contacto, ajustes al Thief, al Swordsman y al Merchant, y barras de jefes más pequeñas en el móvil.
 
@@ -2986,7 +2988,7 @@ Jefes sin daño por contacto, ajustes al Thief, al Swordsman y al Merchant, y ba
 
 - [Mejora] Al entrar en la plaza, los demás jugadores y sus pets se cargan poco a poco, empezando por los que tienes más cerca, en vez de todos a la vez. En el móvil se reparte la memoria que hace falta al entrar en una plaza llena; los más lejanos tardan un momento más en aparecer.
 
-## Beta 0.4.1 — 6 de noviembre de 2026
+## 0.4.1 — 6 de noviembre de 2026
 
 Parche para el iPhone y las partidas en grupo.
 
@@ -2995,7 +2997,7 @@ Parche para el iPhone y las partidas en grupo.
 - [Mejora] Panel del personaje más ligero: las cartas y los pets se cargan al entrar en su pestaña y no al abrir el panel, y solo se sacan los retratos de los pets que tienes. Ocupa menos memoria en el móvil, sobre todo con la plaza llena.
 - [Mejora] Partidas en grupo: el líder solo manda los monstruos que han cambiado y repasa la lista poco a poco, en vez de enviarla entera cada 3 segundos. Con muchos monstruos, los mensajes entre jugadores pesan mucho menos.
 
-## Beta 0.4 — 6 de noviembre de 2026
+## 0.4 — 6 de noviembre de 2026
 
 Mucha menos memoria en el móvil para acabar con los cierres en iPhone, /sit en la plaza y partidas justas para todos.
 
@@ -3025,7 +3027,7 @@ Mucha menos memoria en el móvil para acabar con los cierres en iPhone, /sit en 
 - [Mejora] Las infusiones del Mage pesan mucho menos al pintarse (se ven igual): con varios proyectiles a la vez, el juego ya no se arrastra en el móvil.
 - [Arreglo] Las pets ya no se quedan corriendo en el sitio al pararte: llegan a tu lado y se quedan quietas.
 
-## Beta 0.3 — 5 de noviembre de 2026
+## 0.3 — 5 de noviembre de 2026
 
 Lista de amigos, estilista en la plaza, juego con mando, preguntas de seguridad para la cuenta y un móvil mucho más fino, sobre todo en iPhone.
 
@@ -3137,7 +3139,7 @@ Lista de amigos, estilista en la plaza, juego con mando, preguntas de seguridad 
 - [Cambio] El icono del juego instalado como app es ahora el «RO» dorado del logo, en lugar del Poring. Si ya la
   tienes instalada, el móvil o el PC lo cambia solo al cabo de un tiempo (en iPhone, al volver a añadirla).
 
-## Beta 0.2.1 — 4 de noviembre de 2026
+## 0.2.1 — 4 de noviembre de 2026
 
 Susurros, barra de vida bajo el personaje, números de daño como en RO y una creación de personaje más clara.
 
@@ -3166,7 +3168,7 @@ Susurros, barra de vida bajo el personaje, números de daño como en RO y una cr
 - [Mejora] Al crear personaje, cada estadística explica qué hace: al pasar el ratón por encima o, en el móvil, al
   tocarla.
 
-## Beta 0.2 — 3 de noviembre de 2026
+## 0.2 — 3 de noviembre de 2026
 
 Dos stages nuevos, Prontera renovada, nuevos jefes y un bonus propio en cada objeto.
 
@@ -3253,7 +3255,7 @@ Dos stages nuevos, Prontera renovada, nuevos jefes y un bonus propio en cada obj
 - [Arreglo] En la ventana de denunciar a un jugador, los círculos de cada motivo quedan alineados con su texto.
 - [Arreglo] La barra de carga del botón Jugar va a la par del porcentaje (antes, al 9x% apenas pasaba de la mitad).
 
-## Beta 0.1 — 3 de noviembre de 2026
+## 0.1 — 3 de noviembre de 2026
 
 La primera beta pública: un survivors en el mundo de Ragnarok Online que se juega gratis en el navegador.
 
@@ -3298,10 +3300,10 @@ La primera beta pública: un survivors en el mundo de Ragnarok Online que se jue
 
 English version of CHANGELOG.md, shown in the game ("News" button, one tab per release) when it is set to English.
 Same sections as the Spanish file: «Unreleased» is the draft for the next block and players don't see it; when the
-block goes live it is renamed to its version and date (\`## Beta 0.2 — November 20, 2026\`; 1.0 is kept for leaving beta).
+block goes live it is renamed to its version and date (\`## 0.2 — November 20, 2026\`; 1.0 is kept for leaving beta).
 Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Improvement]\` or \`[Fix]\` (shown as a coloured badge).
 
-## Beta 1.23 · Dec 16 — December 16, 2026
+## 1.23 · Dec 16 — December 16, 2026
 
 ### Fixes
 - [Fix] Assassin Cloaking and Thief Hiding now share one stealth timer, using whichever lasts longer: attacking and recasting no longer reveal you or shorten your stealth. Reveal effects (Cloaking's exit crit, Hiding's ambush and knife fan) now trigger once per skill — seamless recasts neither repeat nor skip them.
@@ -3323,10 +3325,12 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Change] For Assassins specialized in Poisons, Venom Splasher passes poisons to 2 enemies within 3.5 m.
 - [Fix] The Sage's Hindsight bolts now scale with MATK whether or not you carry the skill (carrying it used to ignore MATK); base damage changed from 24 to 12. Mini-bosses and MVPs take 40% damage from Hindsight bolts and 65% from Volcano.
 - [Change] The title screen no longer shows the BETA badge.
+- [Fix] Fixed the game failing to load: the icons for the three Ant Hell achievement looks were missing and interrupted loading; the icons are now included, and a single failed icon will no longer block entering the game.
+- [Change] News version titles no longer show the word Beta, only the version number.
 
 
 
-## Beta 1.22 · Dec 14 — December 14, 2026
+## 1.22 · Dec 14 — December 14, 2026
 
 ### New
 - [New] The jeweler can now craft second-job skill gems: red and yellow gems can be made for second-job skills too (the craft list shows first- and second-job skills together). First-job skill gems for Taekwon, Ninja and Gunslinger are added as well.
@@ -3343,7 +3347,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Improvement] Archer: Arrow Shower's volley cap rises to 10 (levels, cards, talents and Endless Tower upgrades combined).
 - [Improvement] Chronicler: Banish card improvement gains 2 ranks; maxed out it can be used 4 times per run (was at most 2).
 
-## Beta 1.21 · Dec 14 — December 14, 2026
+## 1.21 · Dec 14 — December 14, 2026
 
 ### New
 - [New] Ant Hell queen in three phases: at 66% HP the queen lays eggs that hatch into Andre if not broken in time, and keeps laying afterwards; at 33% HP she takes her illusion form, hits and moves faster, attacks more often, and only then uses Queen's Charge.
@@ -3358,7 +3362,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 ### Fixes
 - [Fix] Geffen Fields: the two rock chunks at the sides of the north-east path, east of the start point, are gone, along with the invisible cells that blocked the way beside them. They were remains of a gate that is no longer on the map.
 
-## Beta 1.20 · Dec 13 — December 13, 2026
+## 1.20 · Dec 13 — December 13, 2026
 
 ### New
 - [New] Dark Lord Card: compound on Shoes. When taking damage, 10% chance to cast Lv 5 Meteor Storm; the meteors can stun enemies. Dropped by Dark Lord.
@@ -3371,21 +3375,21 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 ### Fixes
 - [Fix] Relic ★ / Legendary ★: the skill affix can now also land on a 2nd-job skill you brought into the run. Before, only 1st-job skills counted, so characters bringing only 2nd-job skills — and all katars, books, knuckles, instruments and whips — always got a normal-attack ★. Already-owned relics and legendaries are unchanged.
 
-## Beta 1.19 · Dec 12 — December 12, 2026
+## 1.19 · Dec 12 — December 12, 2026
 
 ### Fixes
 - [Fix] Relic ★ / Legendary ★: when a dropped item cannot be used by the player's job, its skill affix now rolls randomly from the skills of jobs that can use the item (it may still roll a normal-attack affix) instead of always becoming a normal-attack affix, so the ★ stays useful for another character; already-owned relics and legendaries are unchanged.
 - [Fix] Bash: a translucent white square no longer appears beside the hit.
 - [Fix] Shield appearance: Stone Buckler and Thorny Buckler now use the Buckler appearance, and Holy Guard and Valkyrie Shield use the Mirror Shield appearance, instead of all showing as the Guard.
 
-## Beta 1.18 · Dec 11 — December 11, 2026
+## 1.18 · Dec 11 — December 11, 2026
 
 ### Fixes
 - [Fix] Relic ★ / Legendary ★: skill affixes now only roll from the active skills the player brought into the run; when none applies, the affix becomes a normal-attack affix, so it can no longer roll a skill you didn't bring and become a dead affix.
 - [Fix] Relic ★ / Legendary ★: items granted outside a run (gacha, shop recommendations, mail, end-of-run settlement, re-affixing) use the character's equipped skills as the pool; already-owned relics and legendaries are unchanged.
 - [Fix] Equipment ★: Blade, Combat Knife and Hurricane Fury now have their ★ — Blade grants armor, Combat Knife reduces damage taken, Hurricane Fury reduces damage taken and increases range; existing weapons gain it immediately.
 
-## Beta 1.17 · Dec 10 — December 10, 2026
+## 1.17 · Dec 10 — December 10, 2026
 
 ### Fixes
 - [Fix] Tier 3 resume: when resuming an interrupted run, Shamanistic Totems and Shamanistic Casters no longer all appear at once; the ones already out stay, and later ones appear on schedule.
@@ -3396,46 +3400,46 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Fix] Save protection: stale character data can no longer overwrite newer changes.
 - [Fix] Narrow phones: level-up card width aligned, no more slight overflow.
 
-## Beta 1.16 · Dec 10 — December 10, 2026
+## 1.16 · Dec 10 — December 10, 2026
 
 ### Improvements
 - [Improvement] Card Recycler: every card in your album can now be selected for recycling. Tap a card to select 1, tap again to cancel; use ＋ － or type the amount. Recycler points are now Kafra Points — any old recycler points convert to Kafra Points 1:1 automatically, and draw prices are unchanged (100 for 1 draw, 1,000 for 10). The Baphomet card and prize cards still can't be recycled.
 - [Change] 008的牽手 auto-farm: it now prioritises Shamanistic Totems, Shamanistic Casters, Kobold Banners and Ant Eggs; when no monster can reach the player, it stands still instead of wandering.
 - [Fix] Prontera Castle: if a character cleared Prontera Castle but left before choosing a 2nd job, entering the plaza will ask again so the choice can be made there. Characters with no 2nd job (ninja, gunslinger) are not asked.
 
-## Beta 1.15 · Dec 9 — December 9, 2026
+## 1.15 · Dec 9 — December 9, 2026
 
 ### Fixes
 - [Fix] 008的牽手 auto-farm now steps out of boss and monster ground warnings (circles, cones, lines, rings), post-time meteor rain and ink strokes, and handles special mechanics: it gets under Moonlight Flower's moon bell; for the sealed bell it chases Cat O' Nine Tails first, then gets under the bell once it opens; it also handles the Lantern Festival ink seals, ink washing, the closing canvas and the clean trail.
 - [Change] Better auto-farm movement: it circles around monster groups, heads for open space instead of corners and walls, and stops picking up loot below half HP to focus on staying alive.
 - [Improvement] Chinese in-game text (shop, auto-farm, save code, jeweller, gacha, letters, notices) now uses standard written Chinese throughout.
 
-## Beta 1.14 · Dec 9 — December 9, 2026
+## 1.14 · Dec 9 — December 9, 2026
 
 ### Changes
 - [Change] 008的牽手 auto-farm is no longer tier-3 only: every normal stage this character has cleared (MVP beaten) can be farmed, including tiers 1 and 2, Ant Hell and the Lantern Festival. Story stages, the MVP challenge, Endless Tower and parties can't be farmed. Tiers 1 and 2 still let you pick the difficulty and the 5 sliders (the 4 tier-3 boxes don't apply).
 
-## Beta 1.13 · Dec 9 — December 9, 2026
+## 1.13 · Dec 9 — December 9, 2026
 
 ### Changes
 - [Change] Auto chests now pick in this order: Focus > highest quality > highest level (how many times that same item is already stacked); if everything is equal, the leftmost card. Auto skills keep: Focus > +targets / +projectiles > highest level > highest quality.
 - [New] The square's 008的賞賜 is now a Kafra Points shop: 008的祈禱 (1000, bound to the character: revive on the spot at full HP once when you fall, max 1 per run), 008的牽手 (auto-farm, tier-3 stages only: set difficulty, the 5 sliders and the 4 boxes and your character moves, picks skills, chests and deity by itself, run after run, 1000 per run, stop any time), 008的秘密 (10000).
 - [New] Normal-monster gear removed by the Pick-up filter is turned into Kafra Points at 80% of the Ore Merchant's price, paid at the end of the run and shown on the results screen.
 
-## Beta 1.12 · Dec 9 — December 9, 2026
+## 1.12 · Dec 9 — December 9, 2026
 
 ### New
 - [New] Options → Game has a new "Auto-pick Deity" switch (off by default). When it's on and auto skills are on in the run, reaching Lv 20 no longer opens the Deity picker: the skill with the highest skill level is picked automatically (on a tie, the one learned first), and a line on the right side of the screen shows which one. If the Deity is still pending (the "!" slot) when you turn on auto skills or this switch, or when you resume a saved run, it's picked right away. With the switch off, or auto skills off, you choose by hand as before.
 - [Change] Auto skills and auto chests no longer pick at random. They follow a priority: Focus > +targets / +projectiles > highest level > highest quality; if everything is equal, the leftmost card. For skill cards, level is the skill's current level this run (a new skill counts as 0); for chests, it's how many times that same item is already stacked. Chest items never give targets or projectiles, so chests compare level and quality.
 - [Change] Prontera square: the MVP Challenge NPC is now called "008的追求者" and stands to the left of the Tower Guardian; "Ms008" is now "008的賞賜" and says the shop is coming soon.
 
-## Beta 1.11 · Dec 8 — December 8, 2026
+## 1.11 · Dec 8 — December 8, 2026
 
 ### Changes
 - [Change] Tier-3 Relics (Geffen Fields, Goblin Camp, Goblin Throne): Relics now drop only when all 4 tier-3 options are ticked; with fewer ticked, no Relics drop. Base chances with all 4 ticked are unchanged (monsters 5%, mini-bosses 10%, MVPs 50%).
 - [Change] Treasure rate now boosts Relics more: Relic chance ×(1 + 4 × treasure rate ÷ (1 + treasure rate)), up to 95%. The 4-Relics-per-run cap is unchanged.
 
-## Beta 1.10 · Dec 8 — December 8, 2026
+## 1.10 · Dec 8 — December 8, 2026
 
 ### New
 - [New] New stage: Ant Hell (beneath the Morroc desert, Lv 30–33, GS 230), between Payon Cave and Geffen Fields. Beat the Payon Cave MVP to unlock it (Geffen Fields unlocks as before). Andre, Piere, Deniro, Vitata and hatching Ant Eggs, with Giearth and Maya Purple as mini-bosses and Maya as the MVP; 6 new cards and new drops (e.g. Tiara, Safety Ring, Elven Ears).
@@ -3447,7 +3451,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Fix] Hammer Kobold and Mace Kobold dropped each other's card; each now drops the card that matches its look.
 - [Fix] Legendary/Relic skill affixes could roll another job's skill (useless to you) on daggers for Archers and on shields for Gunslingers/Archers; they now only roll your own job line's skills, otherwise a basic-attack damage affix. Existing gear is unchanged.
 
-## Beta 1.09 · Dec 7 — December 7, 2026
+## 1.09 · Dec 7 — December 7, 2026
 
 ### New
 - [New] The Weapon Merchant now offers a Weapon draw: 500 Kafra Points for one, 4,500 for ten (was 5,000, 10% off). You only get tier-3 weapons your current job can use, unbound, straight to your bag. There is a Relic pity; see the odds table at the merchant for the exact odds and pity count.
@@ -3458,14 +3462,14 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Fix] 2nd-job-only weapons and gear (e.g. Sage/Priest books, Assassin katars, Monk knuckles, Bard whips) could not be equipped by anyone; they now work once you have that 2nd job.
 - [Fix] After re-picking your 2nd job, gear the new job can't use is unequipped and returned to your bag.
 
-## Beta 1.08 · Dec 7 — December 7, 2026
+## 1.08 · Dec 7 — December 7, 2026
 
 ### Balance
 - [Change] Hard: monster HP and damage lowered from ×2 to ×1.5 of Normal.
 - [Change] Hell: monster HP and damage lowered from ×4 to ×3 of Normal.
 - Drop rules, unlock conditions and per-run limits are unchanged.
 
-## Beta 1.07 · Dec 7 — December 7, 2026
+## 1.07 · Dec 7 — December 7, 2026
 
 ### Fixes
 - [Fix] The mounted specialization tree of Knight and of Crusader (the first of their three) was stuck: its top row only takes 2 points, but the second row needed 5, so it could never open. Now the next row opens once the top row is maxed, and each later row still needs 5 more points. Other talent trees are unchanged.
@@ -3474,7 +3478,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Change] Test account characters are now Base Lv 99 (all stat points unspent), and 2nd-job characters start at 2nd-job Job Lv 50 with 50 talent points to spend freely.
 - [Change] On the test account every stage is unlocked and marked as cleared, and Gearscore counts as high enough, so tier-3 options can be picked right away. Hell mode is not unlocked automatically.
 
-## Beta 1.06 · Dec 7 — December 7, 2026
+## 1.06 · Dec 7 — December 7, 2026
 
 ### Fixes
 - [Fix] Fixed a Beta 1.05 bug where defeated monsters dropped nothing at all: no EXP, Zeny, cards, equipment, pet eggs or gems, so skills couldn't level up during a run.
@@ -3488,7 +3492,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 ### Accounts
 - [New] The login screen has an "Enter the test account" button: one character for each of the 9 jobs, all on their 2nd job except Ninja and Gunslinger (Hard mode is available right away), plus 100,000 Kafra Points. The test account never saves progress: it resets every time you enter it or restart the game, and save codes and save files are off there.
 
-## Beta 1.05 · Dec 7 — December 7, 2026
+## 1.05 · Dec 7 — December 7, 2026
 
 ### Loot
 - [Change] Repeat drops of the same card or the same piece of equipment (weapons and armour) now get rarer within a run: the first one drops at the normal chance, then 50% of it after 1 copy has dropped, 25% after 2, and only 1% after 3 or more. This applies to every monster, bosses and MVPs included, whatever the quality. Drops you didn't pick up still count, and it resets every run.
@@ -3515,13 +3519,13 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 ### Town
 - [New] A new NPC in the Prontera fountain square, the "Card Recycler": turn cards you don't need into points (normal cards 1 point, mini-boss cards 2, MVP cards 10) and spend 100 points per draw for a random card straight into your album. Up to 20 draws a day (resets at 00:00 Taiwan time); if 50 draws in a row give no MVP card, the 50th is an MVP card. The odds table is on the Draw tab; tier-3 cards are half as likely as tier 1–2 cards of the same grade. Points are kept separately for each account.
 
-## Beta 1.04 · Dec 7 — December 7, 2026
+## 1.04 · Dec 7 — December 7, 2026
 
 ### Saves
 - [New] Save codes: a new "Saves" button at the top of the title screen and in Options. It turns everything saved on this device (every local account, character, item, gem, festival ball, Kafra preset and setting) into one code starting with DCS1:, so you can move your progress between PC, phone and tablet.
 - [New] Importing shows this device's save and the code's save side by side first; nothing changes until you press "Replace save". The old save is backed up automatically and "Undo last replace" brings it back. Broken or incomplete codes are refused without touching your save. You can't replace a save in the middle of a run.
 
-## Beta 1.03 · Dec 6 — December 6, 2026
+## 1.03 · Dec 6 — December 6, 2026
 
 ### Town
 - [New] A new NPC, "Ms008", stands on the left side of the Prontera square.
@@ -3544,7 +3548,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Balance] Ninja: Throw Kunai and Throw Shuriken ×1.3; Lightning Strike and Flaming Petals ×2.
 - [Balance] Fire Wall −25% damage, Sight −15%, Holy Smite −25%.
 
-## Beta 1.02 · Dec 5 — December 5, 2026
+## 1.02 · Dec 5 — December 5, 2026
 
 ### 2nd jobs
 - [Fix] After the job change, talents follow the 2nd job: it starts at Job Lv 1 and earns Job EXP (+1 talent point per level, up to 50); pick a specialization tree first. Your 1st-job 50/50 talents are kept.
@@ -3570,7 +3574,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [Balance] Fire Bolt, Cold Bolt and Lightning Bolt targets: up to 6 each, 18 in total.
 - [Change] The celebration letter now arrives after clearing Sunken Ship and contains only the +7 Relic weapon.
 
-## Beta 1.01 · Dec 4 — December 4, 2026
+## 1.01 · Dec 4 — December 4, 2026
 
 - [Change] x2 / x3 speed no longer lowers the loot multiplier.
 - [New] Offline local accounts: create several accounts, each with its own save; your account name is shown once you log in.
@@ -3588,7 +3592,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 - [New] MVP's Challenge: talk to MVP in the middle of the Prontera square. First, 45 seconds of Porings with elite Porings that drop 1 z chests; at the 1-minute mark every MVP and boss in the game appears at once, spread across the map, and they come for you. No time limit or difficulty, solo or in a party, with level-ups right away or saved up.
 - [New] If every boss falls, each player gets a Baphomet Card [Prize] from the Mail Carrier (one per account). The Challenge gives no loot and no character EXP.
 
-## Beta 0.9.1 — November 30, 2026
+## 0.9.1 — November 30, 2026
 
 ### Tier 3: Geffen
 - [Change] Tier 3 gear: fewer daggers, maces and one-handed swords (Gladius, Dirk, Flail, Rapier, Mace, Stiletto and Chain are gone). In their place, with the same odds: Two-Handed Sword, Tjungkuletti, Guisarme, Eagle Eyes, Glove and Gangster Mask.
@@ -3629,7 +3633,7 @@ Since Beta 0.2 every item starts with its tag: \`[New]\`, \`[Change]\`, \`[Impro
 ### Fixes
 - [Fix] Strong knockbacks no longer push monsters off the map or into walls.
 
-## Beta 0.9 — November 29, 2026
+## 0.9 — November 29, 2026
 
 Tier 3 is here: Geffen.
 
@@ -3667,7 +3671,7 @@ Tier 3 is here: Geffen.
 - [Fix] Festival: when White Lady falls, the countdown stops while the rare boss is decided (meteors were falling with no victory).
 - [Fix] Party loot: the loot of a run that is still going is no longer lost.
 
-## Beta 0.8.6 — November 27, 2026
+## 0.8.6 — November 27, 2026
 
 ### Stages
 - [New] Easy mode on every stage: monsters at half HP and half damage, with less loot (fewer epic and legendary items, no boss cards and half the regular monster card rate). Clearing it also unlocks the next stage.
@@ -3701,7 +3705,7 @@ Tier 3 is here: Geffen.
 - [Change] Shield Bash: no Deity; it deals +40% to the boss it targets.
 - [Change] Vending: throws a capsule every 0.5 s at bosses in its circle, even if they don't hit the machine.
 
-## Beta 0.8.5 — November 26, 2026
+## 0.8.5 — November 26, 2026
 
 ### Stats
 - [Change] STR, INT and DEX count in full towards ATK and MATK up to 50; past that, each point adds less and less.
@@ -3734,7 +3738,7 @@ Tier 3 is here: Geffen.
 - [Change] Merchant: Vending reworked. The machine pulls 40 monsters by default (its cards add +5 to +15) and keeps refilling with those that enter its circle. The burst hits in full up to a third of the circle and drops to 50% at the edge; with the Deity you can see its area. Capsules hit at 30% (25% on bosses).
 - [Change] Merchant and Thief: reworked Deities (60% and 30% bounces, Unhealed Wound and Greater Fan). Cart Termination gives +50% cart speed instead of +20% area.
 
-## Beta 0.8.4 — November 25, 2026
+## 0.8.4 — November 25, 2026
 
 ### Prontera
 - [New] Preset Kafra: 3 slots per character to save and load stats, talents, gear with cards, cosmetics, dye and pet all at once. When loading, it tells you anything that can no longer be equipped.
@@ -3757,7 +3761,7 @@ Tier 3 is here: Geffen.
 ### Stages
 - [Change] In a corner or against an edge, if most of the area where monsters spawn falls outside the map, they spawn where they fit: also behind you and, if needed, closer (up to 4 m).
 
-## Beta 0.8.3 — November 25, 2026
+## 0.8.3 — November 25, 2026
 
 ### General
 - [Fix] Resumed stage run: a save from before Beta 0.8.2 no longer brings a skill Deity in the Artifacts slot.
@@ -3770,7 +3774,7 @@ Tier 3 is here: Geffen.
 ### Stages
 - [Change] Payon Cave with fewer daggers: Sohee drops the Stiletto [4] and Poporing the Main Gauche.
 
-## Beta 0.8.2 — November 24, 2026
+## 0.8.2 — November 24, 2026
 
 ### General
 - [Change] Deity: they no longer come from chests. When you reach Lv 20 you pick the Deity of one of your skills (any you carry) and it goes up a rank every 10 levels (Lv 30, 40, 50…), with no cap. It has its own slot in the item list, locked until Lv 20. With “Auto skills” the choice isn’t skipped: the slot shows “!” and you pick it when you press it. Nothing changes in the Endless Tower.
@@ -3826,7 +3830,7 @@ Tier 3 is here: Geffen.
 - [Change] Vending: 25% more damage, stays for 3.5 s instead of 2 and its cooldown drops from 16 to 13 s. The final burst reaches the circle you see, which is 15% bigger and grows with area.
 - [Change] Enlarge Weight Limit: when it triggers it heals 20% of your max HP and only slows you by 25% (was 80%).
 
-## Beta 0.8.1 — November 23, 2026
+## 0.8.1 — November 23, 2026
 
 ### General
 - [Change] In every stage, all monsters have 5% less HP, bosses and MVPs included. The Endless Tower is unchanged.
@@ -3838,7 +3842,7 @@ Tier 3 is here: Geffen.
 - [Change] Mini boss and MVP cards give the same as before Beta 0.8 again: they no longer go down with the tier.
 - [Improvement] Equipment: a «Remove cards» button takes every card out of a piece at once; they go back to the album. In the card socket window, «Remove all» does the same.
 
-## Beta 0.8 — November 23, 2026
+## 0.8 — November 23, 2026
 
 Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than their 1st job, and elemental damage and card tiers arrive.
 
@@ -3951,14 +3955,14 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] Group loot: sharing out what a group earned got stuck on empty Endless Tower runs and many earned items did not arrive. It is shared out properly now.
 - [Fix] Lantern Festival: the moon bell is no longer hidden when it lands in the lake, and the Stone Shooter's fireball flies 35% slower.
 
-## Beta 0.7.8 — November 20, 2026
+## 0.7.8 — November 20, 2026
 
 ### Characters
 - [New] Character select: «Rename» button to change a name whenever you want (the old name becomes free for others).
 - [New] Character select: «Move» button to move a character to another slot (if the slot is taken, the two swap places). With a mouse you can also drag it; with a gamepad, the D-pad picks the slot, A drops it and B cancels.
 - [New] Character select: «Sort» button to order them by class (each 1st job before its 2nd jobs) and, within each class, from highest to lowest level.
 
-## Beta 0.7.7 — November 20, 2026
+## 0.7.7 — November 20, 2026
 
 ### Prontera
 - [New] Plaza chat: Shift+click one of your items or a card (inventory, shop, trade...) to link it in your message; anyone can open its details. Up to 3 per message. On mobile, «To chat» button in the item's details.
@@ -3978,7 +3982,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Change] Each ball has its own odds: Festival ball, 28% cosmetic, 71% gear (rare 60% / epic 40%) and 1% card; White Lady ball, 35% cosmetic, 63% gear (epic 80% / legendary 20%) and 2% card; Evil Snake Lord ball, 60% cosmetic, 38% legendary gear and 2% card.
 - [Change] The Festival collection only counts cosmetics; cards still show up in pulls.
 
-## Beta 0.7.6 — November 19, 2026
+## 0.7.6 — November 19, 2026
 
 ### Lantern Festival
 - [Change] Evil Snake Lord shows up in more Festival runs: 16% (was 12.5%). With incense, still 50%.
@@ -4017,13 +4021,13 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] The channel list no longer goes off screen on large monitors.
 - [Fix] Stylist: if you already cleared floor 50 of the Endless Tower, the Blood Savage dye unlocks when you open it, without having to visit the Tower Guardian first.
 
-## Beta 0.7.4 — November 18, 2026
+## 0.7.4 — November 18, 2026
 
 ### Trading and friends
 - [Change] Affinity: playing together in a party until the MVP falls is enough; you no longer both need to hit it.
 - [Fix] Affinity with your friends now also goes up when you play the Festival in a party (before, only the other stages counted).
 
-## Beta 0.7.3 — November 17, 2026
+## 0.7.3 — November 17, 2026
 
 ### Lantern Festival
 - [Change] Evil Snake Lord shows up in more Festival runs: 12.5% (was 7.5%). With incense, 50%.
@@ -4065,7 +4069,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] Phone and tablet: when you come back from minimizing the game or from split screen, the screen fits its size again. Before, it could keep the old size and part of the screen didn't respond to touch.
 - [Fix] Controller: trading (B cancels it), the profile portrait, News, the legal notice and the security questions now work with it; before, it moved the window behind them. In a run, Y opens your saved Level-ups. In windows with nothing to press (Pet Keeper, Chronicler…), ↑/↓ scrolls the list.
 
-## Beta 0.7.2 — November 16, 2026
+## 0.7.2 — November 16, 2026
 
 ### Lantern Festival
 - [Change] More health in the Festival: monsters start the same but gain health sooner and end with ×2.5 more; bosses have ×1.75 health, and White Lady and Evil Snake Lord ×1.25.
@@ -4073,7 +4077,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] Legendaries from the Festival gacha come with their «+% damage» to a skill, like every other legendary. The ones you already have get it too (a Mail Carrier letter lets you know).
 - [Fix] If a Festival run takes longer than usual (pauses, game in the background), the balls from the bosses you kill near the end now count when it ends. Before, it only kept the ones up to its last update to the server.
 
-## Beta 0.7.1 — November 15, 2026
+## 0.7.1 — November 15, 2026
 
 ### Lantern Festival
 - [Fix] In a party, everyone claims their own balls at the end of the run, as in solo. Before, the claim failed and the balls ended up in a Mail Carrier letter that arrived empty.
@@ -4087,7 +4091,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Improvement] In a party, what you type in the chat also shows up in a bubble above whoever says it.
 - [Fix] The Level-ups button can be tapped (phone and tablet) and clicked; before, it only answered to the B key.
 
-## Beta 0.7 — November 15, 2026
+## 0.7 — November 15, 2026
 
 ### Loot
 - [Change] Loot: what a monster drops falls on the ground again as the piece, with its quality, or the card, and you pick it up by getting close from much farther away (250% more radius) without the run pausing; it tells you what it is when you pick it up. What you do not pick up is still yours. Nothing goes through the Mail Carrier anymore: if a run cannot be claimed when it ends, its loot goes into your account when you come back in and «Your last run» shows it. In a group, everyone picks up their own and it is shared out at the end as always.
@@ -4151,20 +4155,20 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 ### Runs
 - [New] Saved-up level-ups: before heading to a stage (the Lantern Festival too) you choose whether to level up «Right away», as usual, or «Save up». When saving up, levels and chests do not pause the run: they are stored and the «Level-ups» button (B key) shows how many you have. Press it to pick them all in a row, chests first and then levels, and it does not close until the last one. Chests are paid when you pick them up and the level-up heal happens right away. In a party the leader chooses and is the one who opens the level-ups, for everyone at once; if they leave, the next leader opens them. Stories and the Endless Tower still level up one level at a time.
 
-## Beta 0.6.10 — November 15, 2026
+## 0.6.10 — November 15, 2026
 
 - [Fix] If the connection drops at the end of a run and it cannot be claimed, the game keeps what it had and sends it again when the connection comes back: if the Mailman had already sent the run, what was missing (for example, the MVP «?») arrives in another letter. A boss «?» is reported right away.
 - [Fix] Runs with lots of pauses (for example, choosing cards when leveling up) no longer arrive through the Mailman while you are still playing them: they used to be sent halfway, and what dropped afterwards, like the MVP «?», did not count.
 - [Change] Thief and Rogue can equip every bow and crossbow (Composite Bow, Hunter Bow, Cross Bow, Ballista, Orc Archer Bow…), not just the Bow and the Great Bow. Assassin still cannot use bows.
 - [Fix] In a party, a pet egg no longer drops when everyone in the party already has that pet (nobody could take it and the loot said "nobody"). If someone does not have it, it still drops and goes to those who do not have it, as before.
 
-## Beta 0.6.9 — November 14, 2026
+## 0.6.9 — November 14, 2026
 
 ### Fixes
 - [Fix] When a «?» drops, the game tells the server within a few seconds instead of at the next run update: if the run cannot be claimed at the end (busy server or no connection), that item already counts for what arrives through the Mailman. Runs the game could not claim reach the Mailman sooner.
 - [Fix] If your account shows up empty when you log in because the server did not answer in time, the game now asks for it again every few seconds on its own, and reloading the page fetches it from the server (before, you had to use another address).
 
-## Beta 0.6.8 — November 14, 2026
+## 0.6.8 — November 14, 2026
 
 ### Pets
 - [New] Your pet comments on the run when you play solo: it greets you at the start with its RO sound and an emote, worries when your HP runs low, cheers you on during good streaks and is sad if you fall. At most one line every half minute, so it never gets in the way. In a party it stays quiet.
@@ -4200,7 +4204,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] Generic controllers on Windows (not Xbox, PlayStation or Switch): we have worked on the reports of the camera zooming in on its own, lists scrolling down on their own and L2/R2 zooming and acting as Select/Start at the same time. An axis that isn't at 0 at rest is no longer read, and if L2 and R2 also move an axis, pressing them now counts as LT/RT and that axis is no longer read. If you have one of these controllers, please try it and let us know whether it's fixed. New in Options › Controls: «Use controller», to turn it off without unplugging it.
 - [Fix] While a Willow, an Elder Willow or a Poporing plays its death animation, the monsters and ground loot behind it no longer disappear.
 - [Fix] Party: if the run ends while a Need / Greed roll is still open, the item, card or egg goes into the loot of whoever wins the roll (before, they got nothing).
-## Beta 0.6.7 — November 13, 2026
+## 0.6.7 — November 13, 2026
 
 ### Gear and cards
 - [Change] Legendaries: the skill damage bonus is for a 1st job skill up to tier 2, and for a 1st or 2nd job skill from tier 3. Pieces only a 2nd job can use (like the Assassin's Katar of Raging Blaze) boost a skill of its 1st job: until now they dropped with no skill bonus. Tier 1 or 2 pieces you already had with a 2nd job skill now upgrade a 1st job skill, with the same percentage.
@@ -4224,7 +4228,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] On some iPhones and iPads, the page fully reloaded after every run before going back to Prontera, as if you had been logged out. It no longer reloads.
 - [Fix] With the server full, finishing an Endless Tower run on iPhone or iPad could put you in the entry queue as if you had just arrived. Now whoever is playing keeps their place.
 
-## Beta 0.6.6 — November 13, 2026
+## 0.6.6 — November 13, 2026
 
 ### Balance
 - [Change] Difficulty: playing solo, the sliders go further (more enemies, more HP, more damage, more speed and more events) and loot goes up to ×2.5 with everything maxed. In a party it stays up to ×2.
@@ -4262,7 +4266,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 - [Fix] With a legendary that has no skill bonus in your inventory (almost always Eddga's Katar of Raging Blaze), the loot from your next runs could fail to reach your account. The game no longer re-rolls the affixes of those pieces when it loads.
 - [Change] Legendaries: the skill damage bonus is for a 1st job skill up to tier 2, and for a 1st or 2nd job skill from tier 3. Pieces only a 2nd job can use (like the Assassin's Katar of Raging Blaze) boost a skill of its 1st job: until now they dropped with no skill bonus. The ones you already have stay as they are.
 
-## Beta 0.6.5 — November 12, 2026
+## 0.6.5 — November 12, 2026
 
 ### Party
 - [Fix] If the leader loses connection and the run passes to another party member, when they come back they no longer keep their own monsters and their own EXP: they now see the new leader's, with the same level and EXP as everyone else. Before, each player could level up at their own pace and the run stopped many more times to pick a card.
@@ -4277,12 +4281,12 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 ### Accounts
 - [Fix] As a guest, Leave on the character select no longer loses your characters: it goes back to the title screen and they are still there when you press Play. To play them from anywhere else, use Create account.
 
-## Beta 0.6.4 — November 11, 2026
+## 0.6.4 — November 11, 2026
 
 ### Balance
 - [Change] Party: the same cards and pet eggs drop as when playing solo. Since more monsters spawn in a party, almost four times as many used to drop with 3 players. Elites and bosses are unchanged.
 
-## Beta 0.6.3 — November 11, 2026
+## 0.6.3 — November 11, 2026
 
 ### Language
 - [New] Brazilian Portuguese (Português (BR)) in Options › Language and in the title screen selector, based on the translation by alıson, from the community: game texts, the Librarian and bRO names for skills, monsters and items. If your browser is set to Portuguese, the game starts in it. News is shown in English.
@@ -4303,7 +4307,7 @@ Class balance patch: almost every skill changes, 2nd jobs hit 25% harder than th
 ### Endless Tower
 - [Fix] At x2 or x4, the time spent picking a card or Deity also counted as sped up, and the server could void the run for going too fast, with a message saying the connection had dropped. The tower now runs at x1 while you pick, and if the server voids a run the end screen says so.
 
-## Beta 0.6.2 — November 11, 2026
+## 0.6.2 — November 11, 2026
 
 Fixes for party runs when the leader leaves, and for the message when signing in with a short password.
 
@@ -4314,14 +4318,14 @@ Fixes for party runs when the leader leaves, and for the message when signing in
 - [Fix] Party runs: if the leader left mid-run, whoever took over dropped normal-monster gear again as if starting fresh, and the party could end up with more than the run allows. Whoever picked them up could get banned without cheating. The new leader now keeps the party's count.
 - [Fix] Party runs: if the leader left after a boss had appeared, whoever took over spawned the bosses that had already come and died again, and whoever picked up the extra boss gear could get banned without cheating. The new leader now knows which bosses have already appeared.
 
-## Beta 0.6.1 — November 11, 2026
+## 0.6.1 — November 11, 2026
 
 A fix for the square being left half-loaded after an update.
 
 ### Prontera
 - [Fix] After an update, some players were missing NPCs in the square (the Tower Guardian) and some clicks didn't work, such as opening the character sheet, for a few hours. The game now always asks for the sprite list of its own version, and if one is missing, the other NPCs still show up.
 
-## Beta 0.6 — November 11, 2026
+## 0.6 — November 11, 2026
 
 The square is split into several named lobbies, the Postman brings in-game mail, x2 and x4 speed on tower floors you already cleared, stories you can skip and lots of fixes.
 
@@ -4372,7 +4376,7 @@ The square is split into several named lobbies, the Postman brings in-game mail,
 - [Improvement] Zeny Rain, the Archer's arrow rain, Sand Attack and the Acolyte's light columns (Holy Light, Divine Judgment…) now follow the effects quality in Options: on medium they drop half the coins, arrows, grains and sparks, and a quarter on low, without trails; on mobile, half. They hit the same.
 - [Improvement] Going back to Prontera after a run needs much less memory at once: the square's map is no longer reloaded in full all at once, it is prepared bit by bit behind the loading screen, and the other players show up right after. Downloading your stages' maps while you are in the square no longer takes up the game's memory.
 
-## Beta 0.5.4 — November 10, 2026
+## 0.5.4 — November 10, 2026
 
 Endless Tower scores fixed and Traditional Chinese reviewed.
 
@@ -4384,7 +4388,7 @@ Endless Tower scores fixed and Traditional Chinese reviewed.
 
 - [Fix] In runs that reached the highest floors, the ladder kept only about half of the score. It now counts in full, and the runs that came up short have their real score back.
 
-## Beta 0.5.3 — November 9, 2026
+## 0.5.3 — November 9, 2026
 
 A new, more powerful server, a square for many more players with a queue to get in when it's full, and fixes for when the server was overloaded.
 
@@ -4413,7 +4417,7 @@ A new, more powerful server, a square for many more players with a queue to get 
 - [Fix] In party runs, picking up lots of gems at once or playing with a huge number of monsters on screen could drop your connection to the party ("Connection lost"). Pickups are now sent together and the server no longer cuts the connection for it.
 - [Fix] An Endless Tower run that got cut off right at the end (a connection drop or the server being overloaded) could end up not counting: no floors and no tower points. The game now keeps the server updated on how the run is going and keeps trying to send the ending for a while longer. Runs from November 8 and 9 that ended up like that get back the floors that fit in the time they were played and their tower points.
 
-## Beta 0.5.2 — November 9, 2026
+## 0.5.2 — November 9, 2026
 
 The game in Traditional Chinese, a tabbed chat, a bigger square and Endless Tower adjustments.
 
@@ -4437,7 +4441,7 @@ The game in Traditional Chinese, a tabbed chat, a bigger square and Endless Towe
 
 - [Fix] An Endless Tower run that you rejoined after a connection drop or an update could be voided for no reason. It now keeps counting.
 
-## Beta 0.5.1 — November 8, 2026
+## 0.5.1 — November 8, 2026
 
 Piercing gets stronger, the Endless Tower loads your account's gear and cards, and several fixes.
 
@@ -4461,7 +4465,7 @@ Piercing gets stronger, the Endless Tower loads your account's gear and cards, a
 - [Fix] Some hits (like the charged weapon's lightning) could kill a monster again while it was already dying: a boss dropped two pieces, its EXP counted twice and in the Endless Tower the monster scored double. Each monster now counts only once when it dies.
 - [Fix] In browsers with anti-tracking protection (such as Helium or Brave), player characters could show stray coloured pixels while monsters and NPCs looked fine. Character colours are now read straight from their images, without going through the canvas those browsers alter.
 
-## Beta 0.5 — November 8, 2026
+## 0.5 — November 8, 2026
 
 The Endless Tower arrives, along with the Librarian and the game wiki, lots of melee balance and more optimization for mobile.
 
@@ -4537,7 +4541,7 @@ The Endless Tower arrives, along with the Librarian and the game wiki, lots of m
 - [Improvement] In party runs, the leader sends much less monster data: on the other players’ screens monsters keep walking on their own between messages, and the leader only resends them when they need correcting. With lots of monsters at once, about four times less data is sent.
 - [Fix] When you went back to the square and started another run, the square and the previous runs stayed in memory, each scene adding up. Now they are released when you leave them. On mobile, especially iPhone, the second run of a session started with much less free memory than the first.
 
-## Beta 0.4.2 — November 6, 2026
+## 0.4.2 — November 6, 2026
 
 Bosses no longer hurt on contact, tweaks to the Thief, Swordsman and Merchant, and smaller boss bars on mobile.
 
@@ -4561,7 +4565,7 @@ Bosses no longer hurt on contact, tweaks to the Thief, Swordsman and Merchant, a
 
 - [Improvement] When you enter the square, the other players and their pets load a few at a time, nearest first, instead of all at once. On mobile this spreads out the memory needed to enter a crowded square; the players furthest away take a moment longer to show up.
 
-## Beta 0.4.1 — November 6, 2026
+## 0.4.1 — November 6, 2026
 
 A patch for iPhone and party runs.
 
@@ -4570,7 +4574,7 @@ A patch for iPhone and party runs.
 - [Improvement] Lighter character panel: cards and pets load when you open their tab instead of when the panel opens, and only the pets you own get a portrait. It uses less memory on mobile, especially in a crowded square.
 - [Improvement] Party runs: the leader only sends the monsters that changed and goes over the full list bit by bit, instead of sending all of it every 3 seconds. With lots of monsters, the messages between players are much smaller.
 
-## Beta 0.4 — November 6, 2026
+## 0.4 — November 6, 2026
 
 Much less memory on mobile to stop the crashes on iPhone, /sit in the square and fair play for everyone.
 
@@ -4600,7 +4604,7 @@ Much less memory on mobile to stop the crashes on iPhone, /sit in the square and
 - [Improvement] Mage infusions are much lighter to draw (they look the same): with several projectiles at once, the game no longer drags on mobile.
 - [Fix] Pets no longer keep running in place when you stop: they come up next to you and stand still.
 
-## Beta 0.3 — November 5, 2026
+## 0.3 — November 5, 2026
 
 Friends list, a stylist in the square, gamepad support, security questions for your account and a much smoother experience on mobile, especially on iPhone.
 
@@ -4713,7 +4717,7 @@ Friends list, a stylist in the square, gamepad support, security questions for y
 - [Change] The icon of the game installed as an app is now the golden «RO» from the logo instead of the Poring. If
   you already have it installed, your phone or PC updates it by itself after a while (on iPhone, when you add it again).
 
-## Beta 0.2.1 — November 4, 2026
+## 0.2.1 — November 4, 2026
 
 Whispers, an HP bar under your character, RO-style damage numbers and clearer character creation.
 
@@ -4740,7 +4744,7 @@ Whispers, an HP bar under your character, RO-style damage numbers and clearer ch
   the timer, and on character select and creation, off to the side.
 - [Improvement] When creating a character, each stat explains what it does: hover it, or tap it on mobile.
 
-## Beta 0.2 — November 3, 2026
+## 0.2 — November 3, 2026
 
 Two new stages, a revamped Prontera, new bosses and a bonus of its own on every item.
 
@@ -4828,7 +4832,7 @@ Two new stages, a revamped Prontera, new bosses and a bonus of its own on every 
 - [Fix] In the report window, the circle of each reason is now aligned with its text.
 - [Fix] The loading bar on the Play button keeps up with the percentage (at 9x% it used to be barely past halfway).
 
-## Beta 0.1 — November 3, 2026
+## 0.1 — November 3, 2026
 
 The first public beta: a survivors game in the world of Ragnarok Online that you play for free in your browser.
 
@@ -4873,9 +4877,9 @@ The first public beta: a survivors game in the world of Ragnarok Online that you
 
 CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會顯示在遊戲中（「最新消息」按鈕，每次發布一個分頁）。
 與西班牙文、英文檔案的段落相同：「未發布」是下一個區塊的草稿，玩家看不到；區塊上線時改名為版本與日期
-（\`## Beta 0.2 — 2026 年 11 月 20 日\`）。每個項目以標籤開頭：\`[新增]\`、\`[調整]\`、\`[改善]\` 或 \`[修正]\`（顯示為彩色標籤）。
+（\`## 0.2 — 2026 年 11 月 20 日\`）。每個項目以標籤開頭：\`[新增]\`、\`[調整]\`、\`[改善]\` 或 \`[修正]\`（顯示為彩色標籤）。
 
-## Beta 1.23 · 12/16 — 2026 年 12 月 16 日
+## 1.23 · 12/16 — 2026 年 12 月 16 日
 
 ### 修正
 - [修正] 刺客偽裝與盜賊隱匿現在共用同一個隱形時間，以較長的一方為準：攻擊與重新施放不會令你現身，也不會縮短隱形時間。現身時的效果（偽裝爆擊、隱匿的伏擊與飛刀扇）每招只結算一次，連續重施不會重複觸發，也不會遺漏。
@@ -4897,10 +4901,12 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 專精毒系的刺客，毒性感染會把毒傳給 3.5 公尺內的 2 名敵人。
 - [修正] 賢者的自動念咒魔法箭現在不管有沒有帶著技能，都會隨魔攻提升（以前帶著技能反而吃不到魔攻）；基礎傷害由 24 調為 12。小頭目與 MVP 受到自動念咒魔法箭的傷害降至 40%、火元素領域降至 65%。
 - [調整] 標題畫面不再顯示 BETA 標籤。
+- [修正] 修復了遊戲無法載入的問題：三件螞蟻地獄成就外觀的圖示缺失，令遊戲在載入時中斷；圖示已補回，載入流程亦改為單一圖示失敗時不會再令整個遊戲無法進入。
+- [調整] 最新消息的版本標題不再顯示 Beta 字樣，只顯示版本編號。
 
 
 
-## Beta 1.22 · 12/14 — 2026 年 12 月 14 日
+## 1.22 · 12/14 — 2026 年 12 月 14 日
 
 ### 新增
 - [新增] 珠寶店製作新增二轉技能寶石：紅寶石與黃寶石現在也可以選二轉技能（製作時會同時列出一轉與二轉技能）。跆拳少年、忍者與神槍手的一轉技能寶石也一併補齊。
@@ -4917,7 +4923,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [改善] 弓箭手：箭雨總輪數上限提高至 10 輪（等級、卡片、天賦與無盡之塔強化合計）。
 - [改善] 事蹟記錄者：放逐強化新增 2 級，買滿後每局可使用 4 次（以前最多 2 次）。
 
-## Beta 1.21 · 12/14 — 2026 年 12 月 14 日
+## 1.21 · 12/14 — 2026 年 12 月 14 日
 
 ### 新增
 - [新增] 螞蟻地獄蟻后三階段：蟻后血量降至 66% 時會產卵，蟻卵不及時打破會孵化成白蟻，之後她也會繼續產卵；血量降至 33% 時變成幻影造型，攻擊與移動變快，出招也更頻密，女王衝鋒在這個階段才會使出。
@@ -4932,7 +4938,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 修正
 - [修正] 吉芬原野：移除了起點以東東北小路兩旁的兩塊岩石，以及旁邊擋路的隱形格子。那是已不存在的閘門殘骸。
 
-## Beta 1.20 · 12/13 — 2026 年 12 月 13 日
+## 1.20 · 12/13 — 2026 年 12 月 13 日
 
 ### 新增
 - [新增] 黑暗之王卡片：可鑲嵌於鞋子，受到傷害時有 10% 機率自動施放隕石術 Lv 5，命中的隕石有機率暈眩怪物。可由黑暗之王掉落。
@@ -4945,21 +4951,21 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 修正
 - [修正] 聖物★／傳說★：技能詞條現在也可能落在該局帶著的二轉技能上。以前只算一轉技能，只帶二轉技能的角色，以及拳刃、書、拳套、樂器、鞭子的★一定是普通攻擊；已有的聖物／傳說不變。
 
-## Beta 1.19 · 12/12 — 2026 年 12 月 12 日
+## 1.19 · 12/12 — 2026 年 12 月 12 日
 
 ### 修正
 - [修正] 聖物★／傳說★：如果掉落的裝備不是玩家職業能用的，技能詞條會改為從能用這件裝備的職業技能中隨機抽取（也可能抽到普通攻擊詞條），不再一律變成普通攻擊，留給其他角色用時★仍然有用；已有的聖物／傳說不變。
 - [修正] 狂擊：命中時旁邊不再出現半透明白色方塊。
 - [修正] 盾牌外觀：石製圓盾、刺針盾牌改用圓盾外觀，聖耀之盾、巴基力亞鋼盾改用鏡盾外觀，不再全部顯示為鐵盾。
 
-## Beta 1.18 · 12/11 — 2026 年 12 月 11 日
+## 1.18 · 12/11 — 2026 年 12 月 11 日
 
 ### 修正
 - [修正] 聖物★／傳說★：技能詞條只會從玩家那一局帶著的主動技能中抽取，抽不到時改為普通攻擊詞條，不會再抽到沒帶的技能變死詞條。
 - [修正] 聖物★／傳說★：局外派發（扭蛋、商店推薦、郵件、局尾結算、重新鑄造）以角色裝備著的技能為抽取範圍；已有的聖物／傳說不變。
 - [修正] 裝備★：厚刃劍、戰鬥短劍、狂暴颶風斧補回★——厚刃劍增加護甲，戰鬥短劍減少受到的傷害，狂暴颶風斧減少受到的傷害並擴大範圍；已有武器即時生效。
 
-## Beta 1.17 · 12/10 — 2026 年 12 月 10 日
+## 1.17 · 12/10 — 2026 年 12 月 10 日
 
 ### 修正
 - [修正] 第三階續玩：中斷後繼續遊戲時，薩滿圖騰與薩滿施法者不會再一次過全部出現；已經出現的圖騰與施法者會保留，之後按分鐘正常出現。
@@ -4970,46 +4976,46 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 儲存保護：舊的角色資料不會再覆蓋較新的改動。
 - [修正] 窄手機：升級卡片的寬度已對齊，不會再輕微超出。
 
-## Beta 1.16 · 12/10 — 2026 年 12 月 10 日
+## 1.16 · 12/10 — 2026 年 12 月 10 日
 
 ### 改善
 - [改善] 卡片回收員：卡冊裡的卡片現在全部可以選取回收。點一下卡片可以選取 1 張，再點一下取消；也可以用 ＋ － 或直接輸入數量調整。回收的點數改為卡普拉點數，舊的回收點數會按 1:1 自動轉入卡普拉點數，抽卡的價錢不變（1 次 100 點、10 次 1,000 點）。巴風特卡片與獎勵卡仍然不能回收。
 - [調整] 「008的牽手」自動掛機：會優先攻擊薩滿圖騰、薩滿施法者、哥布靈旗幟和蟻卵；沒有怪物可以攻擊玩家時，角色會原地停留，不會再亂走。
 - [修正] 普隆德拉城：如果角色已經通過普隆德拉城，但因為中途離開而未選擇二轉職業，進入廣場時會再問一次，可以直接選擇。本身沒有二轉職業的角色（忍者、神槍手）不會再問。
 
-## Beta 1.15 · 12/9 — 2026 年 12 月 9 日
+## 1.15 · 12/9 — 2026 年 12 月 9 日
 
 ### 修正
 - [修正] 「008的牽手」自動掛機會避開頭目和怪物的地面預警（圓圈、扇形、直線、圓環）、時間到之後的流星雨和墨水筆劃，也會應付特殊機制：月夜花的月之鐘會走到鐘底下；封印之鐘會先追打九尾貓，鐘打開後再走到鐘底下；燈籠節的墨水封印、洗去墨水、收窄的畫框和跟隨乾淨筆跡也會照做。
 - [調整] 自動掛機走位改善：會繞著怪物群移動、往空位走，不會走進角落或牆邊；生命值低於一半時不再撿東西，專心保命。
 - [改善] 遊戲內的中文文字（商店、自動掛機、存檔碼、珠寶商、扭蛋、信件、提示等）統一改為書面語。
 
-## Beta 1.14 · 12/9 — 2026 年 12 月 9 日
+## 1.14 · 12/9 — 2026 年 12 月 9 日
 
 ### 調整
 - [調整] 「008的牽手」自動掛機不再只限第3階：所有這個角色已經通關（擊敗過 MVP）的一般關卡都可以掛機，包括第1、2階、螞蟻地獄和燈籠節。劇情關卡、MVP的挑戰、無盡塔和組隊不能掛機。第1、2階同樣可以選擇難度和 5 條滑桿（沒有第3階的 4 個方格）。
 
-## Beta 1.13 · 12/9 — 2026 年 12 月 9 日
+## 1.13 · 12/9 — 2026 年 12 月 9 日
 
 ### 調整
 - [調整] 「自動寶箱」的選擇次序改為：專注 ＞ 品質最高 ＞ 等級最高（同一件道具已疊加的次數），全部相同時選最左邊的卡。「自動技能」維持：專注 ＞ +目標／+投射物 ＞ 等級最高 ＞ 品質最高。
 - [新增] 廣場的「008的賞賜」變成卡普拉點數商店：「008的祈禱」（1000 點，綁定角色，冒險中倒下時原地滿血復活一次，每局最多 1 個）、「008的牽手」（自動掛機，只限第3階關卡，選好難度、5 條滑桿和 4 個方格後自動走位、自動技能、自動寶箱、自動神祇，一場接一場打，每場 1000 點，隨時可以按「取消掛機」）、「008的秘密」（10000 點）。
 - [新增] 「撿取」篩走的一般怪裝備會按礦石商人收購價的 8 折自動換成卡普拉點數，局完結算時入帳，結算畫面會顯示換了多少。
 
-## Beta 1.12 · 12/9 — 2026 年 12 月 9 日
+## 1.12 · 12/9 — 2026 年 12 月 9 日
 
 ### 新功能
 - [新增] 選項 → 遊戲新增「自動選擇神祇」（預設關閉）。開啟後，只要局內已開啟「自動技能」，升到 Lv 20 時不再跳出神祇選擇，會自動選擇技能等級最高的技能（同等級時選最早學到的），畫面右側會顯示選了哪個技能。神祇還沒選（「!」格）時再開啟「自動技能」或這個選項，或讀取中斷的遠征，也會立刻自動選擇。關閉此選項或沒開「自動技能」時，跟以前一樣手動選擇。
 - [調整] 「自動技能」與「自動寶箱」不再隨機選擇，改為依優先次序：專注 ＞ +目標／+投射物 ＞ 等級最高 ＞ 品質最高，全部相同時選最左邊的卡。技能卡的等級是該技能本局目前的等級（新技能算 0）；寶箱的等級是同一件道具已疊加的次數。寶箱道具沒有 +目標／投射物，所以直接比較等級與品質。
 - [調整] 普隆德拉廣場：「MVP的挑戰」NPC 改名為「008的追求者」，並移到塔之守護者左邊；「Ms008」改名為「008的賞賜」，對話改為「商店即將推出」。
 
-## Beta 1.11 · 12/8 — 2026 年 12 月 8 日
+## 1.11 · 12/8 — 2026 年 12 月 8 日
 
 ### 調整
 - [調整] 第三階（吉芬原野、哥布靈營地、哥布靈王座）的聖物：必須勾選全部 4 個第三階選項才會掉落聖物，未勾滿不會掉落。全部勾選時基本機率不變（小怪 5%、迷你頭目 10%、MVP 50%）。
 - [調整] 尋寶率對聖物的加成提高：聖物機率 ×(1 + 4 × 尋寶率 ÷ (1 + 尋寶率))，最高 95%。每局最多 4 件聖物的上限不變。
 
-## Beta 1.10 · 12/8 — 2026 年 12 月 8 日
+## 1.10 · 12/8 — 2026 年 12 月 8 日
 
 ### 新功能
 - [新增] 新關卡「螞蟻地獄」（夢羅克沙漠地底，Lv 30–33，GS 230）：位於斐揚洞穴之後、吉芬原野之前，擊敗斐揚洞穴的 MVP 即可解鎖（吉芬原野的解鎖條件不變）。怪物有白蟻、工蟻、兵蟻、黑蟻和會孵化的蟻卵，迷你頭目基爾瑟、狂暴蟻后，MVP 蟻后；附 6 張新卡片和新掉落（例如頭冠、防禦戒指、妖精長耳朵飾）。
@@ -5021,7 +5027,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 鐵鎚犬妖頭目和狼牙棒犬妖頭目掉落的卡片對調了，現在各自掉落和外觀相符的卡片。
 - [修正] 傳說／聖物裝備的技能詞條，之前弓手系拿匕首、槍手拿盾時，可能抽到其他職業的技能（對自己無效）；現在只會抽到自己職業線的技能，否則改為「普通攻擊傷害」詞條。已有的裝備不變。
 
-## Beta 1.09 · 12/7 — 2026 年 12 月 7 日
+## 1.09 · 12/7 — 2026 年 12 月 7 日
 
 ### 新功能
 - [新增] 武器商人新增「武器抽獎」：單抽 500 卡普拉點數，十抽 4,500 點（原價 5,000，9折）。只會抽到目前角色職業能用的第3階武器，不綁定，直接放進背包。設有聖物保底，機率與保底次數以武器商人的機率表為準。
@@ -5032,14 +5038,14 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 二轉專用的武器與裝備（例如賢者／祭司的書、刺客拳刃、武僧拳套、詩人鞭）之前任何角色都無法裝備，現在二轉後可以正常裝備。
 - [修正] 重新選擇二轉後，新職業不能用的裝備會自動卸下放回背包。
 
-## Beta 1.08 · 12/7 — 2026 年 12 月 7 日
+## 1.08 · 12/7 — 2026 年 12 月 7 日
 
 ### 平衡
 - [調整] 困難：怪物血量、傷害由普通的 ×2 改為 ×1.5。
 - [調整] 地獄：怪物血量、傷害由普通的 ×4 改為 ×3。
 - 掉落規則、解鎖條件與每局上限都不變。
 
-## Beta 1.07 · 12/7 — 2026 年 12 月 7 日
+## 1.07 · 12/7 — 2026 年 12 月 7 日
 
 ### 修正
 - [修正] 騎士「騎兵」與十字軍「神聖騎兵」專精天賦樹卡住的問題：最上面一排只有 2 點可投，原本第二排要 5 點才開，所以永遠開不了。現在最上面一排全部點滿就會開下一排，之後每排照樣多 5 點。其他天賦樹不受影響。
@@ -5048,7 +5054,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 測試帳號的角色改為 Base Lv 99（屬性點數全部未分配），二轉角色的二轉 Job Lv 50，50 點天賦點數可以自由分配。
 - [調整] 測試帳號所有關卡都已解鎖並標示為已通關，Gearscore 一律當作 9999，可以直接選第 3 階選項。地獄模式不會自動解鎖。
 
-## Beta 1.06 · 12/7 — 2026 年 12 月 7 日
+## 1.06 · 12/7 — 2026 年 12 月 7 日
 
 ### 修正
 - [修正] 修正 Beta 1.05 造成打倒怪物後什麼都不掉的問題：經驗值、金幣（Zeny）、卡片、裝備、寵物蛋、寶石都不會出現，局內也因此無法升級技能。
@@ -5062,7 +5068,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 帳號
 - [新增] 登入畫面新增「進入測試帳號」：9 個職業各一個角色，除了忍者與神槍手以外都已二轉（可以直接選困難模式），並有 100,000 卡普拉點數。測試帳號不會儲存任何進度，每次進入或重新開啟遊戲都會重設；也不能使用存檔碼或存檔檔案。
 
-## Beta 1.05 · 12/7 — 2026 年 12 月 7 日
+## 1.05 · 12/7 — 2026 年 12 月 7 日
 
 ### 掉落
 - [調整] 同一局內，同一張卡片或同一件裝備（武器、防具）重複掉落的機率會遞減：第 1 次照原本機率，已掉 1 次後為原本的 50%，已掉 2 次後 25%，已掉 3 次以上只剩 1%。所有怪物（包括頭目與 MVP）都適用，不分品質；未撿起的掉落也會計算，每局重新計算。
@@ -5089,13 +5095,13 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 城鎮
 - [新增] 普隆德拉噴水池廣場新增 NPC「卡片回收員」：把用不到的卡片回收成點數（一般卡 1 點、小王卡 2 點、MVP 卡 10 點），每 100 點抽一張卡，直接放進卡冊。每天最多抽 20 次（台灣時間 0 點重置）；連續 50 抽沒有 MVP 卡時，第 50 抽必定是 MVP 卡。機率表公開在「抽卡」分頁，第 3 階的卡片機率是同等級第 1、2 階卡片的一半。每個帳號的點數分開保存。
 
-## Beta 1.04 · 12/7 — 2026 年 12 月 7 日
+## 1.04 · 12/7 — 2026 年 12 月 7 日
 
 ### 存檔
 - [新增] 存檔碼：標題畫面上方與選項中新增「存檔」按鈕。可以把這台裝置的全部存檔（所有本機帳號、角色、裝備、寶石、扭蛋、卡普拉預設組合與設定）複製成一串 DCS1: 開頭的存檔碼，在電腦、手機、平板之間搬移。
 - [新增] 匯入時會先並排比較這台裝置與存檔碼的內容，按下「取代存檔」才會覆蓋；覆蓋前會自動備份，可用「還原上次」復原。損壞或不完整的存檔碼會被拒絕，現有存檔不受影響。遊戲進行中無法取代存檔。
 
-## Beta 1.03 · 12/6 — 2026 年 12 月 6 日
+## 1.03 · 12/6 — 2026 年 12 月 6 日
 
 ### 城鎮
 - [新增] 普隆德拉廣場左側新增 NPC「Ms008」。
@@ -5118,7 +5124,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 忍者：投擲飛刀、投擲飛鏢傷害 ×1.3；雷擊碎、火炎花傷害 ×2。
 - [調整] 火焰之壁傷害 −25%、火狩 −15%、神聖重擊 −25%。
 
-## Beta 1.02 · 12/5 — 2026 年 12 月 5 日
+## 1.02 · 12/5 — 2026 年 12 月 5 日
 
 ### 二轉
 - [修正] 轉職後天賦改為跟隨二轉職業：二轉從 Job Lv 1 開始並可獲得職業經驗（每升一級 +1 天賦點，最高 50），先選一棵專精天賦樹。一轉的 50/50 天賦保留。
@@ -5144,7 +5150,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 火箭術、冰箭術、雷擊術目標數上限改為各 6，合計 18。
 - [調整] 慶祝信改為通關失事輪後才寄出，只附 +7 聖物武器。
 
-## Beta 1.01 · 12/4 — 2026 年 12 月 4 日
+## 1.01 · 12/4 — 2026 年 12 月 4 日
 
 - [調整] x2／x3 速度不再降低掉落倍率。
 - [新增] 離線本機帳號：可以建立多個帳號，各自有獨立存檔；登入後會顯示帳號名稱。
@@ -5162,7 +5168,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [新] MVP的挑戰：在普隆德拉廣場中央與 MVP 交談。先是 45 秒的波利，菁英波利會掉落 1 z 的寶箱；第 1 分鐘時，遊戲中所有 MVP 與頭目會同時出現在地圖各處，並朝你而來。沒有時間限制與難度設定，可單人或組隊，升級可立即選擇或累積。
 - [新] 擊敗所有頭目後，每位玩家會從郵差收到一張巴風特卡片[獎品]（每個帳號一張）。挑戰中沒有戰利品，也沒有角色經驗值。
 
-## Beta 0.9.1 — 2026 年 11 月 30 日
+## 0.9.1 — 2026 年 11 月 30 日
 
 ### 第 3 階：吉芬
 - [調整] 第 3 階裝備：短劍、鈍器與單手劍變少（移除 Gladius、Dirk、Flail、Rapier、Mace、Stiletto 與 Chain）。取而代之、機率相同的是 Two-Handed Sword、Tjungkuletti、Guisarme、Eagle Eyes、Glove 與 Gangster Mask。
@@ -5203,7 +5209,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 修正
 - [修正] 強力擊退不再把怪物推出地圖或推進牆裡。
 
-## Beta 0.9 — 2026 年 11 月 29 日
+## 0.9 — 2026 年 11 月 29 日
 
 第 3 階登場：吉芬。
 
@@ -5241,7 +5247,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 節慶：White Lady 倒下後，在決定稀有首領期間倒數會暫停（之前會在沒有勝利的情況下落下隕石）。
 - [修正] 組隊分配：仍在進行中的遊戲，戰利品不會再遺失。
 
-## Beta 0.8.6 — 2026 年 11 月 27 日
+## 0.8.6 — 2026 年 11 月 27 日
 
 ### 關卡
 - [新增] 每個關卡都有簡單模式：怪物生命與傷害減半，戰利品較少（史詩與傳說裝備較少、頭目不掉卡片、一般怪物的卡片機率減半）。通關後同樣會開啟下一個關卡。
@@ -5275,7 +5281,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] Shield Bash：沒有神祇；對瞄準的首領 +40% 傷害。
 - [調整] Vending：每 0.5 秒對圈內的首領丟一顆膠囊，就算它們沒有攻擊機器也一樣。
 
-## Beta 0.8.5 — 2026 年 11 月 26 日
+## 0.8.5 — 2026 年 11 月 26 日
 
 ### 屬性
 - [調整] STR、INT 和 DEX 在 50 以內對 ATK 和 MATK 全額計算；超過 50 後，每點的加成逐漸減少。
@@ -5308,7 +5314,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] Merchant：Vending 重做。機器基礎吸引 40 隻怪物（其卡片增加 +5 到 +15），並持續補上進入圈內的怪物。爆炸在圈內三分之一範圍內為全額傷害，邊緣降至 50%；有神祇時會顯示其範圍。膠囊為 30% 傷害（對首領為 25%）。
 - [調整] Merchant 和 Thief：神祇重做（彈射 60% 與 30%、不癒之傷和巨扇）。Cart Termination 改為提高 50% 推車速度，而不是 +20% 範圍。
 
-## Beta 0.8.4 — 2026 年 11 月 25 日
+## 0.8.4 — 2026 年 11 月 25 日
 
 ### 普隆德拉
 - [新增] 卡普拉預設：每個角色 3 個欄位，可一次儲存並載入屬性、天賦、含卡片的裝備、外觀、染色和寵物。載入時會提示已無法裝備的東西。
@@ -5331,7 +5337,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 關卡
 - [調整] 在角落或貼著邊緣時，如果怪物出現的區域大多在地圖外，它們會在放得下的地方出現：也可能在你身後，必要時更近（最多 4 m）。
 
-## Beta 0.8.3 — 2026 年 11 月 25 日
+## 0.8.3 — 2026 年 11 月 25 日
 
 ### 一般
 - [修正] 在關卡中繼續遊戲：Beta 0.8.2 之前的存檔不再在神器欄位帶有技能神祇。
@@ -5344,7 +5350,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 關卡
 - [調整] 斐揚洞窟的短劍變少：Sohee 掉落 Stiletto [4]，Poporing 掉落 Main Gauche。
 
-## Beta 0.8.2 — 2026 年 11 月 24 日
+## 0.8.2 — 2026 年 11 月 24 日
 
 ### 一般
 - [調整] 神祇：不再從寶箱出現。達到 Lv 20 時，從你攜帶的所有技能中選一個神祇，之後每 10 級提升一級（Lv 30、40、50…），沒有上限。它在道具列表中有自己的欄位，Lv 20 前為鎖定。開啟「自動技能」時不會跳過選擇：欄位會顯示「!」，點擊即可選擇。無盡之塔不變。
@@ -5400,7 +5406,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 露天商店：傷害提高 25%，持續 3.5 秒（原為 2 秒），冷卻從 16 秒降為 13 秒。最後的爆發會擴及看得到的圓圈，圓圈大 15% 且隨範圍變大。
 - [調整] 負重量上升：觸發時恢復最大 HP 的 20%，移動速度只降低 25%（原為 80%）。
 
-## Beta 0.8.1 — 2026 年 11 月 23 日
+## 0.8.1 — 2026 年 11 月 23 日
 
 ### 綜合
 - [調整] 所有關卡的所有怪物生命值降低 5%，頭目與 MVP 也包括在內。無盡之塔不變。
@@ -5412,7 +5418,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 小頭目與 MVP 的卡片恢復為 Beta 0.8 之前的效果：不再隨階級降低。
 - [改善] 裝備：新增「移除所有卡片」按鈕，一次取下一件裝備上的所有卡片，卡片會回到卡冊。在插卡視窗中，「全部移除」也有相同效果。
 
-## Beta 0.8 — 2026 年 11 月 23 日
+## 0.8 — 2026 年 11 月 23 日
 
 職業平衡改版：幾乎所有技能都有調整，二轉職業比其一轉強 25%，並加入屬性傷害與卡片階級。
 
@@ -5525,14 +5531,14 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 組隊戰利品：組隊所得的分配會被無盡之塔的空對局卡住，許多獲得的物品沒有送達。現在可以正常分配。
 - [修正] 燈籠節：月之鐘落入湖中時不再被遮住，Stone Shooter 的火球飛行速度降低 35%。
 
-## Beta 0.7.8 — 2026 年 11 月 20 日
+## 0.7.8 — 2026 年 11 月 20 日
 
 ### 角色
 - [新增] 角色選擇：「改名」按鈕，隨時可以更改名稱（舊名稱會釋出給其他人使用）。
 - [新增] 角色選擇：「移動」按鈕，可把角色換到其他欄位（若該欄位已有角色，兩者會互換位置）。用滑鼠也可以直接拖曳；用手把時，十字鍵選欄位、A 放下、B 取消。
 - [新增] 角色選擇：「排序」按鈕，依職業排列（每個一轉排在其二轉之前），同職業內由等級高到低。
 
-## Beta 0.7.7 — 2026 年 11 月 20 日
+## 0.7.7 — 2026 年 11 月 20 日
 
 ### 普隆德拉
 - [新增] 廣場聊天：按住 Shift 點擊自己的裝備或卡片（背包、商店、交易⋯⋯）即可在訊息中連結，看到的人可以打開它的資訊。每則訊息最多 3 個。手機上，裝備資訊中有「分享至聊天」按鈕。
@@ -5552,7 +5558,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [調整] 每種扭蛋有各自的機率：燈籠節扭蛋 28% 外觀、71% 裝備（稀有 60% / 史詩 40%）、1% 卡片；白素貞扭蛋 35% 外觀、63% 裝備（史詩 80% / 傳說 20%）、2% 卡片；蛇王扭蛋 60% 外觀、38% 傳說裝備、2% 卡片。
 - [調整] 燈籠節收藏只計算外觀；卡片仍會在轉蛋中出現。
 
-## Beta 0.7.6 — 2026 年 11 月 19 日
+## 0.7.6 — 2026 年 11 月 19 日
 
 ### 燈籠節
 - [調整] 蛇王在更多燈籠節關卡中出現：16%（之前為 12.5%）。點香時仍為 50%。
@@ -5591,13 +5597,13 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 在大螢幕上，頻道列表不會再超出畫面。
 - [修正] 造型師：如果你已經通過無盡之塔第 50 層，打開造型師時就會解鎖 Blood Savage 染色，不必先去找塔之守護者。
 
-## Beta 0.7.4 — 2026 年 11 月 18 日
+## 0.7.4 — 2026 年 11 月 18 日
 
 ### 交易與好友
 - [調整] 親密度：只要一起組隊遊玩到 MVP 倒下就算數，不再需要兩人都打到 MVP。
 - [修正] 和好友組隊遊玩燈籠節時，親密度現在也會增加（之前只有其他關卡會計算）。
 
-## Beta 0.7.3 — 2026 年 11 月 17 日
+## 0.7.3 — 2026 年 11 月 17 日
 
 ### 燈籠節
 - [調整] 蛇王在更多燈籠節關卡中出現：12.5%（之前為 7.5%）。點香時為 50%。
@@ -5639,7 +5645,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 手機與平板：從最小化或分割畫面回到遊戲時，畫面會重新符合螢幕大小。以前可能沿用舊的大小，導致部分畫面無法觸控。
 - [修正] 手把：交易（B 取消交易）、個人頭像、最新消息、法律聲明與安全問題現在都能用手把操作；以前會移動到後面的視窗。關卡中，Y 會打開存起來的「升級」。在沒有可按項目的視窗（寵物照顧員、事蹟記錄者……），↑/↓ 可以捲動清單。
 
-## Beta 0.7.2 — 2026 年 11 月 16 日
+## 0.7.2 — 2026 年 11 月 16 日
 
 ### 燈籠節
 - [調整] 燈籠節生命提高：怪物開場不變，但生命提升得更早，最後多出 ×2.5；頭目生命 ×1.75，白素貞與蛇王 ×1.25。
@@ -5647,7 +5653,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 燈籠節扭蛋的傳說裝備會和其他傳說裝備一樣，帶有技能的「+% 傷害」詞條。你已經擁有的也會補上（郵差會寄信通知你）。
 - [修正] 如果燈籠節的關卡比平常久（暫停、遊戲在背景執行），最後擊敗的頭目所掉的扭蛋現在會在結束時入帳。以前只會算到最後一次回報伺服器時為止。
 
-## Beta 0.7.1 — 2026 年 11 月 15 日
+## 0.7.1 — 2026 年 11 月 15 日
 
 ### 燈籠節
 - [修正] 組隊時，每個人在關卡結束時領取自己的扭蛋，和單人一樣。以前領取會失敗，扭蛋最後變成郵差寄來的一封空信。
@@ -5661,7 +5667,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [改善] 組隊時，在聊天中輸入的內容也會以對話框顯示在說話者頭上。
 - [修正] 「升級」按鈕現在可以用手指點按（手機與平板）或用滑鼠點擊；以前只能用 B 鍵。
 
-## Beta 0.7 — 2026 年 11 月 15 日
+## 0.7 — 2026 年 11 月 15 日
 
 ### 戰利品
 - [調整] 戰利品：怪物掉落的東西會再次以裝備（帶有品質）或卡片的形式落在地上，靠近時就能從更遠的地方撿起（半徑增加 250%），關卡不會暫停；撿起時會告訴你那是什麼。沒撿的也還是你的。不再經由郵差寄送：如果關卡結束時無法領取，戰利品會在你重新進入時放進你的帳號，並由「你的上一局」顯示。組隊時，每個人撿自己的那一份，結束時照常分配。
@@ -5725,20 +5731,20 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 關卡
 - [新增] 累積升級：出發前往關卡（燈籠節也一樣）前，可以選擇「立即」升級（和以前一樣）或「累積」。選擇累積時，升級和寶箱不會暫停關卡：它們會被存起來，「升級」按鈕（B 鍵）會顯示你累積了多少。按下後依序選完全部，先寶箱再等級，選到最後一個才會關閉。寶箱在撿起時付款，升級時的回復會立即生效。組隊時由隊長決定，並由隊長替所有人同時打開；隊長離開時，由下一位隊長打開。劇情與無盡之塔仍然一級一級升。
 
-## Beta 0.6.10 — 2026 年 11 月 15 日
+## 0.6.10 — 2026 年 11 月 15 日
 
 - [修正] 若關卡結束時連線中斷而無法領取，遊戲會保留當時的內容，並在恢復連線時重新送出：如果郵差已經寄出該關卡，缺少的部分（例如 MVP 的「?」）會以另一封信寄來。首領的「?」會立即通知。
 - [修正] 暫停較多的關卡（例如升級時選卡）不會再在你還在遊玩時就由郵差寄出：以前會在中途寄出，之後掉落的東西（例如 MVP 的「?」）不會算進去。
 - [調整] 盜賊與流氓可以裝備所有弓與十字弓（複合弓、獵人之弓、十字弓、弩炮、獸人弓箭手之弓……），不再只限於弓與大弓。刺客仍然無法使用弓。
 - [修正] 組隊時，若隊伍中所有人都已擁有該寵物，就不會再掉落牠的寵物蛋（之前沒有人能拿，分配結果顯示「沒有人」）。若有人還沒有，仍會掉落並分給還沒有的人，與之前相同。
 
-## Beta 0.6.9 — 2026 年 11 月 14 日
+## 0.6.9 — 2026 年 11 月 14 日
 
 ### 修正
 - [修正] 掉落「?」時，遊戲會在幾秒內通知伺服器，而不是等到下一次關卡回報：若結束時無法領取（伺服器繁忙或沒有連線），這件物品已經計入郵差寄來的東西。遊戲無法領取的關卡會更快送到郵差。
 - [修正] 登入時若因伺服器沒有及時回應而顯示空白帳號，遊戲現在會每隔幾秒自動重新讀取，重新整理頁面也會從伺服器載入（以前需要改用其他網址）。
 
-## Beta 0.6.8 — 2026 年 11 月 14 日
+## 0.6.8 — 2026 年 11 月 14 日
 
 ### 寵物
 - [新增] 單人遊玩時，你的寵物會對關卡發表意見：開始時用牠的 RO 音效和表情跟你打招呼，生命值低時會擔心你，連續擊殺順利時會替你加油，倒下時會難過。最多每半分鐘說一句，不會打擾你。組隊時不會說話。
@@ -5774,7 +5780,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] Windows 上的通用手把（非 Xbox、PlayStation 或 Switch）：我們針對「鏡頭自己拉近、清單自己往下捲、L2/R2 同時縮放鏡頭並觸發 Select/Start」的回報做了調整。現在靜止時不在 0 的軸不再讀取；如果 L2 和 R2 同時會移動一個軸，按下時會當成 LT/RT，該軸也不再讀取。如果你有這類手把，請試試看並告訴我們是否已經解決。選項 › 操作新增「使用手把」，不用拔掉也能關閉手把。
 - [修正] Willow、Elder Willow 或 Poporing 播放死亡動畫時，位於其後方的怪物與地上的戰利品不會再消失。
 - [修正] 組隊：如果關卡結束時 Need / Greed 擲骰還沒結束，裝備、卡片或寵物蛋會進入擲骰獲勝者的戰利品（之前會拿不到）。
-## Beta 0.6.7 — 2026 年 11 月 13 日
+## 0.6.7 — 2026 年 11 月 13 日
 
 ### 裝備與卡片
 - [調整] 傳說裝備：技能傷害加成在第 2 階級以前為一轉技能，第 3 階級起為一轉或二轉技能。只有二轉職業能使用的裝備（例如刺客的 Katar of Raging Blaze）會強化其一轉職業的技能：之前掉落時沒有技能加成。你已擁有、帶有二轉技能的第 1、2 階級裝備，會改為強化一轉技能，百分比不變。
@@ -5798,7 +5804,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 部分 iPhone 與 iPad 在每局結束後，回到普隆德拉之前會整頁重新載入，看起來像被登出。現在不會再重新載入。
 - [修正] 伺服器滿載時，在 iPhone 或 iPad 打完無盡之塔後，可能會像剛進來一樣被排進入場佇列。現在正在遊玩的玩家會保留自己的位置。
 
-## Beta 0.6.6 — 2026 年 11 月 13 日
+## 0.6.6 — 2026 年 11 月 13 日
 
 ### 平衡
 - [調整] 難度：單人遊玩時，滑桿可以拉得更高（更多敵人、更多生命、更高傷害、更快速度與更多事件），全部拉滿時戰利品最高 ×2.5。組隊時仍然最高 ×2。
@@ -5836,7 +5842,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 背包裡有沒有技能加成的傳說裝備時（幾乎都是 Eddga 掉落的 Katar of Raging Blaze），之後幾場的戰利品可能不會進入帳號。遊戲載入時不會再重新抽這些裝備的詞條。
 - [調整] 傳說裝備：技能傷害加成在第 2 階級以前為一轉技能，第 3 階級起為一轉或二轉技能。只有二轉職業能使用的裝備（例如刺客的 Katar of Raging Blaze）會強化其一轉職業的技能：之前掉落時沒有技能加成。已經擁有的裝備維持不變。
 
-## Beta 0.6.5 — 2026 年 11 月 12 日
+## 0.6.5 — 2026 年 11 月 12 日
 
 ### 隊伍
 - [修正] 隊長斷線、由隊伍中的其他人接手時，隊長回來後不會再保留自己的怪物與經驗值：會改為看到新隊長的怪物，等級與經驗值也和其他人相同。以前每個人可能各自升級，遊戲因此更常暫停來選卡片。
@@ -5851,12 +5857,12 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 帳號
 - [修正] 以訪客身分在角色選擇畫面按「離開」不會再讓角色消失：會回到標題畫面，按「開始遊戲！」時角色仍在。想在其他地方玩這些角色，請使用「建立帳號」。
 
-## Beta 0.6.4 — 2026 年 11 月 11 日
+## 0.6.4 — 2026 年 11 月 11 日
 
 ### 平衡
 - [調整] 組隊：掉落的卡片與寵物蛋和單人遊玩時一樣多。組隊時怪物較多，原本 3 人時掉落量幾乎是單人的四倍。菁英怪與頭目不變。
 
-## Beta 0.6.3 — 2026 年 11 月 11 日
+## 0.6.3 — 2026 年 11 月 11 日
 
 ### 語言
 - [新增] 巴西葡萄牙文（Português (BR)）：可在「選項 › 語言」與標題畫面的選單中選擇，以社群成員 alıson 的翻譯為基礎：遊戲文字、圖書館員，以及巴西伺服器（bRO）的技能、怪物與物品名稱。瀏覽器設定為葡萄牙文時，遊戲會直接以葡萄牙文開啟。「最新消息」以英文顯示。
@@ -5877,7 +5883,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 ### 無盡之塔
 - [修正] 在 x2 或 x4 時，選擇卡片或 Deity 的時間也會被加速計算，伺服器可能因速度過快而作廢該場，並顯示連線中斷的訊息。現在選擇時塔會以 x1 進行；若伺服器作廢該場，結算畫面會如實顯示。
 
-## Beta 0.6.2 — 2026 年 11 月 11 日
+## 0.6.2 — 2026 年 11 月 11 日
 
 修正隊長離開時的組隊遊戲問題，以及用太短的密碼登入時的提示。
 
@@ -5888,14 +5894,14 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 組隊遊戲：隊長中途離開時，接手的玩家會像剛開局一樣重新掉落一般怪物的裝備，隊伍可能拿到超過該場上限的數量，拿走的人可能在沒有作弊的情況下被封鎖。現在新隊長會沿用隊伍的計數。
 - [修正] 組隊遊戲：隊長在頭目出現過後離開時，接手的玩家會把已經出現並被打倒的頭目再召喚一次，拿走多出來的頭目裝備的人可能在沒有作弊的情況下被封鎖。現在新隊長會知道哪些頭目已經出現過。
 
-## Beta 0.6.1 — 2026 年 11 月 11 日
+## 0.6.1 — 2026 年 11 月 11 日
 
 修正更新後廣場只載入一半的問題。
 
 ### 普隆德拉
 - [修正] 更新後，部分玩家在廣場上會有幾個小時看不到某些 NPC（塔之守護者），有些點擊也沒有反應，例如打開角色資料。現在遊戲一定會讀取自己版本的角色圖清單，即使缺了一個，其他 NPC 也會照常出現。
 
-## Beta 0.6 — 2026 年 11 月 11 日
+## 0.6 — 2026 年 11 月 11 日
 
 廣場分成多個有名字的大廳、郵差帶來遊戲內信件、已通過的塔樓層可用 x2 與 x4 速度、可跳過的劇情，以及許多修正。
 
@@ -5946,7 +5952,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [改善] 金幣雨、弓箭手的箭雨、噴砂與服事的光柱（神聖之光、神聖審判…）現在會依照「選項」中的特效品質調整：中品質時金幣、箭矢、沙粒與火花減半，低品質時只剩四分之一且沒有拖尾；在手機上再減半。傷害與命中不變。
 - [改善] 結束一場遊戲後回到普隆德拉，一次需要的記憶體大幅減少：廣場地圖不再一次整個重新載入，而是在讀取畫面後一點一點準備好，其他玩家隨後才會出現。待在廣場時下載你的關卡地圖，也不再佔用遊戲的記憶體。
 
-## Beta 0.5.4 — 2026 年 11 月 10 日
+## 0.5.4 — 2026 年 11 月 10 日
 
 修正無盡之塔的分數，並全面校對繁體中文。
 
@@ -5958,7 +5964,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 
 - [修正] 打到最高樓層的挑戰，排行榜只記下約一半的分數。現在會完整計算，先前被少算的挑戰也已恢復原本的分數。
 
-## Beta 0.5.3 — 2026 年 11 月 9 日
+## 0.5.3 — 2026 年 11 月 9 日
 
 更強大的新伺服器、可容納更多玩家並在額滿時排隊進入的廣場，以及伺服器過載時各種問題的修正。
 
@@ -5987,7 +5993,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 組隊遊戲中，一次撿起大量寶石或畫面上怪物極多時，可能會與隊伍斷線（「連線中斷」）。現在撿取的物品會一起送出，伺服器也不會再因此中斷連線。
 - [修正] 無盡之塔的遊戲若在剛結束時中斷（連線問題或伺服器過載），可能完全不被計算：沒有樓層也沒有塔點數。現在遊戲會持續向伺服器回報進度，並在結束後繼續嘗試送出結果一段時間。11 月 8 日與 9 日因此未被計算的遊戲，會依遊玩時間補回可確定完成的樓層及其塔點數。
 
-## Beta 0.5.2 — 2026 年 11 月 9 日
+## 0.5.2 — 2026 年 11 月 9 日
 
 遊戲推出繁體中文版、分頁聊天、更大的廣場，以及無盡之塔的調整。
 
@@ -6011,7 +6017,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 
 - [修正] 因斷線或更新而重新加入的無盡之塔遊戲，可能會無故被判定無效。現在會繼續計算。
 
-## Beta 0.5.1 — 2026 年 11 月 8 日
+## 0.5.1 — 2026 年 11 月 8 日
 
 貫穿變得更強，無盡之塔會載入你帳號的裝備與卡片，以及多項修正。
 
@@ -6035,7 +6041,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [修正] 有些攻擊（例如充電武器的閃電）可能會在怪物已經死亡時再殺一次：首領掉兩件裝備、經驗算兩次，在無盡之塔中分數加倍。現在每隻怪物死亡時只計算一次。
 - [修正] 在有反追蹤保護的瀏覽器（例如 Helium 或 Brave）中，玩家角色可能出現雜色像素，怪物與 NPC 卻正常。現在角色顏色直接從圖片讀取，不再經過這些瀏覽器會修改的 canvas。
 
-## Beta 0.5 — 2026 年 11 月 8 日
+## 0.5 — 2026 年 11 月 8 日
 
 無盡之塔登場，還有圖書館員與遊戲百科、大量近戰平衡，以及更多手機最佳化。
 
@@ -6100,7 +6106,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 - [改善] 在隊伍遊戲中，隊長傳送的怪物資料大幅減少：在其他玩家的畫面上，怪物會在訊息之間自行移動，隊長只在需要修正時才重新傳送。怪物很多時，傳送的資料約減少為四分之一。
 - [修正] 回到廣場再開始另一局時，廣場與之前的遊戲會留在記憶體中，每個場景不斷累積。現在離開時就會釋放。在手機上，特別是 iPhone，一次遊玩中的第二局開始時可用記憶體比第一局少很多。
 
-## Beta 0.4.2 — 2026 年 11 月 6 日
+## 0.4.2 — 2026 年 11 月 6 日
 
 首領碰觸不再造成傷害，盜賊、劍士與商人的調整，以及手機上更小的首領血條。
 
@@ -6124,7 +6130,7 @@ CHANGELOG.md 的繁體中文版（zh-TW），遊戲設定為繁體中文時會�
 
 - [改善] 進入廣場時，其他玩家與他們的寵物會由近到遠分批載入，而不是一次全部。在手機上這能分散進入擁擠廣場所需的記憶體；最遠的玩家會稍晚出現。
 
-## Beta 0.4.1 — 2026 年 11 月 6 日
+## 0.4.1 — 2026 年 11 月 6 日
 
 iPhone 與隊伍遊戲的修補。
 
@@ -6133,7 +6139,7 @@ iPhone 與隊伍遊戲的修補。
 - [改善] 更輕量的角色面板：卡片與寵物在打開其分頁時才載入，而不是打開面板時；只有你擁有的寵物才會產生頭像。在手機上使用更少記憶體，特別是在擁擠的廣場。
 - [改善] 隊伍遊戲：隊長只傳送有變化的怪物，並一點一點檢查完整列表，而不是每 3 秒傳送全部。怪物很多時，玩家之間的訊息小很多。
 
-## Beta 0.4 — 2026 年 11 月 6 日
+## 0.4 — 2026 年 11 月 6 日
 
 手機上的記憶體用量大幅減少，避免 iPhone 當機；廣場可以 /sit，以及對所有人公平的遊戲。
 
@@ -6161,7 +6167,7 @@ iPhone 與隊伍遊戲的修補。
 - [改善] 魔法師的附魔繪製輕量很多（看起來一樣）：同時有多個投射物時，遊戲在手機上不再卡頓。
 - [修正] 你停下來時寵物不再原地跑步：牠們會走到你身邊並站著不動。
 
-## Beta 0.3 — 2026 年 11 月 5 日
+## 0.3 — 2026 年 11 月 5 日
 
 好友列表、廣場上的造型師、手把支援、帳號安全問題，以及在手機上（特別是 iPhone）流暢許多的體驗。
 
@@ -6206,7 +6212,7 @@ iPhone 與隊伍遊戲的修補。
 - [改善] 雨變得更柔和：雨滴更少、更細、更透明，分成好幾層深度，不會讓畫面雜亂。
 - [調整] 以 App 安裝的遊戲圖示現在是 Logo 中的金色「RO」，而不是波利。如果你已經安裝了，手機或電腦過一段時間會自行更新（在 iPhone 上要重新加入主畫面）。
 
-## Beta 0.2.1 — 2026 年 11 月 4 日
+## 0.2.1 — 2026 年 11 月 4 日
 
 密語、角色下方的 HP 條、RO 風格的傷害數字，以及更清楚的角色建立。
 
@@ -6222,7 +6228,7 @@ iPhone 與隊伍遊戲的修補。
 - [修正] 維護通知不再遮住任何東西：在廣場時位於地名下方，遊戲中位於計時器下方，在角色選擇與建立畫面時位於旁邊。
 - [改善] 建立角色時，每項素質都會說明其作用：將游標移上去，或在手機上點一下。
 
-## Beta 0.2 — 2026 年 11 月 3 日
+## 0.2 — 2026 年 11 月 3 日
 
 兩個新關卡、改版的普隆德拉、新首領，以及每件物品都有專屬的加成。
 
@@ -6270,7 +6276,7 @@ iPhone 與隊伍遊戲的修補。
 - [修正] 在檢舉視窗中，每個原因的圓圈現在與其文字對齊。
 - [修正] 開始按鈕上的載入條會跟上百分比（以前 9x% 時才剛過一半）。
 
-## Beta 0.1 — 2026 年 11 月 3 日
+## 0.1 — 2026 年 11 月 3 日
 
 第一個公開測試版：在仙境傳說世界中的倖存者遊戲，在瀏覽器中免費遊玩。
 
@@ -6502,7 +6508,7 @@ var roDiff={
   note(o){const n=document.querySelector('#npc-text [data-out="rohard"]');if(n){const t=roDiff.text(o);n.textContent=t,n.hidden=!t}}
 };
 
-var __roNewsJA="\n## Beta 1.23 · 12/16 — 2026年12月16日\n\n### 修正\n- [修正] アサシンのクローキングとシーフのハイディングは、長い方を基準に同じ隠形時間を共有するようになりました。攻撃や再使用で姿が現れたり、隠形時間が短くなったりしません。出現時の効果（クローキングのクリティカル、ハイディングの奇襲とナイフファン）はスキルごとに1回だけ発動し、途切れなく再使用しても重複や漏れがありません。\n- [修正] クローキングとエンチャントポイズンのダメージ、速度、クリティカルのボーナスは個別に計算されるようになり、互いに上書きしたり、シャドウステップなどのボーナスに上書きされたりしません。複数が同時にある場合は最も高いものが適用され、画面表示と実際の計算が一致します。\n\n### 追加\n- [追加] 宝石商の製作に「レリック」級が追加されました。スキルボーナスはレジェンダリーの2倍です。製作コストは1回につき宝石の粉10とカプラポイント1000になり、「10回作る」ボタンで一度に10個製作して結果を一覧表示できます。\n- [調整] 製作確率はコモン35%、アンコモン30%、レア20%、エピック10.5%、レジェンダリー3.5%、レリック1%になり、累積天井が付きました。レジェンダリーが出ないたびにその確率が10ポイント、レリックが出ないたびに1ポイント上がります。10回目でレジェンダリー、100回目でレリックが確定します。2つのカウンターは別々に数え、それぞれ自分の品質が出た時だけリセットされます。宝石商の画面には現在の確率と天井の進み具合が表示されます。\n\n### 修正\n- [修正] 宝石商の分解タブで「品質で選択」と「すべて選択」が、レリック級の宝石を持っていると使えなくなる問題を修正しました。6つの品質すべてが正しく数えられます。1つずつ分解する操作には影響ありませんでした。\n- [修正] 「10回作る」ボタンに合計コスト（宝石の粉100とカプラポイント10,000）が表示されるようになりました。\n- [修正] セーブに失敗した場合（ブラウザの保存容量不足など）、製作と分解は失敗を明示してその操作を取り消すようになりました。成功したように見えて宝石が入らないことはありません。宝石の粉、カプラポイント、天井の進み具合も減りません。\n- [修正] 天井の進み具合はロード時に値が正常か確認されるようになり、壊れたセーブの値は有効な範囲に直されます。製作確率が異常になることはありません。\n- [修正] 宝石商を開くたびに「10回作る」ボタンが増えていく問題を修正しました。今後は開く回数にかかわらず1つだけ表示されます。\n- [修正] ひまわりコスチュームがどのジョブでも着用できなかった問題を修正しました。今後は全ジョブで着用でき、プレビューにも正しく表示されます。\n- [追加] 事蹟記録者にアリ地獄の実績が追加：マヤ撃破1／10／30回、アンドレハンター（1,000体）、ビタタハンター（500体）、ボスハンター：沈没船、そして3体のボス各200回撃破のコスチューム報酬（古代女王の王冠、ミストレスの王冠、大地のシルクハット）。過去の撃破数も計算され、到達した報酬は自動で解放される。\n- [調整] アサシン「毒の起爆」への変更：「俊敏な毒」ルートの最終タレントが毒の起爆になった。インベナムの攻撃で敵の毒が3重になると爆発し、その敵は毒の残りダメージの60%を一度に受け、2m以内の敵は25%を受ける。最も新しい毒だけが1つ残り、同じ敵が爆発するのは3秒に1回まで。「不断の塗布」を取得していたアサシンはそのまま新しいタレントに置き換わる。\n- [調整] 毒専門のアサシンは、ベナムスプラッシャーで移る毒が3.5m以内の敵2体まで届く。\n- [修正] セージのオートスペルの魔法矢が、スキルを持っていてもいなくても魔攻で伸びるようになった（以前は持っていると魔攻が乗らなかった）。基礎ダメージは24から12に変更。小ボスとMVPが受けるオートスペルの魔法矢のダメージは40%、ボルケーノは65%になった。\n- [調整] タイトル画面にBETAバッジが表示されなくなった。\n\n\n\n## Beta 1.22 · 12/14 — 2026年12月14日\n\n### 追加\n- [追加] 宝石店で二次職スキルの宝石も作れるようになりました。赤と黄色の宝石は二次職スキル用にも製作でき、製作リストには一次職と二次職のスキルが並びます。テコンキッド、忍者、ガンスリンガーの一次職スキル宝石も追加されました。\n- [追加] 地獄難易度でステージをクリアすると、必ずペットの卵がドロップします。最終ボスの卵が優先され、次にそのステージの未所持の卵、すべて所持している場合は代わりに宝石の粉100（宝石1個の製作分）がドロップします。\n- [追加] ランタン祭りのボールは難易度で増えます。困難では2倍、地獄では3倍ドロップします（通常は変更なし）。\n- [追加] 遊蕩暗影の跳躍が対象を攻撃するようになりました。最初の追加跳躍は1500%の通常攻撃、最後の跳躍は2000%の通常攻撃を与えます。最後の跳躍の後、通常攻撃は3秒間2000%のダメージになります（以前は600%、2秒）。\n\n### 改善\n- [改善] 商人：カートターミネーションは、カートレボリューションの飛行速度+50%の代わりに範囲+20%になりました。露店の爆発は円全体に全額ダメージを与え、距離による減衰がなくなりました（長く持続するほど強くなる部分は残ります）。メマーナイトの跳ね返り（マキシマイズパワー）はダメージの50%に上がり、対象の周囲3mまで届きます。\n- [改善] 剣士：両手武器の通常攻撃ボーナスが+91.5%から+125%に上がりました。粉碎狂撃はダメージ+30%、対象の周囲の敵への跳ね返りが35%から60%に上がりました。狂暴のダメージボーナスが+20%から+40%に上がりました。剣舞のダメージ+35%。\n- [改善] 魔法師の神祇：ファイアーボルトの神祇はファイアーボールになりました。ファイアーボルトが命中するたび、対象の周囲約2.67m以内の敵に30%のダメージを与え、レベルごとに+2%（残り火の代わり）。連鎖閃電は跳躍ごとに50%のダメージ、レベルごとに+3%になりました（以前は25%、レベルごとに+2%）。\n- [改善] 服事：ホーリーライトの跳ね返りが35%から60%に上がりました（主対象は変更なし）。神聖審判の主柱ダメージ+14%（跳ね返りは35%のまま）。致盲之光はランクごとにダメージ+6%（以前+4%）。Lex Aeternaはマークされた敵に対してランクごとに+8%（以前+5%）。二重の光は最大2ランクになり、ランクごとにホーリーライトの対象+1（神聖審判の柱の数は変更なし）。Signum Crucisは不死族に×3ダメージを与えます。地面の円、神聖審判の柱、Oratioの爆発すべてに適用されます（属性相性は別途加算）。\n- [改善] 盗賊：飛刀扇の各扇のダメージ+25%、合計の上限が10扇に上がりました（カード、天賦、神祇、無限の塔の強化の合計）。石投げの基礎ダメージ+35%。精準投石はランクごとにダメージ+75%、破片はランクごとに命中ダメージの30%。\n- [改善] 弓箭手：箭雨の合計輪数の上限が10に上がりました（レベル、カード、天賦、無限の塔の強化の合計）。\n- [改善] 記録者：強化除外に2ランク追加され、最大まで買うと1回のランで4回使えます（以前は最大2回）。\n\n## Beta 1.21 · 12/14 — 2026年12月14日\n\n### 追加\n- [追加] 蟻地獄の女王が三段階になりました。HP66%で産卵し、卵は壊さないとアンドレに孵化します。その後も産卵を続けます。HP33%で幻影の姿になり、攻撃と移動が速く、技の頻度も上がり、女王の突撃はこの段階でのみ使います。\n- [追加] ランタンフェスティバル：Evil Snake Lordが、White Ladyを倒した後に毎回必ず出現するようになりました。お香も確率判定も不要です。出現の仕方は今までと同じで、White Ladyが倒れると召喚の儀式が始まり、その直後に現れます。\n- [調整] ランタンフェスティバルのお香は、ドロップ率を上げる効果に変わりました。お香を焚くと、そのランではすべてのドロップ率が200%上がります（装備・カード・ペットの卵を含み、Evil Snake Lordのペットの卵も対象です）。入場時に1本使う点と、パーティーでは誰か1人が焚けば十分な点は変わりません。\n\n### 改善\n- [改善] ペコペコ騎乗中は盾が表示されなくなりました。原作と同じです。以前はペコペコの脚元に垂れていました。盾は装備したままで、防御・カード・スキルはそのまま有効です。降りると再び表示されます。\n- [改善] 鉱石発見が本当の鉱石の雨になりました。鉱石が空から落ち、着地した時にダメージを与えます。以前は地面から石の棘が出ていました。ダメージ・クールダウン・範囲・ノックバックは変わりません。\n- [改善] キャラクターリストでは全員が同じ大きさで表示されるようになりました。長い武器でキャラクター全体が縮むことはありません。装備・コスメ・美容師のプレビューで槍や高い帽子が切れることもなくなりました。\n\n### 修正\n- [修正] ゲフェンフィールド：スタート地点の東、北東の小道の両側にあった二つの岩と、そのそばで道を塞いでいた見えないマスを取り除きました。すでに地図にない門の残骸でした。\n\n## Beta 1.20 · 12/13 — 2026年12月13日\n\n### 追加\n- [追加] ダークロードカード：靴に挿せます。ダメージを受けた時に10%の確率でメテオストーム Lv 5が発動し、隕石は敵をスタンさせることがあります。ダークロードがドロップします。\n- [追加] ローグ遠射：ローグの「突撃」専門に新しいパッシブタレントを追加。弓を装備している間、ダメージが 7%／9%／11%／13%／15% 上昇します（全 5 ランク）。\n\n### 改善\n- [改善] 直接装備：バックパックのアイテム詳細から直接装備できるようになりました。キャラクターのスロットを経由する必要はありません。交換時、外す装備にカードが挿さっている場合は、新しい装備へ移すか確認されます。\n- [改善] ハンターの鷹：ブリッツビートを習得すると、鷹が肩のそばに止まってついてきます。ブリッツビートやディテクティングなどの鷹スキルを使うと、目標へ急降下して肩に戻ります。広場でも連れていけます。\n\n### 修正\n- [修正] 聖遺物★／伝説★：スキル付与が、そのランに持ち込んだ2次職スキルにも付くようになりました。以前は1次職スキルだけが対象で、2次職スキルだけを持ち込むキャラクターと、カタール・本・拳・楽器・鞭は常に通常攻撃の★になっていました。すでに持っている聖遺物／伝説は変わりません。\n\n## Beta 1.19 · 12/12 — 2026年12月12日\n\n### 修正\n- [修正] 聖遺物★／伝説★：ドロップした装備がプレイヤーの職業で使えない場合、スキル付与はその装備を使える職業のスキルの中からランダムに選ばれるようになりました（通常攻撃の付与になることもあります）。常に通常攻撃になることはなくなり、別のキャラクターに渡しても★が役立ちます。すでに持っている聖遺物／伝説は変わりません。\n- [修正] バッシュ：命中時に横へ半透明の白い四角が出なくなりました。\n- [修正] 盾の見た目：Stone BucklerとThorny BucklerはBucklerの見た目に、Holy GuardとValkyrie ShieldはMirror Shieldの見た目になりました。すべてGuardの見た目になることはなくなりました。\n\n## Beta 1.18 · 12/11 — 2026年12月11日\n\n### 修正\n- [修正] 聖遺物★／伝説★：スキル付与は、その周回に持って行ったアクティブスキルの中からのみ選ばれるようになりました。該当するものがない場合は通常攻撃の付与になり、持って行っていないスキルの付与が出て無駄になることはなくなりました。\n- [修正] 聖遺物★／伝説★：周回以外での入手（ガチャ、ショップのおすすめ、メール、周回終了時の精算、付け直し）は、キャラクターの装備中のスキルを対象にします。すでに持っている聖遺物／伝説は変わりません。\n- [修正] 装備★：Blade、Combat Knife、Hurricane Furyに★が付きました。Bladeは防御力、Combat Knifeは被ダメージ軽減、Hurricane Furyは被ダメージ軽減と範囲拡大です。すでに持っている武器にもすぐ反映されます。\n\n## Beta 1.17 · 12/10 — 2026年12月10日\n\n### 修正\n- [修正] 第3階の再開：中断した周回を再開したとき、シャーマントーテムとシャーマンキャスターが一度に全部出現しなくなりました。すでに出ているものは残り、後のものは予定通り出現します。\n- [修正] 魔法使い「双子の火」：コピーされた火の壁は説明通り20%のダメージになりました。\n- [調整] 弓手の指ぬき：★が付き、DEX +2が付くようになりました。\n- [修正] スキル名：中国語でAngelusは天使之障壁、Benedictioは聖之祈福になり、他のスキルと名前が重ならなくなりました。\n- [修正] アイテム名：Two-Handed Sword、Tjungkuletti、Gangster Mask、Eagle Eyes、Green Incense、Dark Lord Eggに中国語名が表示されるようになりました。\n- [修正] セーブ保護：古いキャラクターデータが新しい変更を上書きしなくなりました。\n- [修正] 狭い画面の携帯：レベルアップカードの幅を揃え、わずかなはみ出しをなくしました。\n\n## Beta 1.16 · 12/10 — 2026年12月10日\n\n### 改善\n- [改善] カード回収員：カード帳のカードをすべて選択して回収できるようになりました。カードをタップすると1枚選択、もう一度タップで取り消し。＋ －や直接入力で数量を調整できます。回収ポイントはカプラポイントになりました。古い回収ポイントは1:1で自動的にカプラポイントへ移行し、抽選の価格は変わりません（1回100ポイント、10回1,000ポイント）。バフォメットカードと賞品カードは引き続き回収できません。\n- [調整] 「008的牽手」の自動周回：シャーマントーテム、シャーマンキャスター、コボルドの旗、アリの卵を優先して攻撃します。モンスターがプレイヤーに届かないときは、その場に立ち止まり、うろうろしなくなります。\n- [修正] プロンテラ城：プロンテラ城をクリアしたのに2次職を選ぶ前に離れてしまった場合、広場に入るともう一度尋ねられ、その場で選べます。2次職がないキャラクター（忍者、ガンスリンガー）には尋ねません。\n\n## Beta 1.15 · 12/9 — 2026年12月9日\n\n### 修正\n- [修正] 「008的牽手」の自動周回が、ボスやモンスターの地面予告（円・扇形・直線・リング）、時間切れ後の隕石雨、墨の筆跡を避けるようになりました。特殊ギミックにも対応：月夜花の月の鐘の下に入り、封印された鐘ではまずCat O' Nine Tailsを追って倒し、鐘が開いたら下に入ります。燈籠祭の墨の封印、墨洗い、狭まる画框、きれいな筆跡にも対応します。\n- [調整] 自動周回の移動を改善：モンスターの群れの周りを回り、角や壁ではなく空いている場所へ動き、HPが半分を切ると拾うのをやめて生存を優先します。\n- [改善] ゲーム内の中国語テキスト（ショップ、自動周回、セーブコード、宝石商、ガチャ、手紙、通知など）を標準の書き言葉に統一しました。\n\n## Beta 1.14 · 12/9 — 2026年12月9日\n\n### 調整\n- [調整] 「008的牽手」の自動周回が第3階限定ではなくなりました。このキャラがクリア済み（MVP撃破済み）の通常ステージならすべて対象です（第1・2階、アリ地獄、燈籠祭を含む）。ストーリー、MVPの挑戦、エンドレスタワー、パーティーは対象外です。第1・2階でも難易度と5本のスライダーを選べます（4つのチェックは第3階のみ）。\n\n## Beta 1.13 · 12/9 — 2026年12月9日\n\n### 調整\n- [調整] 自動宝箱の選択順を変更：フォーカス ＞ 品質が最も高い ＞ レベルが最も高い（同じアイテムを重ねた回数）。すべて同じなら一番左のカード。自動スキルは従来どおり：フォーカス ＞ +対象数／+投射物 ＞ レベルが最も高い ＞ 品質が最も高い。\n- [新規] 広場の「008的賞賜」がカプラポイントのショップに：「008的祈禱」（1000pt、キャラ専用、倒れたときその場でHP全快で1回復活、1回の冒険で最大1個）、「008的牽手」（自動周回、第3階のみ。難易度・5本のスライダー・4つのチェックを選ぶと移動・スキル・宝箱・神格を自動で連続周回、1回1000pt、いつでも停止可）、「008的秘密」（10000pt）。\n- [新規] 拾得フィルターで除外された通常モンスターの装備は、鉱石商人の買取価格の8割でカプラポイントになり、終了時に入ります（結果画面に表示）。\n\n## Beta 1.12 · 12/9 — 2026年12月9日\n\n### 新機能\n- [新規] オプション → ゲームに「神格を自動選択」を追加（初期設定はオフ）。オンにすると、遠征中に自動スキルがオンの場合、Lv 20 到達時に神格選択画面を出さず、スキルレベルが最も高いスキルを自動で選びます（同レベルなら最初に覚えたもの）。選んだスキルは画面右側に表示されます。神格が未選択（「!」枠）のまま自動スキルやこのオプションをオンにした時や、中断した遠征を再開した時も、すぐに自動選択します。オフ、または自動スキルがオフの時は従来どおり手動で選びます。\n- [調整] 自動スキル・自動宝箱はランダムではなく優先順で選ぶようになりました：フォーカス ＞ +対象数／+投射物 ＞ レベルが最も高い ＞ 品質が最も高い。すべて同じなら一番左のカード。スキルカードのレベルはこの遠征での現在のスキルレベル（新スキルは 0）、宝箱は同じアイテムを重ねた回数です。宝箱アイテムに対象数・投射物はないため、宝箱はレベルと品質で比較します。\n- [調整] プロンテラ広場：MVPの挑戦のNPCを「008的追求者」に改名し、塔の守護者の左に移動。「Ms008」は「008的賞賜」に改名し、ショップが近日公開と案内します。\n\n## Beta 1.11 · 12/8 — 2026年12月8日\n\n### 調整\n- [調整] 第3段階（ゲフェンフィールド、ゴブリンキャンプ、ゴブリンの玉座）のレリック：第3段階のオプション4つをすべてチェックした時のみドロップし、未満ではドロップしません。すべてチェック時の基本確率は変更なし（モンスター5%、ミニボス10%、MVP50%）。\n- [調整] トレジャー率によるレリックへのボーナスを強化：レリック確率×(1 + 4 × トレジャー率 ÷ (1 + トレジャー率))、最大95%。1回あたり最大4個の上限は変更なし。\n\n## Beta 1.10 · 12/8 — 2026年12月8日\n\n### 新機能\n- [新規] 新ステージ「蟻地獄」（モロク砂漠の地下、Lv 30–33、GS 230）を、フェイヨン洞窟とゲフェンフィールドの間に追加。フェイヨン洞窟のMVPを倒すと解放されます（ゲフェンフィールドの解放条件は変更なし）。アンドレ、ピエール、デニロ、ビタタ、孵化するアリの卵が登場し、ミニボスはギアースとマヤーパープル、MVPはマヤー。新カード6枚と新ドロップ（ティアラ、セイフティリング、エルフの耳など）あり。\n- [調整] イージーのドロップを減少：ドロップ倍率は×0.5、難易度スライダーを端まで動かすごとに+0.05（比例計算、5本すべて端で×0.75。メニューの「戦利品×」もイージーの実際の倍率を表示）。装備とカードに適用、ペットの卵は変更なし。ノーマル／ハード／ヘルは変更なし。\n- [調整] ハード／ヘルのドロップ倍率：ハード×1.5、スライダーを端まで動かすごとに+0.3（すべて端で×3）。ヘル×2、1本ごとに+0.5（すべてで×4.5）。装備とカードに適用、ペットの卵は変更なし。メニューの「戦利品×」は実際の倍率を表示。\n- [調整] ハードの1回あたりのモンスタードロップ上限：装備12→20、カード10→15、合計上限は撤廃。イージー／ノーマルは変更なし、ヘルは引き続き上限なし。\n\n### 修正\n- [修正] ハンマーコボルドとメイスコボルドのカードが入れ替わっていた問題を修正。それぞれ見た目に合ったカードを落とします。\n- [修正] レジェンド／レリック装備のスキル詞は、アーチャー系の短剣やガンスリンガー・アーチャーの盾で他職業のスキル（効果なし）が出ることがありました。今後は自分の職業系統のスキルのみ、なければ通常攻撃ダメージ詞になります。既存の装備は変わりません。\n\n## Beta 1.09 · 12/7 — 2026年12月7日\n\n### 新機能\n- [新規] 武器商人に「武器ガチャ」を追加：1回 500 カプラポイント、10回 4,500（通常 5,000、10%オフ）。今の職業が使える第3階の武器だけが出て、バインドなしでバッグに入ります。レリックの天井あり。確率と天井回数は武器商人の確率表を見てください。\n- [調整] ハードはベース経験値とジョブ経験値×1.5、ヘルは×3（イージー・ノーマルは変更なし）。\n- [調整] 2次職キャラは第3階層ステージ（ゲフェン平原・ゴブリンの野営地・ゴブリンの玉座）でジョブLv49まで通常どおり上がります（以前は20）。1次職と他のステージは変更なし。\n\n### 修正\n- [修正] 2次職専用の武器・装備（セージ／プリーストの本、アサシンのカタール、モンクのナックル、バードの鞭など）を誰も装備できなかった問題を修正。その2次職になれば装備できます。\n- [修正] 2次職を選び直したあと、新しい職業で使えない装備は自動で外れてバッグに戻ります。\n\n## Beta 1.08 · 12/7 — 2026年12月7日\n\n### バランス\n- [変更] ハード：モンスターのHPとダメージをノーマルの×2から×1.5に下げました。\n- [変更] ヘル：モンスターのHPとダメージをノーマルの×4から×3に下げました。\n- ドロップのルール、解放条件、1回あたりの上限は変わりません。\n\n## Beta 1.07 · 12/7 — 2026年12月7日\n\n### 修正\n- [修正] ナイトとクルセイダーの騎乗系専門化ツリー（3つのうち1つ目）が進めなくなる不具合を修正しました。一番上の行には 2 ポイントしか振れないのに、2 行目を開くには 5 ポイント必要だったため、永遠に開けませんでした。今は一番上の行をすべて最大にすると次の行が開き、その後の行はこれまで通り 5 ポイントずつ必要です。ほかのツリーは変わりません。\n\n### テストアカウント\n- [変更] テストアカウントのキャラクターを Base Lv 99（ステータスポイントはすべて未振り）にし、2次職のキャラクターは 2次職 Job Lv 50 から始まり、50 のスキルポイントを自由に振れます。\n- [変更] テストアカウントではすべてのステージが解放済み・クリア済みになり、Gearscore も足りている扱いなので、第3階層オプションをすぐ選べます。ヘルモードは自動では解放されません。\n\n## Beta 1.06 · 12/7 — 2026年12月7日\n\n### 修正\n- [修正] Beta 1.05 で、倒したモンスターが何も落とさなくなる不具合を修正しました（経験値・Zeny・カード・装備・ペットの卵・宝石がすべて出ず、遠征中にスキルのレベルを上げられませんでした）。\n\n### カード回収員\n- [変更] 回収ポイントを増やしました：通常カード 10、ミニボスカード 20、MVP カード 100。ガチャは今まで通り 1 回 100 ポイント、1 日 20 回まで、50 回以内に MVP カード確定です。\n\n### 転職\n- [新規] 2次職に転職済みのキャラクターは、スキルツリー画面でカプラポイント 5,000 を使って 2次職を選び直せます（同じ1次職の 2つの 2次職から選択）。2次職のスキルと専門化はリセットされ、2次職は Job Lv 1 からやり直しです。1次職の Job Lv とスキルはそのまま残ります。同じ職業を選んだ場合はポイントを消費しません。\n\n### アカウント\n- [新規] ログイン画面に「テストアカウントに入る」ボタンを追加しました。9 職業のキャラクターが 1人ずつおり、忍者とガンスリンガー以外は 2次職に転職済み（ハードをすぐ選べます）、カプラポイント 100,000 付きです。テストアカウントは進行を一切保存せず、入るたび・ゲームを再起動するたびにリセットされます。セーブコードとセーブファイルも使えません。\n\n## Beta 1.05 · 12/7 — 2026年12月7日\n\n### ドロップ\n- [変更] 同じラン内で、同じカードや同じ装備（武器・防具）が重複してドロップする確率が下がるようになりました：1つ目は通常の確率、1つドロップした後は通常の50%、2つ後は25%、3つ以上は1%になります。ボスやMVPを含むすべてのモンスターが対象で、品質は関係ありません。拾わなかったドロップも数えられ、ランごとにリセットされます。\n- [新規] ラン終了時（クリア・死亡・リタイア）、地面に残っているカード、装備、ペットの卵、宝石、祭りの玉は自動で拾ったことになり、報酬に加算されます。\n\n### 難易度\n- [新規] 難易度画面に「イージー／ノーマル／ハード／ヘル」の4モード。キャラクターごとに解放され、未解放のモードは灰色の鍵付きで選べません。\n- [変更] イージー：装備はエピックまで。レジェンダリーとレリックは出なくなりました（その分はエピック以下に配分）。\n- [新規] ハード（キャラクターが2次職に転職すると解放）：モンスターのHPとダメージ×2。コモン・アンコモン装備は出ず、品質はレア55%／エピック35%／レジェンダリー10%、ドロップ率は同じ。第3階層のレリックは通常の確率で、1回4個の上限なし。通常カードは出ず、カードはこのステージのミニボスカード75%／MVPカード25%（ボス自身のカードはそのまま）、カードのドロップ率は同じ。重複減少と1回あたりの上限はそのまま。\n- [新規] ヘル（ノーマルで5つのスライダーを最大、第3階層オプション4つすべてをオンにしてゴブリンの玉座をクリアすると解放）：HPとダメージ×4。カードはすべてこのステージのMVPカード（確率は同じ、毎回ではありません）。第1・2階層の装備はすべてレジェンダリー、第3階層はすべてレリック。レリック上限、カード・装備の上限、重複減少なし。\n\n### オプション\n- [新規] オプション → ゲームに「カードめくり演出オフ」を追加。レベルアップと宝箱のカード選択でめくり演出を省略し、タップですぐ決定します。\n- [新規] 「ドロップ表示を簡略化」：遠征中にカードや装備を拾っても演出画面を出さず、画面右側に文字だけ表示します（ペットの卵はこれまでどおり表示）。\n- [新規] 「装備の拾得」：すべて／アンコモン以上／レア以上／エピック以上／レジェンダリー以上／レリックのみ。通常モンスター（エリート含む）の装備は、選んだ品質未満なら落ちず、装備数の上限や重複ドロップ減少にも数えません。ボス・ミニボス・MVPの装備とすべてのカードはそのままです。\n\n### 遠征画面\n- [新規] タイマーの下にショートカットボタン：「簡略ドロップ」切り替えと「拾得：すべて」（タップで品質フィルターを切り替え）。オプションの設定と連動します。\n- [新規] 遠征中いつでも「1x」ボタンでゲーム速度を 1x／2x／3x に切り替え可能（通常ステージ、祭りステージ、第3階層。ストーリー、MVPチャレンジ、エンドレスタワー、パーティーはこれまでどおり）。速度は中断セーブと再開にも引き継がれ、難易度画面の速度も連動します。速度を上げてもドロップは減りません。\n\n### セーブ\n- [新規] セーブ画面に「ファイルに保存」：セーブコードを .txt ファイルとして保存（例：DCSurvivors-save-20261207-1043.txt）。「ファイルを読み込む」：ファイルを選ぶとすぐ読み込んで比較を表示し、「セーブを置き換え」で確定。スマホではシステムの保存／ファイル選択画面が開きます（権限は不要）。\n\n### 町\n- [新規] プロンテラ噴水広場に新NPC「カード回収員」：使わないカードをポイントに変換（通常カード1、ミニボスカード2、MVPカード10）し、100ポイントで1回カードを引けます（カード帳に直接追加）。1日20回まで（台湾時間0時リセット）。50回連続でMVPカードが出なければ50回目は必ずMVPカード。確率表は「カードを引く」タブで公開、第3階層のカードは同ランクの第1・2階層カードの半分の確率です。ポイントはアカウントごとに保存されます。\n\n## Beta 1.04 · 12/7 — 2026年12月7日\n\n### セーブ\n- [新規] セーブコード：タイトル画面の上部とオプションに「Saves」ボタンを追加。この端末のセーブ全体（ローカルアカウント、キャラクター、装備、宝石、祭りの玉、カプラのプリセット、設定）を DCS1: で始まるコードに変換し、PC・スマホ・タブレット間で引き継げます。\n- [新規] 読み込み時は、この端末のセーブとコードの内容を並べて比較します。「Replace save」を押すまで何も変わりません。置き換え前に自動でバックアップされ、「Undo last replace」で復元できます。壊れたコードや不完全なコードは拒否され、今のセーブはそのままです。ラン中は置き換えできません。\n\n## Beta 1.03 · 12/6 — 2026年12月6日\n\n### 街\n- [新規] プロンテラ広場の左側に新しいNPC「Ms008」が登場。\n- [変更] ゲーム名を DC Survivors に変更し、サブタイトルも新しくなりました。\n- [新規] スタイリストの特別な染色4種（Blood Savage、Bronze Sentry、Black Guard、Shadow）をオフラインで無料開放。\n- [新規] カプラのプリセットがオフラインで使えるように：キャラクターごとに3枠、アカウントごとに別保存。\n\n### ボス\n- [新規] 中ボス：ゲフェンフィールドの4:30にドラゴンフライ、ゴブリンの野営地の2:00にスチームゴブリンが出現。\n- [新規] 灯籠祭りのエビルスネークロードがスネークロードのペットの卵を落とすように（1% × ドロップ倍率、イージーは半分、所持済みなら落ちません）。\n\n### ティア3のドロップ\n- [変更] ゲフェンフィールド、ゴブリンの野営地、ゴブリンの玉座では一次職の武器と装備が落ちなくなりました。通常モンスターと中ボスは二次職の武器、新装備、ティア3専用だった装備を落とし、MVPはレア装備のみを落とします。ドロップ率は変わりません。\n\n### バランス\n- [調整] 二次職のダメージスキルのダメージ ×1.5（一次職スキルと同じ係数）。\n- [調整] テコンキッド：旋風蹴り、下段蹴り、回し蹴り、カウンター蹴りのダメージ ×2.5。\n- [調整] 拳聖：朔月脚、満月脚のダメージをさらに ×1.3。\n- [調整] ソウルリンカー：蹴りスキルは STR と INT の高い方で計算。\n- [調整] 忍者：苦無投げ、手裏剣投げ ×1.3、雷撃砕、紅炎華 ×2。\n- [調整] ファイアーウォールのダメージ −25%、サイト −15%、ホーリースマイト −25%。\n\n## Beta 1.02 · 12/5 — 2026年12月5日\n\n### 二次職\n- [修正] 転職後のタレントが二次職に切り替わるように：二次職は Job Lv 1 から始まりジョブEXPを獲得（1レベルごとにタレントポイント +1、最大50）。最初に専門化するツリーを1つ選びます。一次職の50/50タレントはそのまま残ります。\n\n### ドロップ\n- [新規] 隠しカードが入手可能に：新たなモンスターの出現と、新MVPのオークヒーロー（ゴブリンの野営地）、オシリス（フェイヨン洞窟）、バフォメット（ゲフェンフィールド）。灯籠祭りでもカードが落ちます。\n- [変更] ボスの装備は各アイテムの基本確率で抽選されるようになり、リストの後ろの装備も落ちます。全体のドロップ率は変わりません。\n- [変更] 1回のランで通常モンスターとエリートが落とす上限：装備12個、カード10枚、合計16。ボスは数えません。\n- [変更] イージーでは装備とペットの卵のドロップ率が通常の半分に。\n- [変更] ティア3で必ずレリックが落ちる仕様を廃止し、通常の品質抽選に。レリック率：通常モンスター0.3%、中ボス0.65%、MVP 1.4%。ティア3のオプションを4つすべてオンにすると5%／10%／50%（イージーは低め）で、発見率でさらに上がります。1回のランで最大4個。\n- [変更] バフォメットカードはMVPの挑戦の勝利でのみ入手：キャラクターごとに1枚目100%、2枚目50%、3枚目25%、4枚目12.5%、最大4枚でキャラクターに紐づきます。\n\n### 新システム\n- [新規] オフライン宝石：ティア3のボスが緑の宝石を落とします（イージーは33%）。宝石商で粉砕・作成・はめ込み・取り外しができます。\n- [新規] オフライン灯籠祭り：祭りの玉はラン終了時に加算され、灯籠祭りの案内人で開けられます。お香を作って焚くとエビルスネークロードが必ず出現（焚かない場合は20%）。\n- [新規] 街のチャットがオフラインで使えるように。/sit とエモーションコマンドに対応。\n- [変更] 噴水のNPCに今のアカウント名が表示されます。\n- [変更] ティア3のステージでも x2／x3 速度が使えます。\n- [改善] メテオストームの新エフェクト：隕石が着弾した瞬間にダメージが入り、衝撃もより派手に。\n- [改善] スマホでもラン中に「ランのダメージ」表を表示可能（オプション › ゲーム）。\n\n### その他\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数上限：各6、合計18。\n- [変更] お祝いの手紙は沈没船クリア後に届き、+7 レリック武器のみになりました。\n\n## Beta 1.01 · 12/4 — 2026年12月4日\n\n- [変更] x2／x3 速度でもドロップ倍率が下がらなくなりました。\n- [新規] オフラインのローカルアカウント：複数のアカウントを作成でき、それぞれ別のセーブを持てます。ログイン中はアカウント名が表示されます。\n- [新規] お祝いの手紙：各キャラクターが郵便屋で +7 レリックの武器と防具を受け取れます。\n- [調整] 城塞の神器のアーマーが品質で増加：コモン +1、アンコモン +2、レア +3、エピック +4、レジェンダリー +5。\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数カードは品質に応じて +1～+4（レジェンダリーでは出ません）。\n- [新規] オプションに「Exit game」ボタンを追加。\n- [新規] キャラクター作成でテコンキッド、忍者、ガンスリンガーを選べるように。\n- [変更] タイトル画面から外部リンクとフッターを削除。\n",__roNewsPT="\n## Beta 1.23 · 16 dez — 16 de dezembro de 2026\n\n### Correções\n- [Correção] Cloaking do assassino e Hiding do ladrão agora partilham o mesmo temporizador de furtividade, usando o que durar mais: atacar e relançar já não te revelam nem encurtam a furtividade. Os efeitos ao sair (o crítico do Cloaking, a emboscada e o leque de facas do Hiding) ativam uma só vez por skill: relançar sem pausa não os repete nem os salta.\n- [Correção] Os bónus de dano, velocidade e crítico do Cloaking e do Enchant Poison passam a ser calculados em separado, em vez de se sobrescreverem ou serem sobrescritos por bónus como Shadowstep; quando vários se aplicam conta o maior, e os valores no ecrã coincidem com o combate.\n\n### Novidades\n- [Novo] A criação do Joalheiro ganha a qualidade Relic: o seu bónus de skill é o dobro do Lendário. Criar custa agora 10 de gem dust e 1000 Pontos Kafra por gema, e o novo botão Criar ×10 cria dez gemas de uma vez, listando cada resultado.\n- [Mudança] As probabilidades são agora Comum 35%, Incomum 30%, Raro 20%, Épico 10,5%, Lendário 3,5%, Relic 1%, com garantia acumulativa: cada criação sem Lendário soma 10 pontos percentuais à sua probabilidade, e cada criação sem Relic soma 1 ponto à sua. A décima criação garante um Lendário e a centésima um Relic; os dois contadores são independentes e cada um reinicia apenas com a sua qualidade. O ecrã do Joalheiro mostra as probabilidades atuais e o progresso da garantia.\n\n### Correções\n- [Correção] Os botões «marcar por qualidade» e «marcar tudo» do separador de partir do Joalheiro deixavam de funcionar quando se tinha uma gema Relic; agora contam as seis qualidades corretamente. Partir gemas uma a uma não estava afetado.\n- [Correção] O botão Criar ×10 agora mostra o custo total (100 de gem dust e 10.000 Pontos Kafra), sem ser preciso calculá-lo.\n- [Correção] Se o guardado falhar (por exemplo, com o armazenamento do navegador cheio), criar e partir agora avisam da falha e cancelam a ação em vez de mostrar sucesso sem adicionar as gemas; não são descontados gem dust, pontos nem progresso de garantia.\n- [Correção] O progresso de garantia é agora verificado ao carregar o save: valores danificados são corrigidos para um intervalo válido e as probabilidades já não podem correr mal.\n- [Correção] Corrigido o botão Criar ×10 que se multiplicava sempre que o Joalheiro era aberto; agora aparece sempre uma única vez.\n- [Correção] Corrigido o cosmético Girassol que não podia ser usado por nenhum job; agora todos os jobs podem usá-lo e vê-lo corretamente na prévia.\n- [Novo] O cronista agora cobre as conquistas do Formigueiro Infernal: vença Maya 1/10/30 vezes, Caçador de Andre (1.000 mortes), Caçador de Vitata (500 mortes), Caça-chefes: Navio Afundado, e cosméticos por vencer cada um dos três chefes 200 vezes (Coroa da Rainha Antiga, Coroa de Mistress, Cartola da Terra). Mortes anteriores contam e as recompensas são desbloqueadas automaticamente ao atingir.\n- [Mudança] O talento final da rota Veneno Ágil do Assassino agora é Detonação Tóxica: quando um golpe de Envenenar deixa 3 cargas do seu veneno em um inimigo, elas explodem: ele sofre de uma vez 60% do dano que restava, e os inimigos a 2 m ou menos sofrem 25%. Só resta a carga mais recente. Cada inimigo pode explodir uma vez a cada 3 s. Quem tinha Impregnação Constante recebe o talento novo no lugar.\n- [Mudança] Com a especialização Venenos, Explosão Tóxica passa os venenos para 2 inimigos a 3,5 m ou menos.\n- [Correção] As setas de Hindsight do Sábio agora escalam com o MATK levando ou não a skill (antes, levando-a, não comiam MATK); dano base de 24 para 12. Mini-chefes e MVPs sofrem 40% do dano das setas de Hindsight e 65% de Vulcão.\n- [Mudança] A tela de título não mostra mais o selo BETA.\n\n\n\n## Beta 1.22 · 14 dez — 14 de dezembro de 2026\n\n### Novidades\n- [Novo] A joalheria agora pode fabricar gemas de skills de segundo job: as gemas vermelhas e amarelas também podem ser feitas para skills de segundo job (a lista de fabricação mostra juntas as skills de primeiro e segundo job). As gemas de skills de primeiro job de Taekwon, Ninja e Gunslinger também foram adicionadas.\n- [Novo] Completar uma fase na dificuldade Inferno agora sempre derruba um ovo de mascote: prefere o ovo do chefe final, depois um ovo da fase que você ainda não tem; se tiver todos, derruba 100 de pó de gema (o suficiente para fabricar uma gema).\n- [Novo] As bolas do Festival das Lanternas aumentam com a dificuldade: no Difícil caem o dobro e no Inferno o triplo (no Normal não muda).\n- [Novo] Os saltos da Sombra errante agora atingem o alvo: o primeiro salto extra atinge com um ataque básico de 1500% e o último com um de 2000%; após o último salto, os ataques básicos causam 2000% do dano por 3 s (antes: 600% por 2 s).\n\n### Melhorias\n- [Melhoria] Mercador: Cart Termination agora dá a Cart Revolution +20% de área em vez de +50% de velocidade de voo. A explosão da Vending causa dano total em todo o círculo, sem cair com a distância (o bônus por durar mais continua). A salpicadura da Mammonite (Maximize Power) sobe para 50% do seu dano e alcança 3 m ao redor do alvo.\n- [Melhoria] Espadachim: o bônus de ataque básico com arma de duas mãos sobe de +91,5% para +125%. Bash demoledor causa +30% de dano, e os inimigos ao redor do alvo recebem 60% de salpicadura (antes 35%). O bônus de dano de Berserk sobe de +20% para +40%. Sword Dance causa +35% de dano.\n- [Melhoria] Deidades de mago: a Deity do Fire Bolt agora é Fire Ball: cada Fire Bolt respinga 30% do seu dano nos inimigos a cerca de 2,67 m do alvo, +2% por nível (substitui Brasas). Chain Lightning agora salta com 50% do dano do raio, +3% por nível (antes 25%, +2% por nível).\n- [Melhoria] Acólito: a salpicadura do Holy Light sobe de 35% para 60% (o alvo principal não muda). A coluna principal do Juízo divino causa +14% de dano (a salpicadura continua 35%). Luz cegadora dá +6% de dano por rank (antes +4%). Lex Aeterna dá +8% por rank contra inimigos marcados (antes +5%). Doble luz agora tem 2 ranks: Holy Light atinge +1 alvo por rank (o número de colunas do Juízo divino não muda). Signum Crucis causa dano ×3 a mortos-vivos: valem o círculo no chão, as colunas do Juízo divino e a explosão do Oratio (a vantagem elemental soma à parte).\n- [Melhoria] Ladrão: cada leque do Fan of Knives causa +25% de dano, e o máximo total de leques sobe para 10 (cartas, talentos, Deity e melhorias da Endless Tower no total). O dano base do Throw Stone é +35%; Piedra certera dá +75% de dano por rank e suas lascas causam 30% do golpe por rank.\n- [Melhoria] Arqueiro: o máximo de rajadas do Arrow Shower sobe para 10 (níveis, cartas, talentos e melhorias da Endless Tower no total).\n- [Melhoria] Cronista: Banish card improvement ganha 2 ranks; no máximo pode ser usado 4 vezes por partida (antes no máximo 2).\n\n## Beta 1.21 · 14 dez — 14 de dezembro de 2026\n\n### Novidades\n- [Novo] A rainha do Formigueiro Infernal em três fases: aos 66% de vida põe ovos que eclodem em Andre se não forem partidos a tempo, e continua a pôr depois; aos 33% toma a forma de ilusão, bate e move-se mais depressa, ataca mais vezes, e só então usa Investida da Rainha.\n- [Novo] Festival das Lanternas: o Evil Snake Lord aparece agora em todas as partidas depois de a White Lady cair, sem incenso e sem sorteio de probabilidade. Chega da mesma forma que antes: o ritual de invocação começa quando a White Lady cai e ele aparece logo a seguir.\n- [Mudança] O incenso do Festival passa a subir o loot: com o incenso aceso, todas as probabilidades de loot dessa partida sobem 200%, equipamento, cartas e ovos de mascote incluídos; o ovo do Evil Snake Lord também conta. Continua a gastar-se um ao entrar e, em grupo, continua a bastar o de um.\n\n### Melhorias\n- [Melhoria] Montado no Peco já não se vê o escudo, como no original. Antes pendia junto às patas do Peco. O escudo continua equipado, com a sua defesa, cartas e skills, e volta a ver-se a pé.\n- [Melhoria] Ore Discovery já é mesmo uma chuva de minério: os pedaços caem do céu e golpeiam ao tocar no chão. Antes saíam espigões de rocha do chão. O dano, o arrefecimento, a área e o empurrão não mudam.\n- [Melhoria] Na lista de personagens todos se veem agora ao mesmo tamanho; uma arma comprida já não encolhe a personagem inteira. A vista no equipamento, nos Cosméticos e no Estilista já não corta lanças nem chapéus altos.\n\n### Correções\n- [Correção] Campos de Geffen: já não estão os dois pedaços de rocha aos lados do caminho do nordeste, a leste do ponto de partida, nem as casas invisíveis que cortavam a passagem junto a eles. Eram restos de um portão que já não está no mapa.\n\n## Beta 1.20 · 13 dez — 13 de dezembro de 2026\n\n### Novidades\n- [Novo] Carta Lorde das Trevas: encaixa em calçado. Ao sofrer dano, 10% de chance de conjurar Chuva de Meteoros Nv 5; os meteoros podem atordoar. É largada pelo Lorde das Trevas.\n- [Novo] Tiro Longo do Arruaceiro: novo talento passivo na especialização Assalto do Arruaceiro. Com um arco equipado, o dano aumenta em 7% / 9% / 11% / 13% / 15% (5 níveis).\n\n### Melhorias\n- [Melhoria] Equipar direto: agora podes equipar um item a partir do detalhe na mochila, sem passar pelos espaços da personagem. Ao trocar, se a peça que tiras tiver cartas encaixadas, serás perguntado se queres passá-las para a nova.\n- [Melhoria] Falcão do caçador: depois de aprender Blitz Beat, o teu falcão pousa junto ao ombro e segue-te; ao usar Blitz Beat, Detecting ou outras skills de falcão, mergulha sobre o alvo e volta ao ombro. Também te acompanha na praça.\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: o afixo de habilidade agora também pode cair numa skill de segunda classe que leves na partida. Antes só contavam as de primeira classe, por isso as personagens que só levavam skills de segunda classe — e todas as katar, livros, soqueiras, instrumentos e chicotes — recebiam sempre um ★ de ataque normal. As relíquias e lendários que já tens não mudam.\n\n## Beta 1.19 · 12 dez — 12 de dezembro de 2026\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: quando um item obtido não pode ser usado pela classe do jogador, o afixo de habilidade passa a sair ao acaso das habilidades das classes que podem usá-lo (também pode sair um afixo de ataque normal), em vez de ser sempre de ataque normal, por isso o ★ continua útil para outra personagem; as relíquias e lendários que já tens não mudam.\n- [Correção] Bash: já não aparece um quadrado branco semitransparente junto ao impacto.\n- [Correção] Aspeto dos escudos: Stone Buckler e Thorny Buckler usam agora o aspeto de Buckler, e Holy Guard e Valkyrie Shield o de Mirror Shield, em vez de aparecerem todos como Guard.\n\n## Beta 1.18 · 11 dez — 11 de dezembro de 2026\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: os afixos de habilidade agora só saem das habilidades ativas que o jogador levou para a partida; se nenhuma se aplicar, o afixo passa a ser de ataque normal, por isso já não pode sair uma habilidade que não levavas e ficar inútil.\n- [Correção] Relíquia ★ / Lendário ★: os itens obtidos fora de uma partida (gacha, recomendações da loja, correio, liquidação de fim de partida, reafixação) usam as habilidades equipadas da personagem; as relíquias e lendários que já tens não mudam.\n- [Correção] Equipamento ★: Blade, Combat Knife e Hurricane Fury já têm a sua ★: Blade dá armadura, Combat Knife reduz o dano recebido e Hurricane Fury reduz o dano recebido e aumenta o alcance; as armas que já tens obtêm-na de imediato.\n\n## Beta 1.17 · 10 dez — 10 de dezembro de 2026\n\n### Correções\n- [Correção] Retomar na 3.ª fase: ao continuar uma partida interrompida, os totens e conjuradores xamânicos já não aparecem todos de uma vez; os que já estavam ficam, e os seguintes aparecem no horário.\n- [Correção] Mago, \"Chamas gêmeas\": as paredes de fogo copiadas agora causam 20% de dano, como diz a descrição.\n- [Mudança] Dedal de arqueiro: agora tem ★ e concede DEX +2.\n- [Correção] Nomes de habilidades: em chinês, Angelus agora é 天使之障壁 e Benedictio agora é 聖之祈福, e já não partilham o nome com outra habilidade.\n- [Correção] Nomes de itens: Two-Handed Sword, Tjungkuletti, Gangster Mask, Eagle Eyes, Green Incense e Dark Lord Egg agora mostram nomes em chinês.\n- [Correção] Proteção de gravação: dados antigos de um personagem já não podem sobrescrever alterações mais recentes.\n- [Correção] Telemóveis estreitos: a largura das cartas de subida de nível está alinhada, sem transbordo leve.\n\n## Beta 1.16 · 10 dez — 10 de dezembro de 2026\n\n### Melhorias\n- [Melhoria] Reciclador de cartas: agora qualquer carta do álbum pode ser selecionada para reciclar. Toque numa carta para selecionar 1, toque de novo para cancelar; use ＋ － ou digite a quantidade. Os pontos do reciclador agora são pontos Kafra: os pontos antigos convertem-se em pontos Kafra 1:1 automaticamente, e os preços dos sorteios não mudam (100 por 1 sorteio, 1.000 por 10). A carta de Baphomet e as cartas de prêmio continuam sem poder ser recicladas.\n- [Mudança] O automático de 008的牽手 agora prioriza totens xamânicos, conjuradores xamânicos, estandartes kobold e ovos de formiga; quando nenhum monstro consegue alcançar o jogador, ele fica parado em vez de vagar.\n- [Correção] Castelo de Prontera: se um personagem concluiu o Castelo de Prontera mas saiu antes de escolher a 2ª classe, ao entrar na praça será perguntado novamente para poder escolhê-la ali. Personagens sem 2ª classe (ninja, justiceiro) não são perguntados.\n\n## Beta 1.15 · 9 dez — 9 de dezembro de 2026\n\n### Correções\n- [Correção] O automático de 008的牽手 agora sai dos avisos no chão de chefes e monstros (círculos, cones, linhas, anéis), da chuva de meteoros e dos traços de tinta, e resolve mecânicas especiais: fica sob o sino de Moonlight Flower; no sino selado persegue primeiro Cat O' Nine Tails e entra quando o sino abre; também resolve os selos de tinta, lavar a tinta, a moldura que fecha e o traço limpo do Festival das Lanternas.\n- [Mudança] Movimento melhor no automático: circula os grupos de monstros, procura espaço livre em vez de cantos e paredes e, com menos de metade da vida, para de pegar itens para sobreviver.\n- [Melhoria] Os textos em chinês do jogo (loja, automático, código de salvamento, joalheiro, gacha, cartas, avisos) agora usam chinês escrito padrão.\n\n## Beta 1.14 · 9 dez — 9 de dezembro de 2026\n\n### Mudanças\n- [Mudança] O automático de 008的牽手 não é mais só para o nível 3: qualquer fase normal que este personagem já superou (MVP vencido) pode ser usada, incluindo níveis 1 e 2, Ant Hell e o Festival das Lanternas. Histórias, o Desafio de MVP, a Endless Tower e grupos não podem. Nos níveis 1 e 2 você ainda escolhe a dificuldade e os 5 controles (as 4 caixas são só do nível 3).\n\n## Beta 1.13 · 9 dez — 9 de dezembro de 2026\n\n### Mudanças\n- [Mudança] Os baús automáticos agora escolhem nesta ordem: Focus > maior qualidade > maior nível (quantas vezes esse mesmo item já foi acumulado); se tudo empatar, a carta mais à esquerda. As habilidades automáticas continuam: Focus > +alvos / +projéteis > maior nível > maior qualidade.\n- [Novo] 008的賞賜, na praça, agora é uma loja de Pontos Kafra: 008的祈禱 (1000, do personagem: revive ali com vida cheia uma vez ao cair, máx. 1 por partida), 008的牽手 (automático, só fases nível 3: escolha dificuldade, os 5 controles e as 4 caixas e o personagem joga sozinho partida após partida, 1000 por partida, pare quando quiser), 008的秘密 (10000).\n- [Novo] O equipamento de monstros normais retirado pelo filtro de coleta vira Pontos Kafra a 80% do preço do Vendedor de minérios, no fim da partida (aparece no resumo).\n\n## Beta 1.12 · 9 dez — 9 de dezembro de 2026\n\n### Novidades\n- [Novo] Opções → Jogo tem uma nova opção \"Divindade automática\" (desligada por padrão). Ligada, e com habilidades automáticas ativas na partida, ao chegar ao Nv 20 a escolha de Divindade não abre: a habilidade de maior nível é escolhida sozinha (no empate, a aprendida primeiro) e um texto no lado direito da tela mostra qual. Se a Divindade ainda estiver pendente (o espaço \"!\") quando você ligar as habilidades automáticas ou esta opção, ou ao retomar uma partida salva, ela é escolhida na hora. Com a opção desligada, ou sem habilidades automáticas, a escolha é manual como antes.\n- [Mudança] Habilidades e baús automáticos não escolhem mais ao acaso. Seguem uma prioridade: Focus > +alvos / +projéteis > maior nível > maior qualidade; se tudo empatar, a carta mais à esquerda. Nas cartas de habilidade, o nível é o atual da habilidade nesta partida (uma nova conta como 0); nos baús, quantas vezes esse mesmo item já foi acumulado. Itens de baú nunca dão alvos nem projéteis, então os baús comparam nível e qualidade.\n- [Mudança] Praça de Prontera: a NPC do Desafio de MVP agora se chama \"008的追求者\" e fica à esquerda do Guardião da Torre; \"Ms008\" agora é \"008的賞賜\" e avisa que a loja chega em breve.\n\n## Beta 1.11 · 8 dez — 8 de dezembro de 2026\n\n### Mudanças\n- [Mudança] Relíquias na fase 3 (Campos de Geffen, Acampamento goblin, Trono goblin): só caem com as 4 opções da fase 3 marcadas; com menos, não cai nenhuma. As chances base com as 4 marcadas não mudam (monstros 5%, mini-chefes 10%, MVP 50%).\n- [Mudança] A taxa de tesouro aumenta mais as Relíquias: chance ×(1 + 4 × taxa de tesouro ÷ (1 + taxa de tesouro)), até 95%. O limite de 4 Relíquias por partida não muda.\n\n## Beta 1.10 · 8 dez — 8 de dezembro de 2026\n\n### Novidades\n- [Novo] Nova fase: Formigueiro Infernal (sob o deserto de Morroc, Nv 30–33, GS 230), entre a Caverna de Payon e os Campos de Geffen. Abre ao derrotar o MVP da Caverna de Payon (os Campos de Geffen abrem como antes). Andre, Piere, Deniro, Vitata e Ovos de Formiga que chocam, com Giearth e Maya Púrpura como minichefes e Maya como MVP; 6 cartas novas e drops novos (ex.: Tiara, Anel de Defesa, Orelhas de Elfo).\n- [Mudança] Menos drops no Fácil: o multiplicador passa a ×0,5, +0,05 por controle de dificuldade levado até o fim (proporcional; os 5 no fim = ×0,75; o Saque × do menu agora mostra o valor real do Fácil), para equipamentos e cartas; ovos de mascote não mudam. Normal/Difícil/Inferno iguais.\n- [Mudança] Multiplicador de saque no Difícil/Inferno: Difícil ×1,5, +0,3 por controle levado até o fim (todos no fim ×3); Inferno ×2, +0,5 por controle (todos ×4,5). Equipamentos e cartas; ovos de mascote não mudam; o Saque × do menu mostra o valor real.\n- [Mudança] Limites de drops de monstros por partida no Difícil: equipamento 12→20, cartas 10→15, sem limite combinado. Fácil/Normal iguais; Inferno continua sem limites.\n\n### Correções\n- [Correção] O Kobold do Martelo e o Kobold da Maça soltavam a carta um do outro; agora cada um solta a carta que combina com a aparência.\n- [Correção] Afixos de habilidade de Lendário/Relíquia podiam sair com habilidade de outra classe (inútil para você) em adagas de Arqueiro e escudos de Pistoleiro/Arqueiro; agora só saem habilidades da sua linha de classe ou, se não houver, dano de ataque básico. Equipamentos que você já tem não mudam.\n\n## Beta 1.09 · 7 dez — 7 de dezembro de 2026\n\n### Novidades\n- [Novo] O Armeiro agora tem Sorteio de armas: 500 Pontos Kafra por um, 4.500 por dez (antes 5.000, -10%). Só armas de nível 3 que sua classe atual usa, não vinculadas, direto para a mochila. Há garantia de Relíquia; as chances e a garantia exatas estão na tabela do Armeiro.\n- [Mudança] No Difícil a EXP de Base e de Classe é ×1,5 e no Inferno ×3 (Fácil e Normal iguais).\n- [Mudança] Personagens de 2ª classe nas fases de nível 3 (Campo de Geffen, Acampamento e Trono goblin) sobem a Classe em ritmo normal até Nv 49 em vez de 20; 1ª classe e outras fases iguais.\n\n### Correções\n- [Correção] Armas e equipamentos exclusivos da 2ª classe (ex.: livros de Sábio/Sacerdote, katares de Mercenário, soqueiras de Monge, chicotes de Bardo) não podiam ser equipados; agora funcionam ao ter essa 2ª classe.\n- [Correção] Ao trocar a 2ª classe, o equipamento que a nova classe não pode usar é retirado e volta para a mochila.\n\n## Beta 1.08 · 7 dez — 7 de dezembro de 2026\n\n### Equilíbrio\n- [Mudança] Difícil: vida e dano dos monstros caem de ×2 para ×1,5 do Normal.\n- [Mudança] Inferno: vida e dano dos monstros caem de ×4 para ×3 do Normal.\n- Regras de drop, condições de desbloqueio e limites por partida continuam iguais.\n\n## Beta 1.07 · 7 dez — 7 de dezembro de 2026\n\n### Correções\n- [Correção] A árvore de especialização montada do Cavaleiro e do Cruzado (a primeira das três) travava: a primeira fileira só aceita 2 pontos, mas a segunda pedia 5, então nunca abria. Agora a fileira seguinte abre quando a primeira está completa, e cada fileira depois continua pedindo 5 pontos a mais. As outras árvores não mudam.\n\n### Conta de teste\n- [Mudança] Os personagens da conta de teste agora são Base Nv 99 (com todos os pontos de atributo livres), e os de 2ª classe começam com a 2ª classe em Job Nv 50 e 50 pontos de talento livres.\n- [Mudança] Na conta de teste todos os estágios estão desbloqueados e marcados como concluídos, e o Gearscore conta como suficiente, então dá para escolher as opções de nível 3 logo de cara. O modo Inferno não é desbloqueado sozinho.\n\n## Beta 1.06 · 7 dez — 7 de dezembro de 2026\n\n### Correções\n- [Correção] Corrigido um erro da Beta 1.05 em que os monstros derrotados não deixavam nada cair: nem EXP, nem Zeny, cartas, equipamentos, ovos de mascote ou gemas, por isso as habilidades não subiam de nível na partida.\n\n### Reciclador de Cartas\n- [Mudança] Reciclar dá mais pontos: cartas normais 10, de minichefe 20 e de MVP 100. Cada sorteio continua custando 100 pontos, até 20 por dia, com carta de MVP garantida em até 50 sorteios.\n\n### Classes\n- [Novo] Um personagem que já tem 2ª classe pode trocá-la na tela de talentos por 5.000 Pontos Kafra (entre as duas 2ªs classes da mesma 1ª classe). Os talentos e a especialização da 2ª classe são zerados e ela volta ao Job Nv 1; o nível e os talentos da 1ª classe continuam. Escolher a mesma classe não custa nada.\n\n### Contas\n- [Novo] A tela de login tem o botão \"Entrar na conta de teste\": um personagem de cada uma das 9 classes, todos com 2ª classe exceto Ninja e Justiceiro (o modo Difícil já fica disponível), e 100.000 Pontos Kafra. A conta de teste nunca salva o progresso: ela é reiniciada sempre que você entra ou reabre o jogo, e não dá para usar códigos nem arquivos de save nela.\n\n## Beta 1.05 · 7 dez — 7 de dezembro de 2026\n\n### Loot\n- [Mudança] Na mesma partida, repetir a mesma carta ou o mesmo equipamento (armas e armaduras) fica cada vez mais raro: o primeiro cai com a chance normal, depois 50 % dela após cair 1, 25 % após 2 e só 1 % após 3 ou mais. Vale para todos os monstros, chefes e MVPs incluídos, qualquer que seja a qualidade. O que você não pegar também conta, e tudo zera a cada partida.\n- [Novo] Ao terminar uma partida (vitória, morte ou desistência), cartas, equipamentos, ovos de pet, gemas e bolas do Festival que ficaram no chão são coletados automaticamente e entram nas recompensas.\n\n### Dificuldade\n- [Novo] A janela de dificuldade agora tem quatro modos: Fácil / Normal / Difícil / Inferno, desbloqueados por personagem. Os bloqueados ficam cinza com cadeado e não podem ser escolhidos.\n- [Mudança] Fácil: equipamento vai no máximo até Épico; não caem mais Lendário nem Relíquia (a parte deles vai para Épico ou abaixo).\n- [Novo] Difícil (desbloqueia após a 2ª classe do personagem): vida e dano dos monstros ×2. Sem equipamento Comum ou Incomum: Raro 55% / Épico 35% / Lendário 10%, mesma chance de queda; Relíquia do nível 3 na chance de sempre e sem limite de 4. Sem cartas normais: cada carta é de minichefe da fase (75%) ou de MVP (25%) (chefes continuam soltando a própria), mesma chance. Redução de repetidos e limites por partida continuam.\n- [Novo] Inferno (desbloqueia ao vencer o Trono Goblin no Normal com os 5 controles no máximo e as 4 opções do nível 3): vida e dano ×4. Toda carta que cai é uma carta MVP da fase (mesma chance, não em toda morte); todo equipamento do nível 1–2 é Lendário e do nível 3 é Relíquia. Sem limite de Relíquia, sem limites de cartas ou equipamentos e sem redução de repetidos.\n\n### Opções\n- [Novo] Opções → Jogo: \"Sem animação de cartas\". As cartas de subida de nível e de baú não viram: um toque e já vale.\n- [Novo] \"Saque compacto\": ao pegar cartas ou equipamentos na partida, não abre mais a tela de exibição, só um texto no lado direito da tela (ovos de mascote continuam aparecendo).\n- [Novo] \"Pegar equipamento\": Tudo / Incomum ou melhor / Raro ou melhor / Épico ou melhor / Lendário ou melhor / Só Relíquia. Equipamento de monstros normais (elites inclusos) abaixo dessa qualidade não cai e não conta no limite de equipamentos nem na redução de repetidos. Equipamento de chefes, minichefes e MVPs e todas as cartas não mudam.\n\n### Tela da partida\n- [Novo] Botões rápidos abaixo do tempo: \"Saque compacto\" e \"Pegar: Tudo\" (toque para trocar o filtro de qualidade), ligados às opções.\n- [Novo] Troque a velocidade a qualquer momento na partida com o botão \"1x\": 1x / 2x / 3x (fases normais, do Festival e do nível 3; história, Desafio MVP, Endless Tower e grupo continuam como antes). A velocidade fica salva na partida e ao continuar, e a janela de dificuldade acompanha. Acelerar nunca reduz o saque.\n\n### Saves\n- [Novo] A janela de saves ganhou \"Salvar em arquivo\": grava o código como arquivo .txt (ex.: DCSurvivors-save-20261207-1043.txt), e \"Carregar arquivo\": escolha o arquivo e ele é lido e comparado na hora; depois confirme com \"Substituir\". No celular abre a tela do sistema para salvar ou escolher arquivos, sem permissões.\n\n### Cidade\n- [Novo] Novo NPC na praça da fonte de Prontera, o \"Reciclador de Cartas\": transforme cartas que você não usa em pontos (normais 1, de minichefe 2, de MVP 10) e gaste 100 pontos por sorteio para ganhar uma carta aleatória direto no álbum. Até 20 sorteios por dia (reinicia às 00:00 no horário de Taiwan); se 50 sorteios seguidos não derem carta MVP, o 50º é uma carta MVP. A tabela de chances fica na aba de sorteio; cartas do nível 3 saem com metade da chance das de nível 1–2 do mesmo grau. Os pontos são separados por conta.\n\n## Beta 1.04 · 7 dez — 7 de dezembro de 2026\n\n### Saves\n- [Novo] Códigos de save: novo botão \"Saves\" no topo da tela inicial e em Opções. Ele transforma tudo o que está salvo neste aparelho (contas locais, personagens, equipamentos, gemas, bolas do Festival, predefinições Kafra e configurações) em um código que começa com DCS1:, para levar seu progresso entre PC, celular e tablet.\n- [Novo] Ao importar, o save deste aparelho e o do código aparecem lado a lado; nada muda até você tocar em \"Replace save\". O save antigo é copiado automaticamente e \"Undo last replace\" o traz de volta. Códigos quebrados ou incompletos são recusados sem mexer no seu save. Não dá para substituir no meio de uma partida.\n\n## Beta 1.03 · 6 dez — 6 de dezembro de 2026\n\n### Cidade\n- [Novo] Nova NPC, \"Ms008\", no lado esquerdo da praça de Prontera.\n- [Mudança] O jogo agora se chama DC Survivors, com novo subtítulo.\n- [Novo] As 4 tinturas especiais da Estilista (Blood Savage, Bronze Sentry, Black Guard, Shadow) ficam grátis offline.\n- [Novo] As predefinições Kafra funcionam offline: 3 espaços por personagem, separados por conta.\n\n### Chefes\n- [Novo] Minichefes: Libélula nos Campos de Geffen aos 4:30 e Goblin Steamrider no Acampamento Goblin aos 2:00.\n- [Novo] O Senhor Serpente Maligno do Festival das Lanternas pode dropar o ovo do mascote Snake Lord (1% × multiplicador de loot, metade no Fácil, não se você já tiver).\n\n### Loot do tier 3\n- [Mudança] Campos de Geffen, Acampamento Goblin e Trono Goblin não dropam mais armas e equipamentos de 1ª classe. Monstros e minichefes dropam armas de 2ª classe, equipamentos novos e as peças que já eram exclusivas do tier 3; os MVPs dropam só itens raros. As chances não mudam.\n\n### Balanceamento\n- [Mudança] Skills de dano de 2ª classe causam ×1,5 de dano (o mesmo fator que as de 1ª já tinham).\n- [Mudança] Taekwon: Chute do Tornado, Patada Voadora, Rasteira e Contrachute causam ×2,5 de dano.\n- [Mudança] Mestre Taekwon: Eclipse Lunar e Chute Lunar recebem mais ×1,3.\n- [Mudança] Espiritualista: os chutes usam o maior valor entre STR e INT.\n- [Mudança] Ninja: Arremessar Kunai e Arremessar Shuriken ×1,3; Descarga Elétrica e Pétalas Flamejantes ×2.\n- [Mudança] Barreira de Fogo −25% de dano, Chama Reveladora −15%, Golpe Sagrado −25%.\n\n## Beta 1.02 · 5 dez — 5 de dezembro de 2026\n\n### 2ª classe\n- [Correção] Depois da troca de classe, os talentos seguem a 2ª classe: ela começa no Job Lv 1 e ganha EXP de classe (+1 ponto de talento por nível, até 50); primeiro escolha uma árvore de especialização. Os talentos 50/50 da 1ª classe são mantidos.\n\n### Loot\n- [Novo] As cartas ocultas agora podem ser obtidas: novos monstros e novos MVPs Orc Herói (Acampamento Goblin), Osíris (Caverna de Payon) e Bafomé (Campos de Geffen); o Festival das Lanternas também dropa cartas.\n- [Mudança] O equipamento dos chefes é sorteado pela chance base de cada peça, então as do fim da lista também caem; a chance total não muda.\n- [Mudança] Limite por partida para drops de monstros e elites: 12 equipamentos, 10 cartas, 16 no total. Chefes não contam.\n- [Mudança] No Fácil, equipamentos e ovos de mascote caem com metade da chance do Normal.\n- [Mudança] O tier 3 não dropa mais só Relíquia; a qualidade é sorteada normalmente. Chance de Relíquia: monstros 0,3%, minichefes 0,65%, MVPs 1,4%; com as 4 opções do tier 3, 5% / 10% / 50% (menor no Fácil), e a Descoberta aumenta ainda mais. No máximo 4 Relíquias por partida.\n- [Mudança] A Carta Bafomé só vem ao vencer o Desafio de MVP: por personagem 100% na 1ª, 50% na 2ª, 25% na 3ª, 12,5% na 4ª, no máximo 4, vinculadas ao personagem.\n\n### Sistemas novos\n- [Novo] Gemas offline: chefes do tier 3 dropam uma gema verde (33% no Fácil) e o Joalheiro pode quebrar, criar, encaixar e remover gemas.\n- [Novo] Festival das Lanternas offline: as Bolas do Festival entram na conta no fim da partida e são abertas com a Anfitriã do Festival; com Incenso aceso o Senhor Serpente Maligno sempre aparece (20% sem).\n- [Novo] O chat da cidade funciona offline, com /sit e os comandos de expressão.\n- [Mudança] A NPC da fonte mostra o nome da sua conta.\n- [Mudança] Os estágios do tier 3 também podem ser jogados em x2 / x3.\n- [Melhoria] Novo efeito da Chuva de Meteoros: o dano acontece no instante em que o meteoro cai, com impacto mais visível.\n- [Melhoria] A tabela \"Dano da partida\" também aparece no celular durante a partida (Opções › Jogo).\n\n### Outros\n- [Mudança] Alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago: até 6 cada, 18 no total.\n- [Mudança] A carta de comemoração chega depois de vencer o Navio Naufragado e traz só a arma +7 Relíquia.\n\n## Beta 1.01 · 4 dez — 4 de dezembro de 2026\n\n- [Mudança] Jogar em x2 / x3 não reduz mais o multiplicador de loot.\n- [Novo] Contas locais offline: crie várias contas, cada uma com seu save; o nome da conta aparece quando você entra.\n- [Novo] Carta de comemoração: cada personagem pega uma arma e uma armadura +7 Relíquia com o Carteiro.\n- [Mudança] A armadura do Artefato do Baluarte cresce com a qualidade: Comum +1, Incomum +2, Raro +3, Épico +4, Lendário +5.\n- [Mudança] As cartas de alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago dão +1 a +4 conforme a qualidade (nunca no Lendário).\n- [Novo] Botão \"Exit game\" em Opções.\n- [Novo] Taekwon, Ninja e Justiceiro podem ser escolhidos na criação de personagem.\n- [Mudança] Links externos e o rodapé foram removidos da tela inicial.\n";function __roNewsTail(a){const i=a.indexOf("\n## 1.0 ");return i<0?"":a.slice(i)}/* Chris chris28 (Beta 1.06, 2026-12-07): test account (progress never saved) + 2nd-job re-pick for Kafra points. Our own code. */
+var __roNewsJA="\n## 1.23 · 12/16 — 2026年12月16日\n\n### 修正\n- [修正] アサシンのクローキングとシーフのハイディングは、長い方を基準に同じ隠形時間を共有するようになりました。攻撃や再使用で姿が現れたり、隠形時間が短くなったりしません。出現時の効果（クローキングのクリティカル、ハイディングの奇襲とナイフファン）はスキルごとに1回だけ発動し、途切れなく再使用しても重複や漏れがありません。\n- [修正] クローキングとエンチャントポイズンのダメージ、速度、クリティカルのボーナスは個別に計算されるようになり、互いに上書きしたり、シャドウステップなどのボーナスに上書きされたりしません。複数が同時にある場合は最も高いものが適用され、画面表示と実際の計算が一致します。\n\n### 追加\n- [追加] 宝石商の製作に「レリック」級が追加されました。スキルボーナスはレジェンダリーの2倍です。製作コストは1回につき宝石の粉10とカプラポイント1000になり、「10回作る」ボタンで一度に10個製作して結果を一覧表示できます。\n- [調整] 製作確率はコモン35%、アンコモン30%、レア20%、エピック10.5%、レジェンダリー3.5%、レリック1%になり、累積天井が付きました。レジェンダリーが出ないたびにその確率が10ポイント、レリックが出ないたびに1ポイント上がります。10回目でレジェンダリー、100回目でレリックが確定します。2つのカウンターは別々に数え、それぞれ自分の品質が出た時だけリセットされます。宝石商の画面には現在の確率と天井の進み具合が表示されます。\n\n### 修正\n- [修正] 宝石商の分解タブで「品質で選択」と「すべて選択」が、レリック級の宝石を持っていると使えなくなる問題を修正しました。6つの品質すべてが正しく数えられます。1つずつ分解する操作には影響ありませんでした。\n- [修正] 「10回作る」ボタンに合計コスト（宝石の粉100とカプラポイント10,000）が表示されるようになりました。\n- [修正] セーブに失敗した場合（ブラウザの保存容量不足など）、製作と分解は失敗を明示してその操作を取り消すようになりました。成功したように見えて宝石が入らないことはありません。宝石の粉、カプラポイント、天井の進み具合も減りません。\n- [修正] 天井の進み具合はロード時に値が正常か確認されるようになり、壊れたセーブの値は有効な範囲に直されます。製作確率が異常になることはありません。\n- [修正] 宝石商を開くたびに「10回作る」ボタンが増えていく問題を修正しました。今後は開く回数にかかわらず1つだけ表示されます。\n- [修正] ひまわりコスチュームがどのジョブでも着用できなかった問題を修正しました。今後は全ジョブで着用でき、プレビューにも正しく表示されます。\n- [追加] 事蹟記録者にアリ地獄の実績が追加：マヤ撃破1／10／30回、アンドレハンター（1,000体）、ビタタハンター（500体）、ボスハンター：沈没船、そして3体のボス各200回撃破のコスチューム報酬（古代女王の王冠、ミストレスの王冠、大地のシルクハット）。過去の撃破数も計算され、到達した報酬は自動で解放される。\n- [調整] アサシン「毒の起爆」への変更：「俊敏な毒」ルートの最終タレントが毒の起爆になった。インベナムの攻撃で敵の毒が3重になると爆発し、その敵は毒の残りダメージの60%を一度に受け、2m以内の敵は25%を受ける。最も新しい毒だけが1つ残り、同じ敵が爆発するのは3秒に1回まで。「不断の塗布」を取得していたアサシンはそのまま新しいタレントに置き換わる。\n- [調整] 毒専門のアサシンは、ベナムスプラッシャーで移る毒が3.5m以内の敵2体まで届く。\n- [修正] セージのオートスペルの魔法矢が、スキルを持っていてもいなくても魔攻で伸びるようになった（以前は持っていると魔攻が乗らなかった）。基礎ダメージは24から12に変更。小ボスとMVPが受けるオートスペルの魔法矢のダメージは40%、ボルケーノは65%になった。\n- [調整] タイトル画面にBETAバッジが表示されなくなった。\n- [修正] ゲームが読み込めない問題を修正：アントヘル実績の見た目3種のアイコンが欠けており、読み込みが中断していた。アイコンを追加し、1つのアイコンの失敗でゲームに入れなくなることもなくなった。\n- [調整] 最新情報のバージョン見出しにBetaの文字を表示しなくなった（バージョン番号のみ）。\n\n\n\n## 1.22 · 12/14 — 2026年12月14日\n\n### 追加\n- [追加] 宝石店で二次職スキルの宝石も作れるようになりました。赤と黄色の宝石は二次職スキル用にも製作でき、製作リストには一次職と二次職のスキルが並びます。テコンキッド、忍者、ガンスリンガーの一次職スキル宝石も追加されました。\n- [追加] 地獄難易度でステージをクリアすると、必ずペットの卵がドロップします。最終ボスの卵が優先され、次にそのステージの未所持の卵、すべて所持している場合は代わりに宝石の粉100（宝石1個の製作分）がドロップします。\n- [追加] ランタン祭りのボールは難易度で増えます。困難では2倍、地獄では3倍ドロップします（通常は変更なし）。\n- [追加] 遊蕩暗影の跳躍が対象を攻撃するようになりました。最初の追加跳躍は1500%の通常攻撃、最後の跳躍は2000%の通常攻撃を与えます。最後の跳躍の後、通常攻撃は3秒間2000%のダメージになります（以前は600%、2秒）。\n\n### 改善\n- [改善] 商人：カートターミネーションは、カートレボリューションの飛行速度+50%の代わりに範囲+20%になりました。露店の爆発は円全体に全額ダメージを与え、距離による減衰がなくなりました（長く持続するほど強くなる部分は残ります）。メマーナイトの跳ね返り（マキシマイズパワー）はダメージの50%に上がり、対象の周囲3mまで届きます。\n- [改善] 剣士：両手武器の通常攻撃ボーナスが+91.5%から+125%に上がりました。粉碎狂撃はダメージ+30%、対象の周囲の敵への跳ね返りが35%から60%に上がりました。狂暴のダメージボーナスが+20%から+40%に上がりました。剣舞のダメージ+35%。\n- [改善] 魔法師の神祇：ファイアーボルトの神祇はファイアーボールになりました。ファイアーボルトが命中するたび、対象の周囲約2.67m以内の敵に30%のダメージを与え、レベルごとに+2%（残り火の代わり）。連鎖閃電は跳躍ごとに50%のダメージ、レベルごとに+3%になりました（以前は25%、レベルごとに+2%）。\n- [改善] 服事：ホーリーライトの跳ね返りが35%から60%に上がりました（主対象は変更なし）。神聖審判の主柱ダメージ+14%（跳ね返りは35%のまま）。致盲之光はランクごとにダメージ+6%（以前+4%）。Lex Aeternaはマークされた敵に対してランクごとに+8%（以前+5%）。二重の光は最大2ランクになり、ランクごとにホーリーライトの対象+1（神聖審判の柱の数は変更なし）。Signum Crucisは不死族に×3ダメージを与えます。地面の円、神聖審判の柱、Oratioの爆発すべてに適用されます（属性相性は別途加算）。\n- [改善] 盗賊：飛刀扇の各扇のダメージ+25%、合計の上限が10扇に上がりました（カード、天賦、神祇、無限の塔の強化の合計）。石投げの基礎ダメージ+35%。精準投石はランクごとにダメージ+75%、破片はランクごとに命中ダメージの30%。\n- [改善] 弓箭手：箭雨の合計輪数の上限が10に上がりました（レベル、カード、天賦、無限の塔の強化の合計）。\n- [改善] 記録者：強化除外に2ランク追加され、最大まで買うと1回のランで4回使えます（以前は最大2回）。\n\n## 1.21 · 12/14 — 2026年12月14日\n\n### 追加\n- [追加] 蟻地獄の女王が三段階になりました。HP66%で産卵し、卵は壊さないとアンドレに孵化します。その後も産卵を続けます。HP33%で幻影の姿になり、攻撃と移動が速く、技の頻度も上がり、女王の突撃はこの段階でのみ使います。\n- [追加] ランタンフェスティバル：Evil Snake Lordが、White Ladyを倒した後に毎回必ず出現するようになりました。お香も確率判定も不要です。出現の仕方は今までと同じで、White Ladyが倒れると召喚の儀式が始まり、その直後に現れます。\n- [調整] ランタンフェスティバルのお香は、ドロップ率を上げる効果に変わりました。お香を焚くと、そのランではすべてのドロップ率が200%上がります（装備・カード・ペットの卵を含み、Evil Snake Lordのペットの卵も対象です）。入場時に1本使う点と、パーティーでは誰か1人が焚けば十分な点は変わりません。\n\n### 改善\n- [改善] ペコペコ騎乗中は盾が表示されなくなりました。原作と同じです。以前はペコペコの脚元に垂れていました。盾は装備したままで、防御・カード・スキルはそのまま有効です。降りると再び表示されます。\n- [改善] 鉱石発見が本当の鉱石の雨になりました。鉱石が空から落ち、着地した時にダメージを与えます。以前は地面から石の棘が出ていました。ダメージ・クールダウン・範囲・ノックバックは変わりません。\n- [改善] キャラクターリストでは全員が同じ大きさで表示されるようになりました。長い武器でキャラクター全体が縮むことはありません。装備・コスメ・美容師のプレビューで槍や高い帽子が切れることもなくなりました。\n\n### 修正\n- [修正] ゲフェンフィールド：スタート地点の東、北東の小道の両側にあった二つの岩と、そのそばで道を塞いでいた見えないマスを取り除きました。すでに地図にない門の残骸でした。\n\n## 1.20 · 12/13 — 2026年12月13日\n\n### 追加\n- [追加] ダークロードカード：靴に挿せます。ダメージを受けた時に10%の確率でメテオストーム Lv 5が発動し、隕石は敵をスタンさせることがあります。ダークロードがドロップします。\n- [追加] ローグ遠射：ローグの「突撃」専門に新しいパッシブタレントを追加。弓を装備している間、ダメージが 7%／9%／11%／13%／15% 上昇します（全 5 ランク）。\n\n### 改善\n- [改善] 直接装備：バックパックのアイテム詳細から直接装備できるようになりました。キャラクターのスロットを経由する必要はありません。交換時、外す装備にカードが挿さっている場合は、新しい装備へ移すか確認されます。\n- [改善] ハンターの鷹：ブリッツビートを習得すると、鷹が肩のそばに止まってついてきます。ブリッツビートやディテクティングなどの鷹スキルを使うと、目標へ急降下して肩に戻ります。広場でも連れていけます。\n\n### 修正\n- [修正] 聖遺物★／伝説★：スキル付与が、そのランに持ち込んだ2次職スキルにも付くようになりました。以前は1次職スキルだけが対象で、2次職スキルだけを持ち込むキャラクターと、カタール・本・拳・楽器・鞭は常に通常攻撃の★になっていました。すでに持っている聖遺物／伝説は変わりません。\n\n## 1.19 · 12/12 — 2026年12月12日\n\n### 修正\n- [修正] 聖遺物★／伝説★：ドロップした装備がプレイヤーの職業で使えない場合、スキル付与はその装備を使える職業のスキルの中からランダムに選ばれるようになりました（通常攻撃の付与になることもあります）。常に通常攻撃になることはなくなり、別のキャラクターに渡しても★が役立ちます。すでに持っている聖遺物／伝説は変わりません。\n- [修正] バッシュ：命中時に横へ半透明の白い四角が出なくなりました。\n- [修正] 盾の見た目：Stone BucklerとThorny BucklerはBucklerの見た目に、Holy GuardとValkyrie ShieldはMirror Shieldの見た目になりました。すべてGuardの見た目になることはなくなりました。\n\n## 1.18 · 12/11 — 2026年12月11日\n\n### 修正\n- [修正] 聖遺物★／伝説★：スキル付与は、その周回に持って行ったアクティブスキルの中からのみ選ばれるようになりました。該当するものがない場合は通常攻撃の付与になり、持って行っていないスキルの付与が出て無駄になることはなくなりました。\n- [修正] 聖遺物★／伝説★：周回以外での入手（ガチャ、ショップのおすすめ、メール、周回終了時の精算、付け直し）は、キャラクターの装備中のスキルを対象にします。すでに持っている聖遺物／伝説は変わりません。\n- [修正] 装備★：Blade、Combat Knife、Hurricane Furyに★が付きました。Bladeは防御力、Combat Knifeは被ダメージ軽減、Hurricane Furyは被ダメージ軽減と範囲拡大です。すでに持っている武器にもすぐ反映されます。\n\n## 1.17 · 12/10 — 2026年12月10日\n\n### 修正\n- [修正] 第3階の再開：中断した周回を再開したとき、シャーマントーテムとシャーマンキャスターが一度に全部出現しなくなりました。すでに出ているものは残り、後のものは予定通り出現します。\n- [修正] 魔法使い「双子の火」：コピーされた火の壁は説明通り20%のダメージになりました。\n- [調整] 弓手の指ぬき：★が付き、DEX +2が付くようになりました。\n- [修正] スキル名：中国語でAngelusは天使之障壁、Benedictioは聖之祈福になり、他のスキルと名前が重ならなくなりました。\n- [修正] アイテム名：Two-Handed Sword、Tjungkuletti、Gangster Mask、Eagle Eyes、Green Incense、Dark Lord Eggに中国語名が表示されるようになりました。\n- [修正] セーブ保護：古いキャラクターデータが新しい変更を上書きしなくなりました。\n- [修正] 狭い画面の携帯：レベルアップカードの幅を揃え、わずかなはみ出しをなくしました。\n\n## 1.16 · 12/10 — 2026年12月10日\n\n### 改善\n- [改善] カード回収員：カード帳のカードをすべて選択して回収できるようになりました。カードをタップすると1枚選択、もう一度タップで取り消し。＋ －や直接入力で数量を調整できます。回収ポイントはカプラポイントになりました。古い回収ポイントは1:1で自動的にカプラポイントへ移行し、抽選の価格は変わりません（1回100ポイント、10回1,000ポイント）。バフォメットカードと賞品カードは引き続き回収できません。\n- [調整] 「008的牽手」の自動周回：シャーマントーテム、シャーマンキャスター、コボルドの旗、アリの卵を優先して攻撃します。モンスターがプレイヤーに届かないときは、その場に立ち止まり、うろうろしなくなります。\n- [修正] プロンテラ城：プロンテラ城をクリアしたのに2次職を選ぶ前に離れてしまった場合、広場に入るともう一度尋ねられ、その場で選べます。2次職がないキャラクター（忍者、ガンスリンガー）には尋ねません。\n\n## 1.15 · 12/9 — 2026年12月9日\n\n### 修正\n- [修正] 「008的牽手」の自動周回が、ボスやモンスターの地面予告（円・扇形・直線・リング）、時間切れ後の隕石雨、墨の筆跡を避けるようになりました。特殊ギミックにも対応：月夜花の月の鐘の下に入り、封印された鐘ではまずCat O' Nine Tailsを追って倒し、鐘が開いたら下に入ります。燈籠祭の墨の封印、墨洗い、狭まる画框、きれいな筆跡にも対応します。\n- [調整] 自動周回の移動を改善：モンスターの群れの周りを回り、角や壁ではなく空いている場所へ動き、HPが半分を切ると拾うのをやめて生存を優先します。\n- [改善] ゲーム内の中国語テキスト（ショップ、自動周回、セーブコード、宝石商、ガチャ、手紙、通知など）を標準の書き言葉に統一しました。\n\n## 1.14 · 12/9 — 2026年12月9日\n\n### 調整\n- [調整] 「008的牽手」の自動周回が第3階限定ではなくなりました。このキャラがクリア済み（MVP撃破済み）の通常ステージならすべて対象です（第1・2階、アリ地獄、燈籠祭を含む）。ストーリー、MVPの挑戦、エンドレスタワー、パーティーは対象外です。第1・2階でも難易度と5本のスライダーを選べます（4つのチェックは第3階のみ）。\n\n## 1.13 · 12/9 — 2026年12月9日\n\n### 調整\n- [調整] 自動宝箱の選択順を変更：フォーカス ＞ 品質が最も高い ＞ レベルが最も高い（同じアイテムを重ねた回数）。すべて同じなら一番左のカード。自動スキルは従来どおり：フォーカス ＞ +対象数／+投射物 ＞ レベルが最も高い ＞ 品質が最も高い。\n- [新規] 広場の「008的賞賜」がカプラポイントのショップに：「008的祈禱」（1000pt、キャラ専用、倒れたときその場でHP全快で1回復活、1回の冒険で最大1個）、「008的牽手」（自動周回、第3階のみ。難易度・5本のスライダー・4つのチェックを選ぶと移動・スキル・宝箱・神格を自動で連続周回、1回1000pt、いつでも停止可）、「008的秘密」（10000pt）。\n- [新規] 拾得フィルターで除外された通常モンスターの装備は、鉱石商人の買取価格の8割でカプラポイントになり、終了時に入ります（結果画面に表示）。\n\n## 1.12 · 12/9 — 2026年12月9日\n\n### 新機能\n- [新規] オプション → ゲームに「神格を自動選択」を追加（初期設定はオフ）。オンにすると、遠征中に自動スキルがオンの場合、Lv 20 到達時に神格選択画面を出さず、スキルレベルが最も高いスキルを自動で選びます（同レベルなら最初に覚えたもの）。選んだスキルは画面右側に表示されます。神格が未選択（「!」枠）のまま自動スキルやこのオプションをオンにした時や、中断した遠征を再開した時も、すぐに自動選択します。オフ、または自動スキルがオフの時は従来どおり手動で選びます。\n- [調整] 自動スキル・自動宝箱はランダムではなく優先順で選ぶようになりました：フォーカス ＞ +対象数／+投射物 ＞ レベルが最も高い ＞ 品質が最も高い。すべて同じなら一番左のカード。スキルカードのレベルはこの遠征での現在のスキルレベル（新スキルは 0）、宝箱は同じアイテムを重ねた回数です。宝箱アイテムに対象数・投射物はないため、宝箱はレベルと品質で比較します。\n- [調整] プロンテラ広場：MVPの挑戦のNPCを「008的追求者」に改名し、塔の守護者の左に移動。「Ms008」は「008的賞賜」に改名し、ショップが近日公開と案内します。\n\n## 1.11 · 12/8 — 2026年12月8日\n\n### 調整\n- [調整] 第3段階（ゲフェンフィールド、ゴブリンキャンプ、ゴブリンの玉座）のレリック：第3段階のオプション4つをすべてチェックした時のみドロップし、未満ではドロップしません。すべてチェック時の基本確率は変更なし（モンスター5%、ミニボス10%、MVP50%）。\n- [調整] トレジャー率によるレリックへのボーナスを強化：レリック確率×(1 + 4 × トレジャー率 ÷ (1 + トレジャー率))、最大95%。1回あたり最大4個の上限は変更なし。\n\n## 1.10 · 12/8 — 2026年12月8日\n\n### 新機能\n- [新規] 新ステージ「蟻地獄」（モロク砂漠の地下、Lv 30–33、GS 230）を、フェイヨン洞窟とゲフェンフィールドの間に追加。フェイヨン洞窟のMVPを倒すと解放されます（ゲフェンフィールドの解放条件は変更なし）。アンドレ、ピエール、デニロ、ビタタ、孵化するアリの卵が登場し、ミニボスはギアースとマヤーパープル、MVPはマヤー。新カード6枚と新ドロップ（ティアラ、セイフティリング、エルフの耳など）あり。\n- [調整] イージーのドロップを減少：ドロップ倍率は×0.5、難易度スライダーを端まで動かすごとに+0.05（比例計算、5本すべて端で×0.75。メニューの「戦利品×」もイージーの実際の倍率を表示）。装備とカードに適用、ペットの卵は変更なし。ノーマル／ハード／ヘルは変更なし。\n- [調整] ハード／ヘルのドロップ倍率：ハード×1.5、スライダーを端まで動かすごとに+0.3（すべて端で×3）。ヘル×2、1本ごとに+0.5（すべてで×4.5）。装備とカードに適用、ペットの卵は変更なし。メニューの「戦利品×」は実際の倍率を表示。\n- [調整] ハードの1回あたりのモンスタードロップ上限：装備12→20、カード10→15、合計上限は撤廃。イージー／ノーマルは変更なし、ヘルは引き続き上限なし。\n\n### 修正\n- [修正] ハンマーコボルドとメイスコボルドのカードが入れ替わっていた問題を修正。それぞれ見た目に合ったカードを落とします。\n- [修正] レジェンド／レリック装備のスキル詞は、アーチャー系の短剣やガンスリンガー・アーチャーの盾で他職業のスキル（効果なし）が出ることがありました。今後は自分の職業系統のスキルのみ、なければ通常攻撃ダメージ詞になります。既存の装備は変わりません。\n\n## 1.09 · 12/7 — 2026年12月7日\n\n### 新機能\n- [新規] 武器商人に「武器ガチャ」を追加：1回 500 カプラポイント、10回 4,500（通常 5,000、10%オフ）。今の職業が使える第3階の武器だけが出て、バインドなしでバッグに入ります。レリックの天井あり。確率と天井回数は武器商人の確率表を見てください。\n- [調整] ハードはベース経験値とジョブ経験値×1.5、ヘルは×3（イージー・ノーマルは変更なし）。\n- [調整] 2次職キャラは第3階層ステージ（ゲフェン平原・ゴブリンの野営地・ゴブリンの玉座）でジョブLv49まで通常どおり上がります（以前は20）。1次職と他のステージは変更なし。\n\n### 修正\n- [修正] 2次職専用の武器・装備（セージ／プリーストの本、アサシンのカタール、モンクのナックル、バードの鞭など）を誰も装備できなかった問題を修正。その2次職になれば装備できます。\n- [修正] 2次職を選び直したあと、新しい職業で使えない装備は自動で外れてバッグに戻ります。\n\n## 1.08 · 12/7 — 2026年12月7日\n\n### バランス\n- [変更] ハード：モンスターのHPとダメージをノーマルの×2から×1.5に下げました。\n- [変更] ヘル：モンスターのHPとダメージをノーマルの×4から×3に下げました。\n- ドロップのルール、解放条件、1回あたりの上限は変わりません。\n\n## 1.07 · 12/7 — 2026年12月7日\n\n### 修正\n- [修正] ナイトとクルセイダーの騎乗系専門化ツリー（3つのうち1つ目）が進めなくなる不具合を修正しました。一番上の行には 2 ポイントしか振れないのに、2 行目を開くには 5 ポイント必要だったため、永遠に開けませんでした。今は一番上の行をすべて最大にすると次の行が開き、その後の行はこれまで通り 5 ポイントずつ必要です。ほかのツリーは変わりません。\n\n### テストアカウント\n- [変更] テストアカウントのキャラクターを Base Lv 99（ステータスポイントはすべて未振り）にし、2次職のキャラクターは 2次職 Job Lv 50 から始まり、50 のスキルポイントを自由に振れます。\n- [変更] テストアカウントではすべてのステージが解放済み・クリア済みになり、Gearscore も足りている扱いなので、第3階層オプションをすぐ選べます。ヘルモードは自動では解放されません。\n\n## 1.06 · 12/7 — 2026年12月7日\n\n### 修正\n- [修正] Beta 1.05 で、倒したモンスターが何も落とさなくなる不具合を修正しました（経験値・Zeny・カード・装備・ペットの卵・宝石がすべて出ず、遠征中にスキルのレベルを上げられませんでした）。\n\n### カード回収員\n- [変更] 回収ポイントを増やしました：通常カード 10、ミニボスカード 20、MVP カード 100。ガチャは今まで通り 1 回 100 ポイント、1 日 20 回まで、50 回以内に MVP カード確定です。\n\n### 転職\n- [新規] 2次職に転職済みのキャラクターは、スキルツリー画面でカプラポイント 5,000 を使って 2次職を選び直せます（同じ1次職の 2つの 2次職から選択）。2次職のスキルと専門化はリセットされ、2次職は Job Lv 1 からやり直しです。1次職の Job Lv とスキルはそのまま残ります。同じ職業を選んだ場合はポイントを消費しません。\n\n### アカウント\n- [新規] ログイン画面に「テストアカウントに入る」ボタンを追加しました。9 職業のキャラクターが 1人ずつおり、忍者とガンスリンガー以外は 2次職に転職済み（ハードをすぐ選べます）、カプラポイント 100,000 付きです。テストアカウントは進行を一切保存せず、入るたび・ゲームを再起動するたびにリセットされます。セーブコードとセーブファイルも使えません。\n\n## 1.05 · 12/7 — 2026年12月7日\n\n### ドロップ\n- [変更] 同じラン内で、同じカードや同じ装備（武器・防具）が重複してドロップする確率が下がるようになりました：1つ目は通常の確率、1つドロップした後は通常の50%、2つ後は25%、3つ以上は1%になります。ボスやMVPを含むすべてのモンスターが対象で、品質は関係ありません。拾わなかったドロップも数えられ、ランごとにリセットされます。\n- [新規] ラン終了時（クリア・死亡・リタイア）、地面に残っているカード、装備、ペットの卵、宝石、祭りの玉は自動で拾ったことになり、報酬に加算されます。\n\n### 難易度\n- [新規] 難易度画面に「イージー／ノーマル／ハード／ヘル」の4モード。キャラクターごとに解放され、未解放のモードは灰色の鍵付きで選べません。\n- [変更] イージー：装備はエピックまで。レジェンダリーとレリックは出なくなりました（その分はエピック以下に配分）。\n- [新規] ハード（キャラクターが2次職に転職すると解放）：モンスターのHPとダメージ×2。コモン・アンコモン装備は出ず、品質はレア55%／エピック35%／レジェンダリー10%、ドロップ率は同じ。第3階層のレリックは通常の確率で、1回4個の上限なし。通常カードは出ず、カードはこのステージのミニボスカード75%／MVPカード25%（ボス自身のカードはそのまま）、カードのドロップ率は同じ。重複減少と1回あたりの上限はそのまま。\n- [新規] ヘル（ノーマルで5つのスライダーを最大、第3階層オプション4つすべてをオンにしてゴブリンの玉座をクリアすると解放）：HPとダメージ×4。カードはすべてこのステージのMVPカード（確率は同じ、毎回ではありません）。第1・2階層の装備はすべてレジェンダリー、第3階層はすべてレリック。レリック上限、カード・装備の上限、重複減少なし。\n\n### オプション\n- [新規] オプション → ゲームに「カードめくり演出オフ」を追加。レベルアップと宝箱のカード選択でめくり演出を省略し、タップですぐ決定します。\n- [新規] 「ドロップ表示を簡略化」：遠征中にカードや装備を拾っても演出画面を出さず、画面右側に文字だけ表示します（ペットの卵はこれまでどおり表示）。\n- [新規] 「装備の拾得」：すべて／アンコモン以上／レア以上／エピック以上／レジェンダリー以上／レリックのみ。通常モンスター（エリート含む）の装備は、選んだ品質未満なら落ちず、装備数の上限や重複ドロップ減少にも数えません。ボス・ミニボス・MVPの装備とすべてのカードはそのままです。\n\n### 遠征画面\n- [新規] タイマーの下にショートカットボタン：「簡略ドロップ」切り替えと「拾得：すべて」（タップで品質フィルターを切り替え）。オプションの設定と連動します。\n- [新規] 遠征中いつでも「1x」ボタンでゲーム速度を 1x／2x／3x に切り替え可能（通常ステージ、祭りステージ、第3階層。ストーリー、MVPチャレンジ、エンドレスタワー、パーティーはこれまでどおり）。速度は中断セーブと再開にも引き継がれ、難易度画面の速度も連動します。速度を上げてもドロップは減りません。\n\n### セーブ\n- [新規] セーブ画面に「ファイルに保存」：セーブコードを .txt ファイルとして保存（例：DCSurvivors-save-20261207-1043.txt）。「ファイルを読み込む」：ファイルを選ぶとすぐ読み込んで比較を表示し、「セーブを置き換え」で確定。スマホではシステムの保存／ファイル選択画面が開きます（権限は不要）。\n\n### 町\n- [新規] プロンテラ噴水広場に新NPC「カード回収員」：使わないカードをポイントに変換（通常カード1、ミニボスカード2、MVPカード10）し、100ポイントで1回カードを引けます（カード帳に直接追加）。1日20回まで（台湾時間0時リセット）。50回連続でMVPカードが出なければ50回目は必ずMVPカード。確率表は「カードを引く」タブで公開、第3階層のカードは同ランクの第1・2階層カードの半分の確率です。ポイントはアカウントごとに保存されます。\n\n## 1.04 · 12/7 — 2026年12月7日\n\n### セーブ\n- [新規] セーブコード：タイトル画面の上部とオプションに「Saves」ボタンを追加。この端末のセーブ全体（ローカルアカウント、キャラクター、装備、宝石、祭りの玉、カプラのプリセット、設定）を DCS1: で始まるコードに変換し、PC・スマホ・タブレット間で引き継げます。\n- [新規] 読み込み時は、この端末のセーブとコードの内容を並べて比較します。「Replace save」を押すまで何も変わりません。置き換え前に自動でバックアップされ、「Undo last replace」で復元できます。壊れたコードや不完全なコードは拒否され、今のセーブはそのままです。ラン中は置き換えできません。\n\n## 1.03 · 12/6 — 2026年12月6日\n\n### 街\n- [新規] プロンテラ広場の左側に新しいNPC「Ms008」が登場。\n- [変更] ゲーム名を DC Survivors に変更し、サブタイトルも新しくなりました。\n- [新規] スタイリストの特別な染色4種（Blood Savage、Bronze Sentry、Black Guard、Shadow）をオフラインで無料開放。\n- [新規] カプラのプリセットがオフラインで使えるように：キャラクターごとに3枠、アカウントごとに別保存。\n\n### ボス\n- [新規] 中ボス：ゲフェンフィールドの4:30にドラゴンフライ、ゴブリンの野営地の2:00にスチームゴブリンが出現。\n- [新規] 灯籠祭りのエビルスネークロードがスネークロードのペットの卵を落とすように（1% × ドロップ倍率、イージーは半分、所持済みなら落ちません）。\n\n### ティア3のドロップ\n- [変更] ゲフェンフィールド、ゴブリンの野営地、ゴブリンの玉座では一次職の武器と装備が落ちなくなりました。通常モンスターと中ボスは二次職の武器、新装備、ティア3専用だった装備を落とし、MVPはレア装備のみを落とします。ドロップ率は変わりません。\n\n### バランス\n- [調整] 二次職のダメージスキルのダメージ ×1.5（一次職スキルと同じ係数）。\n- [調整] テコンキッド：旋風蹴り、下段蹴り、回し蹴り、カウンター蹴りのダメージ ×2.5。\n- [調整] 拳聖：朔月脚、満月脚のダメージをさらに ×1.3。\n- [調整] ソウルリンカー：蹴りスキルは STR と INT の高い方で計算。\n- [調整] 忍者：苦無投げ、手裏剣投げ ×1.3、雷撃砕、紅炎華 ×2。\n- [調整] ファイアーウォールのダメージ −25%、サイト −15%、ホーリースマイト −25%。\n\n## 1.02 · 12/5 — 2026年12月5日\n\n### 二次職\n- [修正] 転職後のタレントが二次職に切り替わるように：二次職は Job Lv 1 から始まりジョブEXPを獲得（1レベルごとにタレントポイント +1、最大50）。最初に専門化するツリーを1つ選びます。一次職の50/50タレントはそのまま残ります。\n\n### ドロップ\n- [新規] 隠しカードが入手可能に：新たなモンスターの出現と、新MVPのオークヒーロー（ゴブリンの野営地）、オシリス（フェイヨン洞窟）、バフォメット（ゲフェンフィールド）。灯籠祭りでもカードが落ちます。\n- [変更] ボスの装備は各アイテムの基本確率で抽選されるようになり、リストの後ろの装備も落ちます。全体のドロップ率は変わりません。\n- [変更] 1回のランで通常モンスターとエリートが落とす上限：装備12個、カード10枚、合計16。ボスは数えません。\n- [変更] イージーでは装備とペットの卵のドロップ率が通常の半分に。\n- [変更] ティア3で必ずレリックが落ちる仕様を廃止し、通常の品質抽選に。レリック率：通常モンスター0.3%、中ボス0.65%、MVP 1.4%。ティア3のオプションを4つすべてオンにすると5%／10%／50%（イージーは低め）で、発見率でさらに上がります。1回のランで最大4個。\n- [変更] バフォメットカードはMVPの挑戦の勝利でのみ入手：キャラクターごとに1枚目100%、2枚目50%、3枚目25%、4枚目12.5%、最大4枚でキャラクターに紐づきます。\n\n### 新システム\n- [新規] オフライン宝石：ティア3のボスが緑の宝石を落とします（イージーは33%）。宝石商で粉砕・作成・はめ込み・取り外しができます。\n- [新規] オフライン灯籠祭り：祭りの玉はラン終了時に加算され、灯籠祭りの案内人で開けられます。お香を作って焚くとエビルスネークロードが必ず出現（焚かない場合は20%）。\n- [新規] 街のチャットがオフラインで使えるように。/sit とエモーションコマンドに対応。\n- [変更] 噴水のNPCに今のアカウント名が表示されます。\n- [変更] ティア3のステージでも x2／x3 速度が使えます。\n- [改善] メテオストームの新エフェクト：隕石が着弾した瞬間にダメージが入り、衝撃もより派手に。\n- [改善] スマホでもラン中に「ランのダメージ」表を表示可能（オプション › ゲーム）。\n\n### その他\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数上限：各6、合計18。\n- [変更] お祝いの手紙は沈没船クリア後に届き、+7 レリック武器のみになりました。\n\n## 1.01 · 12/4 — 2026年12月4日\n\n- [変更] x2／x3 速度でもドロップ倍率が下がらなくなりました。\n- [新規] オフラインのローカルアカウント：複数のアカウントを作成でき、それぞれ別のセーブを持てます。ログイン中はアカウント名が表示されます。\n- [新規] お祝いの手紙：各キャラクターが郵便屋で +7 レリックの武器と防具を受け取れます。\n- [調整] 城塞の神器のアーマーが品質で増加：コモン +1、アンコモン +2、レア +3、エピック +4、レジェンダリー +5。\n- [調整] ファイアーボルト、コールドボルト、ライトニングボルトのターゲット数カードは品質に応じて +1～+4（レジェンダリーでは出ません）。\n- [新規] オプションに「Exit game」ボタンを追加。\n- [新規] キャラクター作成でテコンキッド、忍者、ガンスリンガーを選べるように。\n- [変更] タイトル画面から外部リンクとフッターを削除。\n",__roNewsPT="\n## 1.23 · 16 dez — 16 de dezembro de 2026\n\n### Correções\n- [Correção] Cloaking do assassino e Hiding do ladrão agora partilham o mesmo temporizador de furtividade, usando o que durar mais: atacar e relançar já não te revelam nem encurtam a furtividade. Os efeitos ao sair (o crítico do Cloaking, a emboscada e o leque de facas do Hiding) ativam uma só vez por skill: relançar sem pausa não os repete nem os salta.\n- [Correção] Os bónus de dano, velocidade e crítico do Cloaking e do Enchant Poison passam a ser calculados em separado, em vez de se sobrescreverem ou serem sobrescritos por bónus como Shadowstep; quando vários se aplicam conta o maior, e os valores no ecrã coincidem com o combate.\n\n### Novidades\n- [Novo] A criação do Joalheiro ganha a qualidade Relic: o seu bónus de skill é o dobro do Lendário. Criar custa agora 10 de gem dust e 1000 Pontos Kafra por gema, e o novo botão Criar ×10 cria dez gemas de uma vez, listando cada resultado.\n- [Mudança] As probabilidades são agora Comum 35%, Incomum 30%, Raro 20%, Épico 10,5%, Lendário 3,5%, Relic 1%, com garantia acumulativa: cada criação sem Lendário soma 10 pontos percentuais à sua probabilidade, e cada criação sem Relic soma 1 ponto à sua. A décima criação garante um Lendário e a centésima um Relic; os dois contadores são independentes e cada um reinicia apenas com a sua qualidade. O ecrã do Joalheiro mostra as probabilidades atuais e o progresso da garantia.\n\n### Correções\n- [Correção] Os botões «marcar por qualidade» e «marcar tudo» do separador de partir do Joalheiro deixavam de funcionar quando se tinha uma gema Relic; agora contam as seis qualidades corretamente. Partir gemas uma a uma não estava afetado.\n- [Correção] O botão Criar ×10 agora mostra o custo total (100 de gem dust e 10.000 Pontos Kafra), sem ser preciso calculá-lo.\n- [Correção] Se o guardado falhar (por exemplo, com o armazenamento do navegador cheio), criar e partir agora avisam da falha e cancelam a ação em vez de mostrar sucesso sem adicionar as gemas; não são descontados gem dust, pontos nem progresso de garantia.\n- [Correção] O progresso de garantia é agora verificado ao carregar o save: valores danificados são corrigidos para um intervalo válido e as probabilidades já não podem correr mal.\n- [Correção] Corrigido o botão Criar ×10 que se multiplicava sempre que o Joalheiro era aberto; agora aparece sempre uma única vez.\n- [Correção] Corrigido o cosmético Girassol que não podia ser usado por nenhum job; agora todos os jobs podem usá-lo e vê-lo corretamente na prévia.\n- [Novo] O cronista agora cobre as conquistas do Formigueiro Infernal: vença Maya 1/10/30 vezes, Caçador de Andre (1.000 mortes), Caçador de Vitata (500 mortes), Caça-chefes: Navio Afundado, e cosméticos por vencer cada um dos três chefes 200 vezes (Coroa da Rainha Antiga, Coroa de Mistress, Cartola da Terra). Mortes anteriores contam e as recompensas são desbloqueadas automaticamente ao atingir.\n- [Mudança] O talento final da rota Veneno Ágil do Assassino agora é Detonação Tóxica: quando um golpe de Envenenar deixa 3 cargas do seu veneno em um inimigo, elas explodem: ele sofre de uma vez 60% do dano que restava, e os inimigos a 2 m ou menos sofrem 25%. Só resta a carga mais recente. Cada inimigo pode explodir uma vez a cada 3 s. Quem tinha Impregnação Constante recebe o talento novo no lugar.\n- [Mudança] Com a especialização Venenos, Explosão Tóxica passa os venenos para 2 inimigos a 3,5 m ou menos.\n- [Correção] As setas de Hindsight do Sábio agora escalam com o MATK levando ou não a skill (antes, levando-a, não comiam MATK); dano base de 24 para 12. Mini-chefes e MVPs sofrem 40% do dano das setas de Hindsight e 65% de Vulcão.\n- [Mudança] A tela de título não mostra mais o selo BETA.\n- [Correção] Corrigida a falha que impedia o jogo de carregar: faltavam os ícones dos três visuais das conquistas de Ant Hell e o carregamento era interrompido; os ícones foram incluídos e um único ícone com falha não bloqueará mais a entrada no jogo.\n- [Mudança] Os títulos de versão das notícias não mostram mais a palavra Beta, apenas o número da versão.\n\n\n\n## 1.22 · 14 dez — 14 de dezembro de 2026\n\n### Novidades\n- [Novo] A joalheria agora pode fabricar gemas de skills de segundo job: as gemas vermelhas e amarelas também podem ser feitas para skills de segundo job (a lista de fabricação mostra juntas as skills de primeiro e segundo job). As gemas de skills de primeiro job de Taekwon, Ninja e Gunslinger também foram adicionadas.\n- [Novo] Completar uma fase na dificuldade Inferno agora sempre derruba um ovo de mascote: prefere o ovo do chefe final, depois um ovo da fase que você ainda não tem; se tiver todos, derruba 100 de pó de gema (o suficiente para fabricar uma gema).\n- [Novo] As bolas do Festival das Lanternas aumentam com a dificuldade: no Difícil caem o dobro e no Inferno o triplo (no Normal não muda).\n- [Novo] Os saltos da Sombra errante agora atingem o alvo: o primeiro salto extra atinge com um ataque básico de 1500% e o último com um de 2000%; após o último salto, os ataques básicos causam 2000% do dano por 3 s (antes: 600% por 2 s).\n\n### Melhorias\n- [Melhoria] Mercador: Cart Termination agora dá a Cart Revolution +20% de área em vez de +50% de velocidade de voo. A explosão da Vending causa dano total em todo o círculo, sem cair com a distância (o bônus por durar mais continua). A salpicadura da Mammonite (Maximize Power) sobe para 50% do seu dano e alcança 3 m ao redor do alvo.\n- [Melhoria] Espadachim: o bônus de ataque básico com arma de duas mãos sobe de +91,5% para +125%. Bash demoledor causa +30% de dano, e os inimigos ao redor do alvo recebem 60% de salpicadura (antes 35%). O bônus de dano de Berserk sobe de +20% para +40%. Sword Dance causa +35% de dano.\n- [Melhoria] Deidades de mago: a Deity do Fire Bolt agora é Fire Ball: cada Fire Bolt respinga 30% do seu dano nos inimigos a cerca de 2,67 m do alvo, +2% por nível (substitui Brasas). Chain Lightning agora salta com 50% do dano do raio, +3% por nível (antes 25%, +2% por nível).\n- [Melhoria] Acólito: a salpicadura do Holy Light sobe de 35% para 60% (o alvo principal não muda). A coluna principal do Juízo divino causa +14% de dano (a salpicadura continua 35%). Luz cegadora dá +6% de dano por rank (antes +4%). Lex Aeterna dá +8% por rank contra inimigos marcados (antes +5%). Doble luz agora tem 2 ranks: Holy Light atinge +1 alvo por rank (o número de colunas do Juízo divino não muda). Signum Crucis causa dano ×3 a mortos-vivos: valem o círculo no chão, as colunas do Juízo divino e a explosão do Oratio (a vantagem elemental soma à parte).\n- [Melhoria] Ladrão: cada leque do Fan of Knives causa +25% de dano, e o máximo total de leques sobe para 10 (cartas, talentos, Deity e melhorias da Endless Tower no total). O dano base do Throw Stone é +35%; Piedra certera dá +75% de dano por rank e suas lascas causam 30% do golpe por rank.\n- [Melhoria] Arqueiro: o máximo de rajadas do Arrow Shower sobe para 10 (níveis, cartas, talentos e melhorias da Endless Tower no total).\n- [Melhoria] Cronista: Banish card improvement ganha 2 ranks; no máximo pode ser usado 4 vezes por partida (antes no máximo 2).\n\n## 1.21 · 14 dez — 14 de dezembro de 2026\n\n### Novidades\n- [Novo] A rainha do Formigueiro Infernal em três fases: aos 66% de vida põe ovos que eclodem em Andre se não forem partidos a tempo, e continua a pôr depois; aos 33% toma a forma de ilusão, bate e move-se mais depressa, ataca mais vezes, e só então usa Investida da Rainha.\n- [Novo] Festival das Lanternas: o Evil Snake Lord aparece agora em todas as partidas depois de a White Lady cair, sem incenso e sem sorteio de probabilidade. Chega da mesma forma que antes: o ritual de invocação começa quando a White Lady cai e ele aparece logo a seguir.\n- [Mudança] O incenso do Festival passa a subir o loot: com o incenso aceso, todas as probabilidades de loot dessa partida sobem 200%, equipamento, cartas e ovos de mascote incluídos; o ovo do Evil Snake Lord também conta. Continua a gastar-se um ao entrar e, em grupo, continua a bastar o de um.\n\n### Melhorias\n- [Melhoria] Montado no Peco já não se vê o escudo, como no original. Antes pendia junto às patas do Peco. O escudo continua equipado, com a sua defesa, cartas e skills, e volta a ver-se a pé.\n- [Melhoria] Ore Discovery já é mesmo uma chuva de minério: os pedaços caem do céu e golpeiam ao tocar no chão. Antes saíam espigões de rocha do chão. O dano, o arrefecimento, a área e o empurrão não mudam.\n- [Melhoria] Na lista de personagens todos se veem agora ao mesmo tamanho; uma arma comprida já não encolhe a personagem inteira. A vista no equipamento, nos Cosméticos e no Estilista já não corta lanças nem chapéus altos.\n\n### Correções\n- [Correção] Campos de Geffen: já não estão os dois pedaços de rocha aos lados do caminho do nordeste, a leste do ponto de partida, nem as casas invisíveis que cortavam a passagem junto a eles. Eram restos de um portão que já não está no mapa.\n\n## 1.20 · 13 dez — 13 de dezembro de 2026\n\n### Novidades\n- [Novo] Carta Lorde das Trevas: encaixa em calçado. Ao sofrer dano, 10% de chance de conjurar Chuva de Meteoros Nv 5; os meteoros podem atordoar. É largada pelo Lorde das Trevas.\n- [Novo] Tiro Longo do Arruaceiro: novo talento passivo na especialização Assalto do Arruaceiro. Com um arco equipado, o dano aumenta em 7% / 9% / 11% / 13% / 15% (5 níveis).\n\n### Melhorias\n- [Melhoria] Equipar direto: agora podes equipar um item a partir do detalhe na mochila, sem passar pelos espaços da personagem. Ao trocar, se a peça que tiras tiver cartas encaixadas, serás perguntado se queres passá-las para a nova.\n- [Melhoria] Falcão do caçador: depois de aprender Blitz Beat, o teu falcão pousa junto ao ombro e segue-te; ao usar Blitz Beat, Detecting ou outras skills de falcão, mergulha sobre o alvo e volta ao ombro. Também te acompanha na praça.\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: o afixo de habilidade agora também pode cair numa skill de segunda classe que leves na partida. Antes só contavam as de primeira classe, por isso as personagens que só levavam skills de segunda classe — e todas as katar, livros, soqueiras, instrumentos e chicotes — recebiam sempre um ★ de ataque normal. As relíquias e lendários que já tens não mudam.\n\n## 1.19 · 12 dez — 12 de dezembro de 2026\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: quando um item obtido não pode ser usado pela classe do jogador, o afixo de habilidade passa a sair ao acaso das habilidades das classes que podem usá-lo (também pode sair um afixo de ataque normal), em vez de ser sempre de ataque normal, por isso o ★ continua útil para outra personagem; as relíquias e lendários que já tens não mudam.\n- [Correção] Bash: já não aparece um quadrado branco semitransparente junto ao impacto.\n- [Correção] Aspeto dos escudos: Stone Buckler e Thorny Buckler usam agora o aspeto de Buckler, e Holy Guard e Valkyrie Shield o de Mirror Shield, em vez de aparecerem todos como Guard.\n\n## 1.18 · 11 dez — 11 de dezembro de 2026\n\n### Correções\n- [Correção] Relíquia ★ / Lendário ★: os afixos de habilidade agora só saem das habilidades ativas que o jogador levou para a partida; se nenhuma se aplicar, o afixo passa a ser de ataque normal, por isso já não pode sair uma habilidade que não levavas e ficar inútil.\n- [Correção] Relíquia ★ / Lendário ★: os itens obtidos fora de uma partida (gacha, recomendações da loja, correio, liquidação de fim de partida, reafixação) usam as habilidades equipadas da personagem; as relíquias e lendários que já tens não mudam.\n- [Correção] Equipamento ★: Blade, Combat Knife e Hurricane Fury já têm a sua ★: Blade dá armadura, Combat Knife reduz o dano recebido e Hurricane Fury reduz o dano recebido e aumenta o alcance; as armas que já tens obtêm-na de imediato.\n\n## 1.17 · 10 dez — 10 de dezembro de 2026\n\n### Correções\n- [Correção] Retomar na 3.ª fase: ao continuar uma partida interrompida, os totens e conjuradores xamânicos já não aparecem todos de uma vez; os que já estavam ficam, e os seguintes aparecem no horário.\n- [Correção] Mago, \"Chamas gêmeas\": as paredes de fogo copiadas agora causam 20% de dano, como diz a descrição.\n- [Mudança] Dedal de arqueiro: agora tem ★ e concede DEX +2.\n- [Correção] Nomes de habilidades: em chinês, Angelus agora é 天使之障壁 e Benedictio agora é 聖之祈福, e já não partilham o nome com outra habilidade.\n- [Correção] Nomes de itens: Two-Handed Sword, Tjungkuletti, Gangster Mask, Eagle Eyes, Green Incense e Dark Lord Egg agora mostram nomes em chinês.\n- [Correção] Proteção de gravação: dados antigos de um personagem já não podem sobrescrever alterações mais recentes.\n- [Correção] Telemóveis estreitos: a largura das cartas de subida de nível está alinhada, sem transbordo leve.\n\n## 1.16 · 10 dez — 10 de dezembro de 2026\n\n### Melhorias\n- [Melhoria] Reciclador de cartas: agora qualquer carta do álbum pode ser selecionada para reciclar. Toque numa carta para selecionar 1, toque de novo para cancelar; use ＋ － ou digite a quantidade. Os pontos do reciclador agora são pontos Kafra: os pontos antigos convertem-se em pontos Kafra 1:1 automaticamente, e os preços dos sorteios não mudam (100 por 1 sorteio, 1.000 por 10). A carta de Baphomet e as cartas de prêmio continuam sem poder ser recicladas.\n- [Mudança] O automático de 008的牽手 agora prioriza totens xamânicos, conjuradores xamânicos, estandartes kobold e ovos de formiga; quando nenhum monstro consegue alcançar o jogador, ele fica parado em vez de vagar.\n- [Correção] Castelo de Prontera: se um personagem concluiu o Castelo de Prontera mas saiu antes de escolher a 2ª classe, ao entrar na praça será perguntado novamente para poder escolhê-la ali. Personagens sem 2ª classe (ninja, justiceiro) não são perguntados.\n\n## 1.15 · 9 dez — 9 de dezembro de 2026\n\n### Correções\n- [Correção] O automático de 008的牽手 agora sai dos avisos no chão de chefes e monstros (círculos, cones, linhas, anéis), da chuva de meteoros e dos traços de tinta, e resolve mecânicas especiais: fica sob o sino de Moonlight Flower; no sino selado persegue primeiro Cat O' Nine Tails e entra quando o sino abre; também resolve os selos de tinta, lavar a tinta, a moldura que fecha e o traço limpo do Festival das Lanternas.\n- [Mudança] Movimento melhor no automático: circula os grupos de monstros, procura espaço livre em vez de cantos e paredes e, com menos de metade da vida, para de pegar itens para sobreviver.\n- [Melhoria] Os textos em chinês do jogo (loja, automático, código de salvamento, joalheiro, gacha, cartas, avisos) agora usam chinês escrito padrão.\n\n## 1.14 · 9 dez — 9 de dezembro de 2026\n\n### Mudanças\n- [Mudança] O automático de 008的牽手 não é mais só para o nível 3: qualquer fase normal que este personagem já superou (MVP vencido) pode ser usada, incluindo níveis 1 e 2, Ant Hell e o Festival das Lanternas. Histórias, o Desafio de MVP, a Endless Tower e grupos não podem. Nos níveis 1 e 2 você ainda escolhe a dificuldade e os 5 controles (as 4 caixas são só do nível 3).\n\n## 1.13 · 9 dez — 9 de dezembro de 2026\n\n### Mudanças\n- [Mudança] Os baús automáticos agora escolhem nesta ordem: Focus > maior qualidade > maior nível (quantas vezes esse mesmo item já foi acumulado); se tudo empatar, a carta mais à esquerda. As habilidades automáticas continuam: Focus > +alvos / +projéteis > maior nível > maior qualidade.\n- [Novo] 008的賞賜, na praça, agora é uma loja de Pontos Kafra: 008的祈禱 (1000, do personagem: revive ali com vida cheia uma vez ao cair, máx. 1 por partida), 008的牽手 (automático, só fases nível 3: escolha dificuldade, os 5 controles e as 4 caixas e o personagem joga sozinho partida após partida, 1000 por partida, pare quando quiser), 008的秘密 (10000).\n- [Novo] O equipamento de monstros normais retirado pelo filtro de coleta vira Pontos Kafra a 80% do preço do Vendedor de minérios, no fim da partida (aparece no resumo).\n\n## 1.12 · 9 dez — 9 de dezembro de 2026\n\n### Novidades\n- [Novo] Opções → Jogo tem uma nova opção \"Divindade automática\" (desligada por padrão). Ligada, e com habilidades automáticas ativas na partida, ao chegar ao Nv 20 a escolha de Divindade não abre: a habilidade de maior nível é escolhida sozinha (no empate, a aprendida primeiro) e um texto no lado direito da tela mostra qual. Se a Divindade ainda estiver pendente (o espaço \"!\") quando você ligar as habilidades automáticas ou esta opção, ou ao retomar uma partida salva, ela é escolhida na hora. Com a opção desligada, ou sem habilidades automáticas, a escolha é manual como antes.\n- [Mudança] Habilidades e baús automáticos não escolhem mais ao acaso. Seguem uma prioridade: Focus > +alvos / +projéteis > maior nível > maior qualidade; se tudo empatar, a carta mais à esquerda. Nas cartas de habilidade, o nível é o atual da habilidade nesta partida (uma nova conta como 0); nos baús, quantas vezes esse mesmo item já foi acumulado. Itens de baú nunca dão alvos nem projéteis, então os baús comparam nível e qualidade.\n- [Mudança] Praça de Prontera: a NPC do Desafio de MVP agora se chama \"008的追求者\" e fica à esquerda do Guardião da Torre; \"Ms008\" agora é \"008的賞賜\" e avisa que a loja chega em breve.\n\n## 1.11 · 8 dez — 8 de dezembro de 2026\n\n### Mudanças\n- [Mudança] Relíquias na fase 3 (Campos de Geffen, Acampamento goblin, Trono goblin): só caem com as 4 opções da fase 3 marcadas; com menos, não cai nenhuma. As chances base com as 4 marcadas não mudam (monstros 5%, mini-chefes 10%, MVP 50%).\n- [Mudança] A taxa de tesouro aumenta mais as Relíquias: chance ×(1 + 4 × taxa de tesouro ÷ (1 + taxa de tesouro)), até 95%. O limite de 4 Relíquias por partida não muda.\n\n## 1.10 · 8 dez — 8 de dezembro de 2026\n\n### Novidades\n- [Novo] Nova fase: Formigueiro Infernal (sob o deserto de Morroc, Nv 30–33, GS 230), entre a Caverna de Payon e os Campos de Geffen. Abre ao derrotar o MVP da Caverna de Payon (os Campos de Geffen abrem como antes). Andre, Piere, Deniro, Vitata e Ovos de Formiga que chocam, com Giearth e Maya Púrpura como minichefes e Maya como MVP; 6 cartas novas e drops novos (ex.: Tiara, Anel de Defesa, Orelhas de Elfo).\n- [Mudança] Menos drops no Fácil: o multiplicador passa a ×0,5, +0,05 por controle de dificuldade levado até o fim (proporcional; os 5 no fim = ×0,75; o Saque × do menu agora mostra o valor real do Fácil), para equipamentos e cartas; ovos de mascote não mudam. Normal/Difícil/Inferno iguais.\n- [Mudança] Multiplicador de saque no Difícil/Inferno: Difícil ×1,5, +0,3 por controle levado até o fim (todos no fim ×3); Inferno ×2, +0,5 por controle (todos ×4,5). Equipamentos e cartas; ovos de mascote não mudam; o Saque × do menu mostra o valor real.\n- [Mudança] Limites de drops de monstros por partida no Difícil: equipamento 12→20, cartas 10→15, sem limite combinado. Fácil/Normal iguais; Inferno continua sem limites.\n\n### Correções\n- [Correção] O Kobold do Martelo e o Kobold da Maça soltavam a carta um do outro; agora cada um solta a carta que combina com a aparência.\n- [Correção] Afixos de habilidade de Lendário/Relíquia podiam sair com habilidade de outra classe (inútil para você) em adagas de Arqueiro e escudos de Pistoleiro/Arqueiro; agora só saem habilidades da sua linha de classe ou, se não houver, dano de ataque básico. Equipamentos que você já tem não mudam.\n\n## 1.09 · 7 dez — 7 de dezembro de 2026\n\n### Novidades\n- [Novo] O Armeiro agora tem Sorteio de armas: 500 Pontos Kafra por um, 4.500 por dez (antes 5.000, -10%). Só armas de nível 3 que sua classe atual usa, não vinculadas, direto para a mochila. Há garantia de Relíquia; as chances e a garantia exatas estão na tabela do Armeiro.\n- [Mudança] No Difícil a EXP de Base e de Classe é ×1,5 e no Inferno ×3 (Fácil e Normal iguais).\n- [Mudança] Personagens de 2ª classe nas fases de nível 3 (Campo de Geffen, Acampamento e Trono goblin) sobem a Classe em ritmo normal até Nv 49 em vez de 20; 1ª classe e outras fases iguais.\n\n### Correções\n- [Correção] Armas e equipamentos exclusivos da 2ª classe (ex.: livros de Sábio/Sacerdote, katares de Mercenário, soqueiras de Monge, chicotes de Bardo) não podiam ser equipados; agora funcionam ao ter essa 2ª classe.\n- [Correção] Ao trocar a 2ª classe, o equipamento que a nova classe não pode usar é retirado e volta para a mochila.\n\n## 1.08 · 7 dez — 7 de dezembro de 2026\n\n### Equilíbrio\n- [Mudança] Difícil: vida e dano dos monstros caem de ×2 para ×1,5 do Normal.\n- [Mudança] Inferno: vida e dano dos monstros caem de ×4 para ×3 do Normal.\n- Regras de drop, condições de desbloqueio e limites por partida continuam iguais.\n\n## 1.07 · 7 dez — 7 de dezembro de 2026\n\n### Correções\n- [Correção] A árvore de especialização montada do Cavaleiro e do Cruzado (a primeira das três) travava: a primeira fileira só aceita 2 pontos, mas a segunda pedia 5, então nunca abria. Agora a fileira seguinte abre quando a primeira está completa, e cada fileira depois continua pedindo 5 pontos a mais. As outras árvores não mudam.\n\n### Conta de teste\n- [Mudança] Os personagens da conta de teste agora são Base Nv 99 (com todos os pontos de atributo livres), e os de 2ª classe começam com a 2ª classe em Job Nv 50 e 50 pontos de talento livres.\n- [Mudança] Na conta de teste todos os estágios estão desbloqueados e marcados como concluídos, e o Gearscore conta como suficiente, então dá para escolher as opções de nível 3 logo de cara. O modo Inferno não é desbloqueado sozinho.\n\n## 1.06 · 7 dez — 7 de dezembro de 2026\n\n### Correções\n- [Correção] Corrigido um erro da Beta 1.05 em que os monstros derrotados não deixavam nada cair: nem EXP, nem Zeny, cartas, equipamentos, ovos de mascote ou gemas, por isso as habilidades não subiam de nível na partida.\n\n### Reciclador de Cartas\n- [Mudança] Reciclar dá mais pontos: cartas normais 10, de minichefe 20 e de MVP 100. Cada sorteio continua custando 100 pontos, até 20 por dia, com carta de MVP garantida em até 50 sorteios.\n\n### Classes\n- [Novo] Um personagem que já tem 2ª classe pode trocá-la na tela de talentos por 5.000 Pontos Kafra (entre as duas 2ªs classes da mesma 1ª classe). Os talentos e a especialização da 2ª classe são zerados e ela volta ao Job Nv 1; o nível e os talentos da 1ª classe continuam. Escolher a mesma classe não custa nada.\n\n### Contas\n- [Novo] A tela de login tem o botão \"Entrar na conta de teste\": um personagem de cada uma das 9 classes, todos com 2ª classe exceto Ninja e Justiceiro (o modo Difícil já fica disponível), e 100.000 Pontos Kafra. A conta de teste nunca salva o progresso: ela é reiniciada sempre que você entra ou reabre o jogo, e não dá para usar códigos nem arquivos de save nela.\n\n## 1.05 · 7 dez — 7 de dezembro de 2026\n\n### Loot\n- [Mudança] Na mesma partida, repetir a mesma carta ou o mesmo equipamento (armas e armaduras) fica cada vez mais raro: o primeiro cai com a chance normal, depois 50 % dela após cair 1, 25 % após 2 e só 1 % após 3 ou mais. Vale para todos os monstros, chefes e MVPs incluídos, qualquer que seja a qualidade. O que você não pegar também conta, e tudo zera a cada partida.\n- [Novo] Ao terminar uma partida (vitória, morte ou desistência), cartas, equipamentos, ovos de pet, gemas e bolas do Festival que ficaram no chão são coletados automaticamente e entram nas recompensas.\n\n### Dificuldade\n- [Novo] A janela de dificuldade agora tem quatro modos: Fácil / Normal / Difícil / Inferno, desbloqueados por personagem. Os bloqueados ficam cinza com cadeado e não podem ser escolhidos.\n- [Mudança] Fácil: equipamento vai no máximo até Épico; não caem mais Lendário nem Relíquia (a parte deles vai para Épico ou abaixo).\n- [Novo] Difícil (desbloqueia após a 2ª classe do personagem): vida e dano dos monstros ×2. Sem equipamento Comum ou Incomum: Raro 55% / Épico 35% / Lendário 10%, mesma chance de queda; Relíquia do nível 3 na chance de sempre e sem limite de 4. Sem cartas normais: cada carta é de minichefe da fase (75%) ou de MVP (25%) (chefes continuam soltando a própria), mesma chance. Redução de repetidos e limites por partida continuam.\n- [Novo] Inferno (desbloqueia ao vencer o Trono Goblin no Normal com os 5 controles no máximo e as 4 opções do nível 3): vida e dano ×4. Toda carta que cai é uma carta MVP da fase (mesma chance, não em toda morte); todo equipamento do nível 1–2 é Lendário e do nível 3 é Relíquia. Sem limite de Relíquia, sem limites de cartas ou equipamentos e sem redução de repetidos.\n\n### Opções\n- [Novo] Opções → Jogo: \"Sem animação de cartas\". As cartas de subida de nível e de baú não viram: um toque e já vale.\n- [Novo] \"Saque compacto\": ao pegar cartas ou equipamentos na partida, não abre mais a tela de exibição, só um texto no lado direito da tela (ovos de mascote continuam aparecendo).\n- [Novo] \"Pegar equipamento\": Tudo / Incomum ou melhor / Raro ou melhor / Épico ou melhor / Lendário ou melhor / Só Relíquia. Equipamento de monstros normais (elites inclusos) abaixo dessa qualidade não cai e não conta no limite de equipamentos nem na redução de repetidos. Equipamento de chefes, minichefes e MVPs e todas as cartas não mudam.\n\n### Tela da partida\n- [Novo] Botões rápidos abaixo do tempo: \"Saque compacto\" e \"Pegar: Tudo\" (toque para trocar o filtro de qualidade), ligados às opções.\n- [Novo] Troque a velocidade a qualquer momento na partida com o botão \"1x\": 1x / 2x / 3x (fases normais, do Festival e do nível 3; história, Desafio MVP, Endless Tower e grupo continuam como antes). A velocidade fica salva na partida e ao continuar, e a janela de dificuldade acompanha. Acelerar nunca reduz o saque.\n\n### Saves\n- [Novo] A janela de saves ganhou \"Salvar em arquivo\": grava o código como arquivo .txt (ex.: DCSurvivors-save-20261207-1043.txt), e \"Carregar arquivo\": escolha o arquivo e ele é lido e comparado na hora; depois confirme com \"Substituir\". No celular abre a tela do sistema para salvar ou escolher arquivos, sem permissões.\n\n### Cidade\n- [Novo] Novo NPC na praça da fonte de Prontera, o \"Reciclador de Cartas\": transforme cartas que você não usa em pontos (normais 1, de minichefe 2, de MVP 10) e gaste 100 pontos por sorteio para ganhar uma carta aleatória direto no álbum. Até 20 sorteios por dia (reinicia às 00:00 no horário de Taiwan); se 50 sorteios seguidos não derem carta MVP, o 50º é uma carta MVP. A tabela de chances fica na aba de sorteio; cartas do nível 3 saem com metade da chance das de nível 1–2 do mesmo grau. Os pontos são separados por conta.\n\n## 1.04 · 7 dez — 7 de dezembro de 2026\n\n### Saves\n- [Novo] Códigos de save: novo botão \"Saves\" no topo da tela inicial e em Opções. Ele transforma tudo o que está salvo neste aparelho (contas locais, personagens, equipamentos, gemas, bolas do Festival, predefinições Kafra e configurações) em um código que começa com DCS1:, para levar seu progresso entre PC, celular e tablet.\n- [Novo] Ao importar, o save deste aparelho e o do código aparecem lado a lado; nada muda até você tocar em \"Replace save\". O save antigo é copiado automaticamente e \"Undo last replace\" o traz de volta. Códigos quebrados ou incompletos são recusados sem mexer no seu save. Não dá para substituir no meio de uma partida.\n\n## 1.03 · 6 dez — 6 de dezembro de 2026\n\n### Cidade\n- [Novo] Nova NPC, \"Ms008\", no lado esquerdo da praça de Prontera.\n- [Mudança] O jogo agora se chama DC Survivors, com novo subtítulo.\n- [Novo] As 4 tinturas especiais da Estilista (Blood Savage, Bronze Sentry, Black Guard, Shadow) ficam grátis offline.\n- [Novo] As predefinições Kafra funcionam offline: 3 espaços por personagem, separados por conta.\n\n### Chefes\n- [Novo] Minichefes: Libélula nos Campos de Geffen aos 4:30 e Goblin Steamrider no Acampamento Goblin aos 2:00.\n- [Novo] O Senhor Serpente Maligno do Festival das Lanternas pode dropar o ovo do mascote Snake Lord (1% × multiplicador de loot, metade no Fácil, não se você já tiver).\n\n### Loot do tier 3\n- [Mudança] Campos de Geffen, Acampamento Goblin e Trono Goblin não dropam mais armas e equipamentos de 1ª classe. Monstros e minichefes dropam armas de 2ª classe, equipamentos novos e as peças que já eram exclusivas do tier 3; os MVPs dropam só itens raros. As chances não mudam.\n\n### Balanceamento\n- [Mudança] Skills de dano de 2ª classe causam ×1,5 de dano (o mesmo fator que as de 1ª já tinham).\n- [Mudança] Taekwon: Chute do Tornado, Patada Voadora, Rasteira e Contrachute causam ×2,5 de dano.\n- [Mudança] Mestre Taekwon: Eclipse Lunar e Chute Lunar recebem mais ×1,3.\n- [Mudança] Espiritualista: os chutes usam o maior valor entre STR e INT.\n- [Mudança] Ninja: Arremessar Kunai e Arremessar Shuriken ×1,3; Descarga Elétrica e Pétalas Flamejantes ×2.\n- [Mudança] Barreira de Fogo −25% de dano, Chama Reveladora −15%, Golpe Sagrado −25%.\n\n## 1.02 · 5 dez — 5 de dezembro de 2026\n\n### 2ª classe\n- [Correção] Depois da troca de classe, os talentos seguem a 2ª classe: ela começa no Job Lv 1 e ganha EXP de classe (+1 ponto de talento por nível, até 50); primeiro escolha uma árvore de especialização. Os talentos 50/50 da 1ª classe são mantidos.\n\n### Loot\n- [Novo] As cartas ocultas agora podem ser obtidas: novos monstros e novos MVPs Orc Herói (Acampamento Goblin), Osíris (Caverna de Payon) e Bafomé (Campos de Geffen); o Festival das Lanternas também dropa cartas.\n- [Mudança] O equipamento dos chefes é sorteado pela chance base de cada peça, então as do fim da lista também caem; a chance total não muda.\n- [Mudança] Limite por partida para drops de monstros e elites: 12 equipamentos, 10 cartas, 16 no total. Chefes não contam.\n- [Mudança] No Fácil, equipamentos e ovos de mascote caem com metade da chance do Normal.\n- [Mudança] O tier 3 não dropa mais só Relíquia; a qualidade é sorteada normalmente. Chance de Relíquia: monstros 0,3%, minichefes 0,65%, MVPs 1,4%; com as 4 opções do tier 3, 5% / 10% / 50% (menor no Fácil), e a Descoberta aumenta ainda mais. No máximo 4 Relíquias por partida.\n- [Mudança] A Carta Bafomé só vem ao vencer o Desafio de MVP: por personagem 100% na 1ª, 50% na 2ª, 25% na 3ª, 12,5% na 4ª, no máximo 4, vinculadas ao personagem.\n\n### Sistemas novos\n- [Novo] Gemas offline: chefes do tier 3 dropam uma gema verde (33% no Fácil) e o Joalheiro pode quebrar, criar, encaixar e remover gemas.\n- [Novo] Festival das Lanternas offline: as Bolas do Festival entram na conta no fim da partida e são abertas com a Anfitriã do Festival; com Incenso aceso o Senhor Serpente Maligno sempre aparece (20% sem).\n- [Novo] O chat da cidade funciona offline, com /sit e os comandos de expressão.\n- [Mudança] A NPC da fonte mostra o nome da sua conta.\n- [Mudança] Os estágios do tier 3 também podem ser jogados em x2 / x3.\n- [Melhoria] Novo efeito da Chuva de Meteoros: o dano acontece no instante em que o meteoro cai, com impacto mais visível.\n- [Melhoria] A tabela \"Dano da partida\" também aparece no celular durante a partida (Opções › Jogo).\n\n### Outros\n- [Mudança] Alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago: até 6 cada, 18 no total.\n- [Mudança] A carta de comemoração chega depois de vencer o Navio Naufragado e traz só a arma +7 Relíquia.\n\n## 1.01 · 4 dez — 4 de dezembro de 2026\n\n- [Mudança] Jogar em x2 / x3 não reduz mais o multiplicador de loot.\n- [Novo] Contas locais offline: crie várias contas, cada uma com seu save; o nome da conta aparece quando você entra.\n- [Novo] Carta de comemoração: cada personagem pega uma arma e uma armadura +7 Relíquia com o Carteiro.\n- [Mudança] A armadura do Artefato do Baluarte cresce com a qualidade: Comum +1, Incomum +2, Raro +3, Épico +4, Lendário +5.\n- [Mudança] As cartas de alvos de Lanças de Fogo, Lanças de Gelo e Relâmpago dão +1 a +4 conforme a qualidade (nunca no Lendário).\n- [Novo] Botão \"Exit game\" em Opções.\n- [Novo] Taekwon, Ninja e Justiceiro podem ser escolhidos na criação de personagem.\n- [Mudança] Links externos e o rodapé foram removidos da tela inicial.\n";function __roNewsTail(a){const i=a.indexOf("\n## 1.0 ");return i<0?"":a.slice(i)}/* Chris chris28 (Beta 1.06, 2026-12-07): test account (progress never saved) + 2nd-job re-pick for Kafra points. Our own code. */
 var roTest={ID:"@test",P:"ro-survivors-local.",KAFRA:1e5,
 SAVE:/^ro-survivors\.(characters\.v1|account\.v1|achievements\.v1|pets\.v1|cosmetics\.v1|run\.v1\.[\w-]{1,40}|stages-seen\.v1\.[\w-]{1,40})$/,
 on(){try{return localStorage.getItem(roTest.P+"active")===roTest.ID}catch{return!1}},
@@ -6588,4 +6594,4 @@ async function LV(){var c;const offline=isStandaloneGame();if(!offline&&!Zc())re
     <li>${d("Sin límite de tiempo, sin dificultad y a velocidad normal. Se puede jugar en grupo.")}</li>
     <li>${d("Sin botín ni EXP de personaje.")}</li>
     <li><b>${d("Premio")}:</b> ${d("si caen todos los jefes, una Baphomet Card [Premio] por el Cartero a cada jugador (una por cuenta).")}</li>
-  </ul></div></div>`;let o=Nr().bank===1?1:0;const i=!!(ce!=null&&ce.inParty()),r=()=>o?i?d("Los niveles y los cofres se guardan y el líder los abre para todo el grupo con el botón Subidas."):tt?d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas."):d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas (B)."):d("La partida se para en cada nivel y cada cofre, como siempre."),l=`<div class="diff"><div class="diff-bank"><span>${d("Subidas")}</span><div class="seg">${[0,1].map(u=>`<button type="button" class="ro-btn small${o===u?" active":""}" data-bank="${u}">${u?d("Acumular"):d("Al momento")}</button>`).join("")}</div></div><small class="diff-note" data-out="bank">${r()}</small></div>`;qe(d("Desafío de MVP"),n+l,[{label:d("Cerrar")},{label:d("Entrar"),primary:!0,run:()=>{OT({...Nr(),bank:o}),HV(a)}}]);for(const u of document.querySelectorAll("#npc-text [data-bank]"))u.onclick=()=>{o=u.dataset.bank==="1"?1:0;for(const h of document.querySelectorAll("#npc-text [data-bank]"))h.classList.toggle("active",h===u);document.querySelector('#npc-text [data-out="bank"]').textContent=r()}}function HV(a){const e=st(a);if(e){if(ce!=null&&ce.inParty())return U1(e,Ou);K1(e,Ou)}}const zg=a=>We.find(e=>e.id===a||e.story===a);function U1(a,e){if(!(ce!=null&&ce.isPartyLeader()))return qe(d("Grupo"),d("En grupo, el stage lo elige el líder."),[{label:d("Vale"),primary:!0}]);const t=zg(e),s=ce.partyMembers().flatMap(n=>{const o=[];return t&&n.gs<t.gsMin&&o.push(d("gearscore {gs} de {min}",{gs:n.gs,min:t.gsMin})),t!=null&&t.jobLvMin&&n.jobLevel<t.jobLvMin&&o.push(d("Job Lv {lv} de {min}",{lv:n.jobLevel,min:t.jobLvMin})),o.length?[`<li><b>${n.name.replace(/[&<>"]/g,"")}</b>: ${o.join(", ")}</li>`]:[]});if(s.length)return qe(d("Grupo"),`${d("No todo el grupo puede entrar en este stage:")}<ul class="party-short">${s.join("")}</ul>`,[{label:d("Vale"),primary:!0}]);Hg(a,e,n=>ce==null?void 0:ce.proposeTrip({stage:e,diff:{...n}}))}function GV(a,e){var p;const t=zg(e.stage),s=(t==null?void 0:t.story)===e.stage?` (${d("historia")})`:"",n=Sn(e.diff),o=!((p=pt[e.stage])!=null&&p.season)&&Math.abs(Dr(n)-1)>.001?` · ${d("Botín")} ×${Qe(Dr(n),2)}`:"",i=(n.pick??1)>1.001?` · ${d("{n} s para elegir carta",{n:Math.round(cc*n.pick)})}`:"",r=n.bank===1?` · ${d("Subidas acumuladas")}`:"",l=n.easy===1?` · ${d("Modo fácil")}`:"",c=t&&xn(t.id)>=Oi?Br.filter(b=>n[b.key]===1):[],u=c.length?`<br><small>${d("Checks: {list} (Gearscore {need})",{list:c.map(b=>b.name).join(", "),need:Eu(t.gsMin,c.length)})}</small>`:"",h=Ah(a)?`<br><small>${d("Tienes una partida a medias: al salir se cobra lo que llevabas y se descarta.")}</small>`:"",m=st(a),g=!!m&&!!(t!=null&&t.storyOnly)&&(!!m.promotion||(m.stagesCleared??[]).includes(t.id))?`<br><small>${d("Ya has superado esta historia: vas como ayuda (cobras la partida, pero no la recompensa del final).")}</small>`:"",y=S9(e.stage,ws()?{info:cT,lit:dT,light:uT}:null);return`<b>${(t==null?void 0:t.name)??Th(e.stage)}${s}</b>${l}${o}${i}${r}${u}${h}${g}${y}`}function L3(a,e){var l;const t=st(a),s=zg(e.stage);if(!t||!s)return null;const n=Ym(t,We.indexOf(s)),o=[];!n.mvpOk&&n.needMvp&&o.push(d("vencer a {mvp}",{mvp:((l=Xe[n.needMvp.mvp.id])==null?void 0:l.name)??n.needMvp.mvp.id}));const i=xn(s.id)>=Oi?Eu(s.gsMin,Cu(e.diff)):s.gsMin,r=hl(t);return(!n.gsOk||r<i)&&o.push(d("gearscore {gs} de {min}",{gs:Math.floor(r),min:i})),n.jobOk||o.push(d("Job Lv {lv} de {min}",{lv:t.jobLevel,min:s.jobLvMin??0})),e.stage===s.id&&s.story&&!n.storyOk&&o.push(d("superar antes su historia")),o.length?o.join(", "):null}function UV(a,e){const t=L3(a,e);if(t){qe(d("Grupo"),`${d("No puedes ir a ese stage con el grupo:")} ${t}`,[{label:d("Vale"),primary:!0}]);return}ve("stages"),ve("npc-dialog");const s=Ah(a);if(s){const i=st(a);i?V1(i,s):td(a)}const n=st(a);if(!n)return;const o=((ce==null?void 0:ce.partyMembers())??[]).map(i=>({mid:i.mid,name:i.name}));Xf=e.gk??null,MV(a,e),Ws(),Zi(n,void 0,Sn(e.diff),e.stage,o)}let Fv=!1;function KV(a,e){if(Fv||!e)return;const t=x3(a);if(!t)return;const s=e.members.find(n=>n.mid===e.me);if(!(!s||s.inRun)){if(!e.members.some(n=>n.mid!==e.me&&n.inRun))return Wf();Fv=!0,qe(d("Partida del grupo"),d("Tu grupo sigue jugando en <b>{stage}</b>. ¿Vuelves a la partida?",{stage:Th(t.trip.stage)}),[{label:d("Quedarme en la plaza"),run:()=>Wf()},{label:d("Volver a la partida"),primary:!0,run:()=>VV(a,t)}])}}function VV(a,e){const t=st(a);if(!t)return Wf();if(!x3(a))return void qe(d("Partida del grupo"),d("Ha pasado demasiado tiempo: ya no puedes volver a esa partida."),[{label:d("Vale"),primary:!0}]);ve("stages"),ve("npc-dialog");const s=e.snap;s!=null&&s.rk&&t1(s.rk,s.run,e.trip.stage),Xf=e.trip.gk??null,Ws(),Zi(t,s,Sn((s==null?void 0:s.difficulty)??e.trip.diff),e.trip.stage,[])}function K1(a,e){roFarm.pending=null;if(Ah(a.id))return j3(a,e);Hg(a,e)}function Hg(a,e,t){var q,j,N,D,R;if((q=pt[e])!=null&&q.story||(j=pt[e])!=null&&j.arena){const B=(N=pt[e])!=null&&N.arena?{...An,bank:Nr().bank===1?1:0}:{...An};if(t)return t(B);const U=st(a.id);if(!U)return;Ws(),Zi(U,void 0,B,e);return}const s=!t,n=!!((D=pt[e])!=null&&D.season),o=n?BT(Sn(Nr(),s)):Sn(Nr(),s),i=B=>`${Math.round(B*100)}%`,r=n?"":Fi.map(B=>`<label class="diff-row"><span>${B.name}</span><input type="range" data-key="${B.key}" min="${B.min}" max="${RT(B,s)}" step="0.05" value="${o[B.key]}"><b data-out="${B.key}">${i(o[B.key])}</b></label>`).join("");t&&(o.pick=Sn({...o,pick:o.pick??$c.min}).pick);const l=()=>Math.round(cc*(o.pick??1)),c=t?`<label class="diff-row"><span>${d("Tiempo para elegir carta")}</span><input type="range" data-pick min="${cc*$c.min}" max="${cc*$c.max}" step="1" value="${l()}"><b data-out="pick">${l()} s</b></label>`:"";o.bank=o.bank===1?1:0;const u=()=>o.bank?t?d("Los niveles y los cofres se guardan y el líder los abre para todo el grupo con el botón Subidas."):tt?d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas."):d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas (B)."):d("La partida se para en cada nivel y cada cofre, como siempre."),h=`<div class="diff-bank"><span>${d("Subidas")}</span><div class="seg">${[0,1].map(B=>`<button type="button" class="ro-btn small${o.bank===B?" active":""}" data-bank="${B}">${B?d("Acumular"):d("Al momento")}</button>`).join("")}</div></div><small class="diff-note" data-out="bank">${u()}</small>`;o.easy=o.easy===1?1:0;roDiff.clamp(o,t?null:a);const m=!n&&xn(e)>=Oi,f=hh.includes(Number(o.pace))?Number(o.pace):1;o.pace=!t?f:1;const g=t?"":`<div class="diff-bank"><span>${d("Velocidad")}</span><div class="seg">${hh.map(B=>`<button type="button" class="ro-btn small${o.pace===B?" active":""}" data-speed="${B}">x${B}</button>`).join("")}</div></div>`,y=`<div class="diff-bank"><span>${d("Modo")}</span><div class="seg">${roDiff.seg(o,a,!!t)}</div></div><small class="diff-note" data-out="easy"${o.easy?"":" hidden"}>${d("Botín reducido.")}</small>${roDiff.noteHtml(o,a,!!t)}${g}`,p=!n&&xn(e)>=Oi;for(const B of Br)o[B.key]=p&&o.easy!==1&&o[B.key]===1?1:0;const b=((R=zg(e))==null?void 0:R.gsMin)??0,v=st(a.id);let x=v?hl(v):0,k="";if(t)for(const B of(ce==null?void 0:ce.partyMembers())??[])B.gs<x&&(x=B.gs,k=B.name);if(p){let B=0;for(const U of Br)o[U.key]===1&&(Eu(b,B+1)<=x?B++:o[U.key]=0)}const M=()=>{const B=Eu(b,Cu(o)),U=`<b class="${x>=B?"gs-ok":"gs-bad"}">${Math.floor(x)}</b>`,z=`<b class="gs-need">${B}</b>`;return k?d("Gearscore más bajo del grupo: {gs} ({name}) · Necesario: {need}",{gs:U,name:k.replace(/[&<>"]/g,""),need:z}):d("Tu Gearscore: {gs} · Necesario: {need}",{gs:U,need:z})},E=()=>{const B=Cu(o);if(!B)return d("Cada check hace más probable el equipo legendario.");const U=d("Legendario ×{n}",{n:Qe(1+Mq*B,2)});return B===Br.length?`${U} · ${d("Puede caer equipo Relic.")}`:U},$=p?`<div class="diff-t3"${o.easy===1?" hidden":""}>${Br.map(B=>`<label class="diff-check"><input type="checkbox" data-t3="${B.key}"${o[B.key]===1?" checked":""}><span><b>${B.name}</b><small>${B.desc}</small><small class="diff-need" data-need="${B.key}" hidden></small></span></label>`).join("")}<small class="diff-note" data-out="t3">${E()}</small><small class="diff-note diff-gs" data-out="gs">${M()}</small></div>`:"",C=n?"":`${$}<div class="diff-reward">${d("Botín")} <b data-out="drop">×${Qe(Dr(o),2)}</b></div>`;qe(d(n?"Subidas":"Dificultad"),`<div class="diff">${y}<div class="diff-sliders">${r}</div>${c}${h}${C}</div>`,[{label:d("Cancelar")},{label:d(t?"Proponer al grupo":"Ir al campo"),primary:!0,run:()=>{if(OT(n?{...Nr(),bank:o.bank,easy:o.easy,hard:o.hard,pace:o.pace,...o.pick!==void 0?{pick:o.pick}:{}}:m?{...o,pace:f}:o),t)return t(o);const B=st(a.id);B&&(roFarm.go(B,o,e)||(Ws(),Zi(B,void 0,o,e)))}}]);for(const B of document.querySelectorAll("#npc-text .diff [data-speed]"))B.onclick=()=>{o.pace=Number(B.dataset.speed)||1;for(const z of document.querySelectorAll("#npc-text .diff [data-speed]"))z.classList.toggle("active",z===B);const U=document.querySelector('#npc-text [data-out="drop"]');U&&(U.textContent=`×${Qe(Dr(o),2)}`)};for(const B of document.querySelectorAll("#npc-text .diff [data-easy]"))B.onclick=()=>{o.easy=B.dataset.easy==="1"?1:0;o.hard=o.easy?0:Number(B.dataset.hard)|0;roDiff.note(o);for(const Y of document.querySelectorAll("#npc-text .diff [data-easy]"))Y.classList.toggle("active",Y===B);document.querySelector('#npc-text [data-out="easy"]').hidden=o.easy!==1;const U=document.querySelector("#npc-text .diff-t3");if(U&&(U.hidden=o.easy===1,o.easy===1)){Object.assign(o,xN(o));for(const Y of U.querySelectorAll("input[data-t3]"))Y.checked=!1;U.querySelector('[data-out="t3"]').textContent=E(),T()}const z=document.querySelector('#npc-text [data-out="drop"]');z&&(z.textContent=`×${Qe(Dr(o),2)}`)};const L=[...document.querySelectorAll("#npc-text .diff input[data-t3]")],T=()=>{var z;const B=Eu(b,Cu(o)+1);for(const Y of L){const G=!Y.checked&&B>x;Y.disabled=G,(z=Y.closest(".diff-check"))==null||z.classList.toggle("off",G);const O=document.querySelector(`#npc-text [data-need="${Y.dataset.t3}"]`);O&&(O.hidden=!G,O.textContent=d("Necesitas {need} de Gearscore",{need:B}))}const U=document.querySelector('#npc-text [data-out="gs"]');U&&(U.innerHTML=M())};T();for(const B of L)B.onchange=()=>{const U=B.dataset.t3;o[U]=B.checked&&o.easy!==1?1:0,document.querySelector('#npc-text [data-out="t3"]').textContent=E(),T()};for(const B of document.querySelectorAll("#npc-text .diff [data-bank]"))B.onclick=()=>{o.bank=B.dataset.bank==="1"?1:0;for(const U of document.querySelectorAll("#npc-text .diff [data-bank]"))U.classList.toggle("active",U===B);document.querySelector('#npc-text [data-out="bank"]').textContent=u()};for(const B of document.querySelectorAll("#npc-text .diff input"))if(B.dataset.t3===void 0){if(B.dataset.pick!==void 0){B.oninput=()=>{o.pick=Number(B.value)/cc,document.querySelector('#npc-text [data-out="pick"]').textContent=`${l()} s`};continue}B.oninput=()=>{const U=B.dataset.key;o[U]=Number(B.value),document.querySelector(`#npc-text [data-out="${U}"]`).textContent=i(o[U]),document.querySelector('#npc-text [data-out="drop"]').textContent=`×${Qe(Dr(o),2)}`}}}function j3(a,e){const t=Ah(a.id);if(!t)return;const s=Math.floor(t.time),n=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;qe(d("Partida a medias"),d("Dejaste una partida en <b>{stage}</b> en el minuto <b>{t}</b> (Nv {lv}). ¿Quieres seguir desde ahí?",{stage:Th(t.stage),t:n,lv:t.level}),[{label:d("Descartar"),run:()=>{const o=st(a.id);if(!o)return td(a.id);const i=V1(o,t);e&&o?Hg(o,e):i&&qe(d("Partida descartada"),d("Cobras lo que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job, y el botín que habías conseguido.",{exp:i.exp,job:i.jobExp}),[{label:d("Vale"),primary:!0}])}},{label:d("Continuar"),primary:!0,run:()=>void WV(a.id,t,e)}])}function V1(a,e){return td(a.id),e.rk&&t1(e.rk,e.run,e.stage??"prontera"),Rw(a,xI(e,a))}async function WV(a,e,t){var i;const s=e.rk?await oB(e.rk):{s:"open",run:e.run},n=st(a);if(!n)return;if(!s)return void qe(d("Sin conexión"),"<p>"+d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo.")+"</p>",[{label:d("Vale"),primary:!0}]);const o=()=>t&&Hg(n,t);if(s.s==="ended")return td(a),void qe(d("Partida a medias"),d("Esa partida ya terminó y se cobró: no se puede seguir."),[{label:d("Vale"),primary:!0,run:o}]);if(s.s==="mailed"){const r=V1(n,{...e,run:s.run??e.run}),l=(i=e.drops)!=null&&i.seed?d("Esa partida ya había terminado (se acabó su tiempo o empezaste otra): su botín entra en tu cuenta. Cobras la EXP que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job.",{exp:r.exp,job:r.jobExp}):d("Esa partida ya había terminado (se acabó su tiempo o empezaste otra): su botín te llega por el Cartero. Cobras la EXP que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job.",{exp:r.exp,job:r.jobExp});return void qe(d("Partida a medias"),l,[{label:d("Vale"),primary:!0,run:o}])}e.rk&&t1(e.rk,s.run??e.run,e.stage??"prontera"),Ws(),Zi(n,e,void 0,e.stage)}async function Zi(...a){if(!X0){X0=!0;try{await YV(...a)}finally{X0=!1}}}let X0=!1;const XV=2e4;async function YV(a,e,t=Nr(),s="prontera",n=null,o=1,i=null,r=null,l=null){var $,C,L;const c=s==="endless";if(!e&&(($=pt[s])!=null&&$.season)&&(t=BT(t)),yh=!1,c&&!i&&(!Pu(a)||Wc(a)<=0))return void os(a.id);let u=null,h=null;if(c&&!i){const T=Uc();if(T)try{if(r){const q=await $i.restore(Ac(1),T,r);Qt=q.net,h=q.restore,u={run:h.run,seed:h.seed,wave:h.wave,last:h.last,char:h.char,best:h.best}}else{const q=await $i.open(Ac(1),T,a.id,1,l);Qt=q.net,u=q.started}a=u.char}catch(q){const j=a.id;os(j),qe(d("Endless Tower"),"<p>"+cW(q.message)+"</p>",[{label:d("Vale"),primary:!0}]);return}else return void os(a.id)}if(!c&&!i&&!n&&!a.dev&&a.id!=="dev"&&ih()){const T=document.querySelector("#loading .loading-text");for(;T.textContent=d("Guardando la partida anterior…"),gt("loading"),!await a1(XV);)if(ve("loading"),!await new Promise(j=>qe(d("Guardar partida"),"<p>"+d("No se ha podido guardar el botín de tu partida anterior. Si empiezas otra antes, se perdería.")+"</p>",[{label:d("Volver a la plaza"),run:()=>j(!1)},{label:d("Reintentar"),primary:!0,run:()=>j(!0)}])))return void os(a.id)}pt[s]||(s="prontera");const m=pt[s];r5();const f=document.querySelector("#loading .loading-text");f.textContent=d("Entrando en {stage}…",{stage:Th(s)}),gt("loading");const g=n?Xf:null;Xf=null;const y=!!m.story||!!m.arena,p=!a.dev&&a.id!=="dev"&&!c?await Z4(s,!!e,y?1:DT(Sn((e==null?void 0:e.difficulty)??t,!n)),(e==null?void 0:e.time)??0,a.id,zv(a)&&!y,g??"",!y&&((e==null?void 0:e.difficulty)??t).easy===1,n||y?1:Sn((e==null?void 0:e.difficulty)??t,!0).pace??1,y||xn(s)<Oi?0:kN(Sn((e==null?void 0:e.difficulty)??t,!n))):{ok:!0,sl:!1};if(!p.ok)return ve("loading"),p.old?(FC(),qe(d("Versión nueva"),"<p>"+d("Hay una versión nueva del juego. Recarga la página para ponerla: se descarga en la portada y vuelves a entrar.")+"</p>",[{label:d("Recargar"),primary:!0,run:()=>location.reload()}]),void os(a.id)):(qe(d("Sin conexión"),"<p>"+d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo.")+"</p>",[{label:d("Vale"),primary:!0}]),void os(a.id));const b=p.sl;!a.dev&&a.id!=="dev"&&PD(),W||(re.releaseScene([m.map,Hf]),re.parkMap(Hf));const v=Zn(a),x=c?gA([0]):ZV(s);m.rare&&x.delete(m.rare.id);const k=["fx_angelwing","fx_angelfeather"],[M]=await Promise.all([Ta(Cn(a),a.look,Qs(a)),re.loadMap(m.map),re.loadSheets([...x,...k,...v?[Wo(oo(v))]:[]])]);ve("loading"),Gt.hide(),Ht=a,Js=!1;const E={onLevelUp:T=>{const q=W;if(q.autoPick){queueMicrotask(()=>{W!==q||q.state!=="levelup"||q.pendingLevelUps<=0||(q.choose(dE(q,T)),q.state!=="levelup"&&Ts())});return}Gw(q,T,j=>{q.pickShield(cE),q.choose(j)},void 0,()=>{q.autoPick=!0,rf(),ve("skill-tip");const j=q.hand&&"level"in q.hand?q.hand.level:T;q.choose(dE(q,j)),q.state!=="levelup"&&Ts()}),Ts()},onSkillDeity:T=>{const q=W;if(roAutoDeityOk(q)){queueMicrotask(()=>{W!==q||q.state!=="levelup"||!roAutoDeityOk(q)||(roAutoDeityDo(q),q.state!=="levelup"&&Ts())});return}const j=WE(q.level);ml({title:d("Elige tu Deity"),subtitle:d("Solo una: sube un rango cada {n} niveles",{n:Hu.every}),cards:T.map(N=>{const D=q.weapons.find(R=>R.id===N);return{color:"#a07ae0",icon:bn(N)?nl(q,N):re.icons.get(we[N].icon)??"",badge:d("Deity"),name:`${we[N].name} Deity`,sub:d("Rango {n}",{n:j}),lines:D?so.deityTexts(D,j):[]}}),compact:!0,onPick:N=>{W===q&&(q.chooseSkillDeity(T[N]),Ts())}}),Ts()},onChest:(T,q)=>{const j=W,N=B=>B.filter(U=>{const z=j.runItems.slots.get(U.slot);return!z||z.item===U.item});if(j.autoChest){const B=N(T);if(B.length){queueMicrotask(()=>{W!==j||j.state!=="levelup"||(j.chooseChest(uE(j,B)),j.state!=="levelup"&&Ts())});return}}const D=B=>{j.pickShield(cE),j.chooseChest(B)},R=()=>{j.autoChest=!0;const B=j.hand&&"chest"in j.hand?j.hand.chest:T,U=N(B);if(!U.length)return void _b(j,B,q,D,{fresh:[]});rf(),ve("skill-tip"),j.chooseChest(uE(j,U)),j.state!=="levelup"&&Ts()};_b(j,T,q,D,void 0,j.autoChest?void 0:R),Ts()},onRoulette:(T,q)=>m4(W,T,q),onLoot:(T,q)=>yt==null?void 0:yt.toast(T,q),onDrop:T=>yt==null?void 0:yt.reveal(T,()=>{(W==null?void 0:W.state)==="reveal"&&(W.state="playing")}),onGameOver:T=>{Ko||(Ot==null||Ot.gameOver(T),Pc(T))},onBosses:T=>yt==null?void 0:yt.bosses(T),onAnnounce:T=>!er&&(yt==null?void 0:yt.announce(T)),onBanhammer:()=>!er&&(yt==null?void 0:yt.banhammer())};if(c){const T=a.id,q=(u==null?void 0:u.last)??Math.max(1,Wc(a));gE=(u==null?void 0:u.wave)??Math.min(o,q),yE=u?{char:a,wave:u.wave,seed:u.seed,preset:u.preset??null}:{char:a,wave:gE,seed:(i==null?void 0:i.seed)??Gk(),tune:(i==null?void 0:i.tune)??QA()};const j=()=>{const D=W,R=()=>window.setTimeout(()=>W===D&&(W==null?void 0:W.endless)&&Pc(!0),4e3),B=D==null?void 0:D.endless;B&&!B.failed?q3(B.wave.n,R):R()},N={onStart:()=>{},onCleared:()=>{},onComplete:()=>{}};if(W=t9(Es,M,E,yE,i?N:u?{...N,onComplete:j,onPick:Rm}:{onPick:Rm,onStart:D=>qu(T,R=>R.reached=Math.max(R.reached,D)),onCleared:(D,R)=>qu(T,B=>{B.best=Math.max(B.best,D),B.earned+=R,B.reached=Math.max(B.reached,Math.min(D+1,q))}),onComplete:j}),Qt==null||Qt.attach(W,D=>Gg(D.endless)),Qt){const D=W;Qt.onGone=()=>W===D&&!Js&&Pc(!1,!0)}!i&&W.endless&&rW(W.endless,u?u.best??0:Xn(a).best),!i&&!h&&((C=W.endless)!=null&&C.offer)&&Rm(W.endless)}else{sw(Gk()),W=new Is(Es,Oc(a),M,yg(a),E,s),W.serverLoot=zv(a),W.serverDrops=b,W.dropCap=b?p.cap??null:null,W.dropSeed=W.dropCap&&p.seed?p.seed:null,W.incenseNote="inc"in p&&p.inc?a.name:null,W.incenseDrop$="inc"in p&&p.inc?3:1;!b&&isStandaloneGame()&&m.rare&&roFb.start(W,a);const T=b||isStandaloneGame()?(L=m.rare)==null?void 0:L.id:void 0;T&&(W.rareAsk=async()=>{const q=b?await tB():roFb.rare(W,m.rare);return q&&await Promise.race([re.loadSheets([T]).catch(()=>{}),new Promise(j=>window.setTimeout(j,15e3))]),q}),W.onDrop=W.dropCap?Qx:null,W.charExp=new Iw(a,{jobCap:!m.story&&roTJ(a)!==a.job&&(m.jobCap??0)<49&&xn(Object.keys(pt).find(k=>pt[k]===m))>=3?49:m.jobCap,jobExp:m.jobExp,count:m.story?1:t.count,charExp:m.charExp}),W.charExp.roW=W,W.look={look:a.look,equip:Qs(a),promotion:a.promotion},W.recomputeStats()}if(OR(s,a.job),W.perksLeft=c?{reroll:0,reroll_card:0,banish:0,banish_up:0,focus:0}:_I(),W.perksMax={...W.perksLeft},W.jobLabel=Ju(a),yt=new J6(W,a.name,M),n?Ot=new FU(W,a.name,Yf(a),n):!c&&!a.dev&&a.id!=="dev"&&Uc()&&(mu=new HG(Ac(),()=>({name:a.name,look:Yf(a),stage:s,secs:(W==null?void 0:W.time)??0}))),c||W.setDifficulty(m.story?An:t),(W.roPaceOk=!c&&!n&&!m.story&&!m.arena),!c&&!n&&!m.story?oW(W.difficulty.pace??1):W1(),W.storyRewards=()=>R3(a,s),e&&W.restore(e),e&&W.roPaceOk&&oW(W.difficulty.pace??1),roCheat.start(W),roShop.start(W,a,e),e&&W.serverDrops&&(W.runLoot=[],W.runCards=[],W.runEggs=[]),e&&Ot&&W.dropHostedWorld(),e&&W.dropCap&&!W.onDrop&&(W.onDrop=Qx),i&&(W.replayMoves=i.moves??q1(i.runs??[]),W.endless&&(W.endless.scripted=i.picks??[]),W.endless&&i.autoPicks&&(W.endless.autoPicks=!0)),i&&!ec){const T=performance.now();for(let N=0;W.ticks<i.ticks&&N<i.ticks*2;N++)W.tick(Is.STEP);const q=W.stateHash(),j=i.checks.findIndex((N,D)=>W.checks[D]!==N);bE={ok:q===i.hash,hash:q,expected:i.hash,ticks:W.ticks,ms:Math.round(performance.now()-T),firstBadCheck:j<0?-1:(j+1)*$1},console.info("[replay]",bE)}if(new URLSearchParams(location.search),W.world3d.loading){const T=W;gt("loading"),T.world3d.whenReady().then(()=>W===T&&ve("loading"))}h&&await JV(h)}let er=!1;async function JV(a){const e=W;if(!(e!=null&&e.endless))return;const t=document.querySelector("#loading .loading-text");gt("loading"),er=!0,H.hush=!0;const s=q1(a.runs);e.replayMoves=s,e.endless.scripted=a.picks;try{for(;e.ticks<a.ticks&&W===e;){for(let n=0;n<900&&e.ticks<a.ticks;n++)e.tick(Is.STEP);t.textContent=d("Recuperando tu partida… {p} %",{p:Math.floor(e.ticks/Math.max(1,a.ticks)*100)}),await new Promise(n=>setTimeout(n,0))}}finally{er=!1,H.hush=!1,ve("loading")}W!==e||!e.endless||(e.endless.beforeTick(),e.moves=s.slice(0,e.ticks*2),e.replayMoves=null,e.endless.scripted=null,yh=!0,e.endless.offer?Rm(e.endless):e.state==="playing"&&_c())}function Gg(a){const e=a.state==="fight"||a.state==="done"?a.wave.n:a.wave.n-1;return{wave:Math.max(e,a.startWave),cleared:a.cleared,points:a.points,bestWave:a.cleared>0?a.startWave+a.cleared-1:0,score:a.score}}async function QV(){const a=W,e=Qt;if(!(a!=null&&a.endless)||!e||!Ht)return;Qt=null;const t=Ht.id;a.state="paused";const s=await e.suspend(Gg(a.endless),a.endless.resumeTick());Js=!0,cl(),os(t),qe(d("Endless Tower"),"<p>"+(s?d("Partida guardada. Puedes seguirla desde el Guardián de la Torre durante los próximos 7 días, con tu personaje tal como entró. Vuelves al principio del piso en el que estabas, con la puntuación que tenías al empezarlo. Solo se puede retomar una vez: si vuelves a salir, la partida se acaba."):d("No se ha podido guardar la partida: el servidor la cerrará con lo que ya tenía."))+"</p>",[{label:d("Vale"),primary:!0}])}function ZV(a){return eW(pt[a])}function eW(a){const e=new Set,t=new Set,s=(n,o)=>{if(typeof n=="string")!e.has(n)&&re.manifest.sprites[n]&&(e.add(n),Xe[n]&&s(Xe[n],0));else if(n&&typeof n=="object"&&o<6&&!t.has(n)){t.add(n);for(const i of Object.values(n))s(i,o+1)}};return s(a,0),e}function tW(){const a=NR(),e=o=>String(o??"").replace(/[&<>]/g,i=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[i]),t=a.map(o=>`<p><b>${e(new Date(o.at).toLocaleString())}</b> · ${e(o.kind)}<br>${e(o.stage)} · ${e(o.job)} · ${Math.floor(o.t/60)}:${String(o.t%60).padStart(2,"0")} de partida (${Math.round((o.at-o.start)/1e3)} s reales)<br>${o.fps} FPS · frame peor ${o.worst} ms · lógica ${o.logic} ms · 3D ${o.world} ms · ${o.enemies} monstruos<br>GPU: ${o.tex} texturas · ${o.geo} geometrías · ${o.prog} shaders · ${o.calls} draw calls${o.heap?` · JS ${o.heap} MB`:""}<br>${e(o.screen)} · resolución ${e(o.res)}${o.events.length?"<br>"+o.events.map(e).join("<br>"):""}</p>`),s=document.getElementById("npc-dialog"),n=()=>s.style.removeProperty("z-index");qe("Diagnóstico",t.join("")||"<p>Sin cierres apuntados.</p>",[{label:"Borrar",run:()=>(localStorage.removeItem("ro-survivors.incidents"),n())},{label:"Cerrar",primary:!0,run:n}]),s.style.zIndex="40"}function P3(a,e){const t=o=>(o.stagesCleared??[]).includes(e)||e==="prt_castle"&&!!o.promotion,s=js(),n=s.find(o=>o.id===a);return!!n&&!n.dev&&!t(n)&&s.some(o=>o.id!==a&&!o.dev&&t(o))}async function aW(a,e){const t=st(a),s=pt[e];if(!t||!s||!P3(a,e)||!await new Promise(l=>qe(d("Saltar historia"),"<p>"+d("Otro personaje de tu cuenta ya ha superado esta historia. Si la saltas, te llevas su recompensa como si la hubieras superado, pero sin EXP.")+"</p>",[{label:d("Cancelar"),run:()=>l(!1)},{label:d("Saltar historia"),primary:!0,run:()=>l(!0)}])))return;if(!await iB(e,t.id)){qe(d("Saltar historia"),"<p>"+d("No se puede saltar la historia ahora mismo. Prueba dentro de un momento.")+"</p>",[{label:d("Vale"),primary:!0}]);return}const o=R3(t,e),i=e==="prt_castle"&&!t.promotion&&sr(t.job).length?(await wA(_e(t.job),t.look.gender)).id:null,r=o.length?[await vA(o)]:[];i&&Aw(t,i);for(const l of r)Tw(t,l.id);Rw(t,{time:0,level:1,kills:0,mvps:[s.bosses[s.bosses.length-1].id],stage:e,win:!0,loot:r,cards:[],eggs:[],baseExp:0,jobExp:0,killsBy:{},skipped:!0}),i&&os(t.id)}function Pc(a,e=!1){var g;if(!W||!Ht)return;roCheat.end();if(W.endless)return Js?void 0:dW(a,e);const t=!e||!(Ot!=null&&Ot.hasMates());e&&(Ot==null||Ot.abandon()),W.state="over";let s=null,n=null,o=null;if(!Js){Js=!0,td(Ht.id),Wf();roBankGround(W);a&&roDiff.win(W,Ht);const y=pt[W.stageId],p=!!Ht.promotion;if(a&&W.promotion&&!p&&Aw(Ht,W.promotion),a&&(y!=null&&y.story)){for(const v of W.storyLoot)Tw(Ht,v.id);W.runLoot.push(...W.storyLoot)}s=Rw(Ht,{time:W.time,level:W.level,kills:W.kills,bossKills:W.bossKills,mvps:W.mvpsKilled,stage:W.stageId,win:a,loot:W.runLoot,cards:W.runCards,eggs:W.runEggs,jewels:W.runJewels??[],balls:W.runBalls??[],dust:W.runDust??0,baseExp:W.charExp.base,jobExp:W.charExp.job,killsBy:Object.fromEntries(W.killsBy)}),bT(W.stageId,W.time),roShop.settle(W),a&&(y!=null&&y.arena)&&isStandaloneGame()&&roBaph.prize(Ht),a&&(y!=null&&y.arena)&&eB(Object.fromEntries(W.killsBy)).then(v=>{v==="sent"&&qe(d("¡Premio!"),"<p>"+d("Has vencido a todos los jefes. Tu Baphomet Card [Premio] te espera en el Cartero de Prontera.")+"</p>",[{label:d("Aceptar"),primary:!0}])}),W.serverDrops&&(n=yB(W.stageId,Object.fromEntries(W.killsBy),W.time,W.lootDisc(),W.dropCap?W.dropsOut():void 0,W.mvpDealt,C3(W))),n!=null&&n.gk&&((g=pt[W.stageId])!=null&&g.season)&&(o=n.gk,delete n.gk,t&&(n.gs=1));const b=ID();n&&b&&(n.pt=b)}const i=Ht.id,r=W,l=Ht,c=!a&&!!(Ot!=null&&Ot.leaderLeft);let u="plaza";const h=()=>{if(DC(r,a,s,l,()=>{cl(),i==="dev"?jc():u==="title"?qV():roFarm.after(i)||os(i)},n?n.gk?"group":"wait":null),n){let y=!1;const p=v=>{y=!0,u=v?"plaza":"title",Bx(u)};Bx("wait"),window.setTimeout(()=>y||p(!1),PV);const b=document.getElementById("go-server-loot");n.gk&&b?new qM(b,n,t,p):wB(n).then(v=>{if(f4(v),o&&v&&b){const x=document.createElement("div");x.className="go-season-group",b.append(x),new qM(x,{...n,gk:o},t?"view":!1,p)}else p(!!v)})}e?document.getElementById("go-title").textContent=d("Partida abandonada"):c&&(document.getElementById("go-title").textContent=d("Partida terminada"))},m=We.findIndex(y=>y.id===r.stageId),f=a&&m>=0&&!We[m].season&&!We.slice(m+1).some(y=>y.map&&!y.season);h(),roShop.goBox(r),roFarm.ended(r),f&&!roFarm.on&&qe(d("Continuará..."),"<p>"+d("Has llegado al final de la aventura... por ahora.")+"</p><p>"+d("Tu historia continuará muy pronto: los próximos stages llegarán en una nueva actualización.")+"</p>",[{label:d("Aceptar"),primary:!0}])}async function sW(a){Gt.hide();const e=document.querySelector("#loading .loading-text");e.textContent=d("Cargando la demo…"),gt("loading");let t;try{const r=await fetch(new URL(`api/admin/endless-run/${a}`,document.baseURI).href,{credentials:"same-origin"});if(!r.ok)throw new Error(String(r.status));t=await r.json()}catch(i){ve("loading");const r=i.message==="401"||i.message==="403";qe(d("Demo"),"<p>"+(r?d("Entra antes en el panel de control: las demos solo se ven desde allí."):d("No se ha podido cargar la demo de este run."))+"</p>",[{label:d("Vale"),primary:!0}]);return}if(t.build&&t.build!==EV.commit&&!location.pathname.includes("/demos/")){const i=new URL(`demos/${t.build}.html`,document.baseURI);if(await fetch(i.href,{method:"HEAD"}).then(l=>l.ok&&(l.headers.get("content-type")??"").includes("html"),()=>!1))return void location.replace(`${i.href}?demo=${a}${location.search.includes("mute")?"&mute":""}`)}const s={charId:t.char.id,char:t.char,tune:QA(),wave:t.waveStart,seed:t.seed,moves:q1(t.runs),picks:t.picks,ticks:ZA(t.runs),hash:"",checks:t.checks},n=async()=>{W&&cl(),await Zi(s.char,void 0,{...An},"endless",null,s.wave,s)},o=async i=>{const r=W;if(r){gt("loading"),er=!0,H.hush=!0;try{for(;r.ticks<i&&W===r;){for(let l=0;l<900&&r.ticks<i;l++)r.tick(Is.STEP);e.textContent=d("Avanzando la demo… {p} %",{p:Math.floor(r.ticks/Math.max(1,i)*100)}),await new Promise(l=>setTimeout(l,0))}}finally{er=!1,H.hush=!1,ve("loading")}}};await n(),Ko=new o9(t,()=>W,n,o),document.title=`Demo #${t.id} · RO Survivors`,window.addEventListener("pointerdown",()=>H.unlock(),{once:!0})}function Rm(a){const e=a.offer,t=W;if(!(!e||er||!t)){if(e.kind==="card")return q3(a.wave.n-1,()=>a.offer===e&&W===t&&Gw(t,e.cards,s=>a.choose(e.cards.indexOf(s))));ml({title:d("Elige tu Deity"),subtitle:d("Solo una: sube un rango cada 10 pisos"),cards:e.skills.map(s=>{const n=t.weapons.find(o=>o.id===s);return{color:"#a07ae0",icon:re.icons.get(we[s].icon)??"",badge:d("Deity"),name:`${we[s].name} Deity`,sub:d("Rango 1"),lines:n?so.deityTexts(n,1):[]}}),compact:!0,onPick:s=>a.choose(s)})}}function q3(a,e){const t=Ht&&!Ko&&Ht.id!=="dev"&&(Qt!=null&&Qt.online)?st(Ht.id)??Ht:null,s=t?_1(a):void 0,n=s&&$h().find(o=>o.name===s.name);if(!t||!yt)return e();if(!s||!n)return nW(t,a,e);H.ui("ef_blessing",.6),yt.reveal({kind:"dye",id:0,quality:4,affixes:[],dye:{name:s.name,job:Cn(t),look:{...t.look,cloth:n.row},equip:Qs(t)}},e)}function nW(a,e,t){const s=$q(e);if(!s||!yt)return t();H.ui("ef_blessing",.6);const n=n5(og(a.id),_a[s].slot,s);yt.reveal({kind:"cosmetic",id:s,quality:4,affixes:[],dye:{name:"",job:Cn(a),look:a.look,equip:Qs(a,n)}},t)}let qc=1;function oW(a){W1(),qc=hh.includes(a)?a:1,qc!==1&&(hg(!0),document.getElementById("speed-label").textContent=`x${qc}`,document.getElementById("speed-btn").classList.remove("hidden")),roOpt.sync()}function W1(){qc>1&&hg(!1),qc=1,document.getElementById("speed-btn").classList.add("hidden"),roOpt.sync()}const Bm=[1,2,4],_3="ro-survivors:tower-speed";let gh=1,tr=0,Yr=null;function iW(){try{const a=Number(localStorage.getItem(_3));return Bm.includes(a)?a:1}catch{return 1}}function X1(a){gh=a,hg(a>1);const e=Yr;e&&(e.speedText=tr>0?`x${a}`:"",e.speedOn=a>1,e.refresh())}function I3(){if(tr<=0||!Yr||(W==null?void 0:W.endless)!==Yr||W.state==="over")return;const a=Bm[(Bm.indexOf(gh)+1)%Bm.length];try{localStorage.setItem(_3,String(a))}catch{}X1(a)}const Y1=a=>{var e;((e=a.target)==null?void 0:e.tagName)==="INPUT"||a.repeat||a.ctrlKey||a.metaKey||a.altKey||a.key.toLowerCase()==="v"&&I3()};function rW(a,e){J1(),tr=e>0&&a.wave.n<=e?e:0,tr&&(Yr=a,a.onSpeed=I3,window.addEventListener("keydown",Y1),X1(iW()))}function J1(){Yr&&(Yr.onSpeed=null),Yr=null,tr=0,gh=1,hg(!1),window.removeEventListener("keydown",Y1)}function lW(a){const e=a.endless;if(e.wave.n<=tr&&e.state!=="done")return e.state==="pick"?1:gh;const t=gh;return tr=0,X1(1),window.removeEventListener("keydown",Y1),t>1&&e.state!=="done"&&a.events.onAnnounce(d("Piso nuevo: velocidad normal")),1}let gE=1,yh=!1,yE=null,Qt=null;function cW(a){return d({auth:"Tu sesión ha caducado: vuelve a entrar en tu cuenta.",job:"Solo los personajes con 2nd job pueden entrar en la torre.",locked:"Este personaje aún no tiene pisos abiertos.",char:"El servidor aún no tiene este personaje: espera unos segundos a que se guarde tu partida y vuelve a intentarlo.",busy:"Ya tienes una partida de la torre en marcha.",version:"Hay una versión nueva del juego: recarga la página para entrar en la torre.",maintenance:"El servidor está en mantenimiento.",banned:"Tu cuenta está bloqueada.",full:"La torre está llena ahora mismo: prueba dentro de un momento.",verify:"El job de este personaje no coincide con el que tiene apuntado el servidor.",stats:"Tus estadísticas repartidas no caben en el Base Lv que el servidor ha podido comprobar de tus partidas.",talents:"Tus talentos no caben en el Job Lv que el servidor ha podido comprobar de tus partidas.",floorslocked:"Has superado todos los pisos abiertos. Supera más stages para abrir los siguientes."}[a]??"No se puede conectar con la torre ahora mismo. Prueba dentro de un momento.")}let bE=null;function dW(a,e){J1();const t=W,s=Ht,n=t.endless;t.state="over",Js||bT("endless",t.time),Js=!0;const o=s.id;DC(t,a,null,s,()=>{cl(),o==="dev"?jc():os(o)});const i=n.floors;document.getElementById("go-title").textContent=n.failed==="quota"?d("No llegaste a los puntos del piso"):n.failed==="boss"?d("Los jefes siguieron vivos"):e?d("Partida terminada"):a?d("¡Torre superada!"):d("Has caído en la torre");const r=(p,b)=>`<div class="go-chip"><span>${p}</span><b>${b}</b></div>`,l=n.state==="fight"||n.state==="done"?n.wave.n:n.wave.n-1,c=document.createElement("section");c.className="go-box";let u=null,h=!1;const m=(p,b,v,x)=>{const k=Xn(st(o)??s),M=u??k.earned-k.spent,E=r(d("Puntos libres"),u===null&&Qt?"…":M),$=`${i?"":`${r(d("Puntuación"),n.score.toLocaleString())}${r(d("Mejor combo"),n.bestCombo)}`}${r(d("Piso"),p)}${r(d("Pisos superados"),b)}${r(d("Puntos de la torre"),"+"+v)}${E}`,C=i&&h?`<div class="go-chips"><button class="primary" id="go-floor-next">${d("Seguir en el piso {n}",{n:n.startWave+b})}</button></div>`:"";c.innerHTML=`<div class="go-box-title"><span>${d("Endless Tower")}</span><small>${x}</small></div><div class="go-chips">${$}</div>${C}`;const L=document.getElementById("go-floor-next");L&&(L.onclick=()=>{ve("gameover"),cl();const T=st(o);T?Zi(T,void 0,{...An},"endless",null,1,null,null,{rechoose:!1}):os(o)})};document.getElementById("go-stats").prepend(c);const f=Qt;if(Qt=null,!f){m(Math.max(l,n.startWave),n.cleared,n.points,"");return}const g=Math.max(l,n.startWave);m(g,n.cleared,n.points,d("Registrando la partida en el servidor…"));const y=Gg(n);f.finish(y).then(p=>{const b=i&&n.startWave+n.cleared>Wc(s);h=i&&!b&&(p==="pending"||p==="empty");const v=b&&(p==="pending"||p==="empty")?d("Has superado todos los pisos abiertos. Supera más stages para abrir los siguientes."):i&&h?d("Sigues en el piso {n} con tu Deity y tus cartas.",{n:n.startWave+n.cleared}):p==="pending"?d("Partida registrada: el servidor la comprobará a lo largo del día. Los puntos y el ladder se apuntan al comprobarla."):p==="cheat"?d("Partida anulada por el servidor"):p==="empty"?d("Partida sin jugar: no cuenta."):f.gone?d("La conexión con el servidor se cortó demasiado rato y cerró la partida: cuenta lo que le llegó antes del corte."):d("El servidor no ha confirmado el final: cuenta lo que le llegó antes de cortarse.");m(g,n.cleared,n.points,v),s1(o).then(x=>{u=x.progress.earned-x.progress.spent,m(g,n.cleared,n.points,v)},()=>{})})}function zv(a){return!a.dev&&a.id!=="dev"&&!!ws()}function R3(a,e){const t=pt[e],s=[];if(!t)return s;if(t.reward&&!a.promotion&&!(a.stagesCleared??[]).includes(e)){const n=xn(e);s.push({id:t.reward,quality:Fr,affixes:Sh(Fr,n,t.reward,a.job),ilvl:Ch(e),tier:n})}return t.jobWeapon&&s.push(...lC(a,e)),zv(a)?s.map(n=>({...n,affixes:[],unid:!0})):s}function cl(){ah("ok");const a=t=>{try{t()}catch(s){console.error("[endGame]",s)}};a(()=>Qt==null?void 0:Qt.close()),Qt=null,a(J1),a(W1),a(()=>Ot==null?void 0:Ot.destroy()),Ot=null,a(()=>mu==null?void 0:mu.close()),mu=null,a(()=>yt==null?void 0:yt.destroy()),yt=null;const e=W;W=null,Ht=null,e&&!Ko&&jR(),a(()=>e==null?void 0:e.destroy()),gi("picker")&&a(()=>rf()),ve("pause")}function _c(){var a;if(W){if(Ko)return Ko.toggle();if(Ot){document.getElementById("pause").classList.contains("hidden")?gt("pause"):ve("pause");return}if(W.state==="playing"){W.state="paused";const e=!!W.endless&&!!Qt,t=!!((a=W.endless)!=null&&a.floors);document.getElementById("btn-quit").textContent=e?t?d("Salir (sigues en este piso)"):yh?d("Terminar y salir"):d("Guardar y salir (solo una vez)"):d("Salir al menú"),document.getElementById("btn-endrun").classList.toggle("hidden",!W.endless||t),gt("pause")}else W.state==="paused"&&(W.state="playing",ve("pause"))}}(()=>{const R=/\/assets\/((?:maps\/anthell01\/.*|sprites\/(?:andre|piere|deniro|vitata|ant_egg|giearth|maya_puple|maya)|sounds\/(?:andre|vitata|ant_egg|giearth|maya)_\w+|bgm\/anthell|cards\/(?:4013|4043|4053|4087|4146|4198|4168)|parts\/falcon\/falcon(?:\.pal)?|parts\/equip\/acc_(?:2253|5080|5081|18943)_[mf](?:\.pal)?|stages\/anthell)\.(png|jpg|wav|mp3|bin))(?:\?.*)?$/,T={png:"image/png",jpg:"image/jpeg",wav:"audio/wav",mp3:"audio/mpeg",bin:"application/octet-stream"},F=globalThis.fetch.bind(globalThis);globalThis.roTxtA=x=>{try{return R.test(new URL(x,location.href).pathname)}catch(e){return!1}};globalThis.fetch=async(u,o)=>{const h=typeof u=="string"?u:u instanceof URL?u.href:u&&u.url,m=h&&new URL(h,location.href).pathname.match(R);if(!m)return F(u,o);let r=null;try{r=await F(u,o)}catch(e){}if(r&&r.ok)return r;try{const t=await F(new URL(h,location.href).href.split("?")[0]+".gz.b64",o);if(!t.ok)return r??t;const b=Uint8Array.from(atob((await t.text()).trim()),c=>c.charCodeAt(0)),d=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();return new Response(d,{status:200,headers:{"content-type":T[m[2]]}})}catch(e){if(r)return r;throw e}}})();LV().catch(a=>{console.error(a),Gt==null||Gt.fail(d("No se pudo cargar el juego. Pulsa para reintentar."))});export{u5 as A,t_ as B,l5 as C,Iq as R,Lq as S,h5 as V,fm as a,Dq as b,gW as l,Aq as u};
+  </ul></div></div>`;let o=Nr().bank===1?1:0;const i=!!(ce!=null&&ce.inParty()),r=()=>o?i?d("Los niveles y los cofres se guardan y el líder los abre para todo el grupo con el botón Subidas."):tt?d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas."):d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas (B)."):d("La partida se para en cada nivel y cada cofre, como siempre."),l=`<div class="diff"><div class="diff-bank"><span>${d("Subidas")}</span><div class="seg">${[0,1].map(u=>`<button type="button" class="ro-btn small${o===u?" active":""}" data-bank="${u}">${u?d("Acumular"):d("Al momento")}</button>`).join("")}</div></div><small class="diff-note" data-out="bank">${r()}</small></div>`;qe(d("Desafío de MVP"),n+l,[{label:d("Cerrar")},{label:d("Entrar"),primary:!0,run:()=>{OT({...Nr(),bank:o}),HV(a)}}]);for(const u of document.querySelectorAll("#npc-text [data-bank]"))u.onclick=()=>{o=u.dataset.bank==="1"?1:0;for(const h of document.querySelectorAll("#npc-text [data-bank]"))h.classList.toggle("active",h===u);document.querySelector('#npc-text [data-out="bank"]').textContent=r()}}function HV(a){const e=st(a);if(e){if(ce!=null&&ce.inParty())return U1(e,Ou);K1(e,Ou)}}const zg=a=>We.find(e=>e.id===a||e.story===a);function U1(a,e){if(!(ce!=null&&ce.isPartyLeader()))return qe(d("Grupo"),d("En grupo, el stage lo elige el líder."),[{label:d("Vale"),primary:!0}]);const t=zg(e),s=ce.partyMembers().flatMap(n=>{const o=[];return t&&n.gs<t.gsMin&&o.push(d("gearscore {gs} de {min}",{gs:n.gs,min:t.gsMin})),t!=null&&t.jobLvMin&&n.jobLevel<t.jobLvMin&&o.push(d("Job Lv {lv} de {min}",{lv:n.jobLevel,min:t.jobLvMin})),o.length?[`<li><b>${n.name.replace(/[&<>"]/g,"")}</b>: ${o.join(", ")}</li>`]:[]});if(s.length)return qe(d("Grupo"),`${d("No todo el grupo puede entrar en este stage:")}<ul class="party-short">${s.join("")}</ul>`,[{label:d("Vale"),primary:!0}]);Hg(a,e,n=>ce==null?void 0:ce.proposeTrip({stage:e,diff:{...n}}))}function GV(a,e){var p;const t=zg(e.stage),s=(t==null?void 0:t.story)===e.stage?` (${d("historia")})`:"",n=Sn(e.diff),o=!((p=pt[e.stage])!=null&&p.season)&&Math.abs(Dr(n)-1)>.001?` · ${d("Botín")} ×${Qe(Dr(n),2)}`:"",i=(n.pick??1)>1.001?` · ${d("{n} s para elegir carta",{n:Math.round(cc*n.pick)})}`:"",r=n.bank===1?` · ${d("Subidas acumuladas")}`:"",l=n.easy===1?` · ${d("Modo fácil")}`:"",c=t&&xn(t.id)>=Oi?Br.filter(b=>n[b.key]===1):[],u=c.length?`<br><small>${d("Checks: {list} (Gearscore {need})",{list:c.map(b=>b.name).join(", "),need:Eu(t.gsMin,c.length)})}</small>`:"",h=Ah(a)?`<br><small>${d("Tienes una partida a medias: al salir se cobra lo que llevabas y se descarta.")}</small>`:"",m=st(a),g=!!m&&!!(t!=null&&t.storyOnly)&&(!!m.promotion||(m.stagesCleared??[]).includes(t.id))?`<br><small>${d("Ya has superado esta historia: vas como ayuda (cobras la partida, pero no la recompensa del final).")}</small>`:"",y=S9(e.stage,ws()?{info:cT,lit:dT,light:uT}:null);return`<b>${(t==null?void 0:t.name)??Th(e.stage)}${s}</b>${l}${o}${i}${r}${u}${h}${g}${y}`}function L3(a,e){var l;const t=st(a),s=zg(e.stage);if(!t||!s)return null;const n=Ym(t,We.indexOf(s)),o=[];!n.mvpOk&&n.needMvp&&o.push(d("vencer a {mvp}",{mvp:((l=Xe[n.needMvp.mvp.id])==null?void 0:l.name)??n.needMvp.mvp.id}));const i=xn(s.id)>=Oi?Eu(s.gsMin,Cu(e.diff)):s.gsMin,r=hl(t);return(!n.gsOk||r<i)&&o.push(d("gearscore {gs} de {min}",{gs:Math.floor(r),min:i})),n.jobOk||o.push(d("Job Lv {lv} de {min}",{lv:t.jobLevel,min:s.jobLvMin??0})),e.stage===s.id&&s.story&&!n.storyOk&&o.push(d("superar antes su historia")),o.length?o.join(", "):null}function UV(a,e){const t=L3(a,e);if(t){qe(d("Grupo"),`${d("No puedes ir a ese stage con el grupo:")} ${t}`,[{label:d("Vale"),primary:!0}]);return}ve("stages"),ve("npc-dialog");const s=Ah(a);if(s){const i=st(a);i?V1(i,s):td(a)}const n=st(a);if(!n)return;const o=((ce==null?void 0:ce.partyMembers())??[]).map(i=>({mid:i.mid,name:i.name}));Xf=e.gk??null,MV(a,e),Ws(),Zi(n,void 0,Sn(e.diff),e.stage,o)}let Fv=!1;function KV(a,e){if(Fv||!e)return;const t=x3(a);if(!t)return;const s=e.members.find(n=>n.mid===e.me);if(!(!s||s.inRun)){if(!e.members.some(n=>n.mid!==e.me&&n.inRun))return Wf();Fv=!0,qe(d("Partida del grupo"),d("Tu grupo sigue jugando en <b>{stage}</b>. ¿Vuelves a la partida?",{stage:Th(t.trip.stage)}),[{label:d("Quedarme en la plaza"),run:()=>Wf()},{label:d("Volver a la partida"),primary:!0,run:()=>VV(a,t)}])}}function VV(a,e){const t=st(a);if(!t)return Wf();if(!x3(a))return void qe(d("Partida del grupo"),d("Ha pasado demasiado tiempo: ya no puedes volver a esa partida."),[{label:d("Vale"),primary:!0}]);ve("stages"),ve("npc-dialog");const s=e.snap;s!=null&&s.rk&&t1(s.rk,s.run,e.trip.stage),Xf=e.trip.gk??null,Ws(),Zi(t,s,Sn((s==null?void 0:s.difficulty)??e.trip.diff),e.trip.stage,[])}function K1(a,e){roFarm.pending=null;if(Ah(a.id))return j3(a,e);Hg(a,e)}function Hg(a,e,t){var q,j,N,D,R;if((q=pt[e])!=null&&q.story||(j=pt[e])!=null&&j.arena){const B=(N=pt[e])!=null&&N.arena?{...An,bank:Nr().bank===1?1:0}:{...An};if(t)return t(B);const U=st(a.id);if(!U)return;Ws(),Zi(U,void 0,B,e);return}const s=!t,n=!!((D=pt[e])!=null&&D.season),o=n?BT(Sn(Nr(),s)):Sn(Nr(),s),i=B=>`${Math.round(B*100)}%`,r=n?"":Fi.map(B=>`<label class="diff-row"><span>${B.name}</span><input type="range" data-key="${B.key}" min="${B.min}" max="${RT(B,s)}" step="0.05" value="${o[B.key]}"><b data-out="${B.key}">${i(o[B.key])}</b></label>`).join("");t&&(o.pick=Sn({...o,pick:o.pick??$c.min}).pick);const l=()=>Math.round(cc*(o.pick??1)),c=t?`<label class="diff-row"><span>${d("Tiempo para elegir carta")}</span><input type="range" data-pick min="${cc*$c.min}" max="${cc*$c.max}" step="1" value="${l()}"><b data-out="pick">${l()} s</b></label>`:"";o.bank=o.bank===1?1:0;const u=()=>o.bank?t?d("Los niveles y los cofres se guardan y el líder los abre para todo el grupo con el botón Subidas."):tt?d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas."):d("Los niveles y los cofres se guardan y los eliges todos de una vez con el botón Subidas (B)."):d("La partida se para en cada nivel y cada cofre, como siempre."),h=`<div class="diff-bank"><span>${d("Subidas")}</span><div class="seg">${[0,1].map(B=>`<button type="button" class="ro-btn small${o.bank===B?" active":""}" data-bank="${B}">${B?d("Acumular"):d("Al momento")}</button>`).join("")}</div></div><small class="diff-note" data-out="bank">${u()}</small>`;o.easy=o.easy===1?1:0;roDiff.clamp(o,t?null:a);const m=!n&&xn(e)>=Oi,f=hh.includes(Number(o.pace))?Number(o.pace):1;o.pace=!t?f:1;const g=t?"":`<div class="diff-bank"><span>${d("Velocidad")}</span><div class="seg">${hh.map(B=>`<button type="button" class="ro-btn small${o.pace===B?" active":""}" data-speed="${B}">x${B}</button>`).join("")}</div></div>`,y=`<div class="diff-bank"><span>${d("Modo")}</span><div class="seg">${roDiff.seg(o,a,!!t)}</div></div><small class="diff-note" data-out="easy"${o.easy?"":" hidden"}>${d("Botín reducido.")}</small>${roDiff.noteHtml(o,a,!!t)}${g}`,p=!n&&xn(e)>=Oi;for(const B of Br)o[B.key]=p&&o.easy!==1&&o[B.key]===1?1:0;const b=((R=zg(e))==null?void 0:R.gsMin)??0,v=st(a.id);let x=v?hl(v):0,k="";if(t)for(const B of(ce==null?void 0:ce.partyMembers())??[])B.gs<x&&(x=B.gs,k=B.name);if(p){let B=0;for(const U of Br)o[U.key]===1&&(Eu(b,B+1)<=x?B++:o[U.key]=0)}const M=()=>{const B=Eu(b,Cu(o)),U=`<b class="${x>=B?"gs-ok":"gs-bad"}">${Math.floor(x)}</b>`,z=`<b class="gs-need">${B}</b>`;return k?d("Gearscore más bajo del grupo: {gs} ({name}) · Necesario: {need}",{gs:U,name:k.replace(/[&<>"]/g,""),need:z}):d("Tu Gearscore: {gs} · Necesario: {need}",{gs:U,need:z})},E=()=>{const B=Cu(o);if(!B)return d("Cada check hace más probable el equipo legendario.");const U=d("Legendario ×{n}",{n:Qe(1+Mq*B,2)});return B===Br.length?`${U} · ${d("Puede caer equipo Relic.")}`:U},$=p?`<div class="diff-t3"${o.easy===1?" hidden":""}>${Br.map(B=>`<label class="diff-check"><input type="checkbox" data-t3="${B.key}"${o[B.key]===1?" checked":""}><span><b>${B.name}</b><small>${B.desc}</small><small class="diff-need" data-need="${B.key}" hidden></small></span></label>`).join("")}<small class="diff-note" data-out="t3">${E()}</small><small class="diff-note diff-gs" data-out="gs">${M()}</small></div>`:"",C=n?"":`${$}<div class="diff-reward">${d("Botín")} <b data-out="drop">×${Qe(Dr(o),2)}</b></div>`;qe(d(n?"Subidas":"Dificultad"),`<div class="diff">${y}<div class="diff-sliders">${r}</div>${c}${h}${C}</div>`,[{label:d("Cancelar")},{label:d(t?"Proponer al grupo":"Ir al campo"),primary:!0,run:()=>{if(OT(n?{...Nr(),bank:o.bank,easy:o.easy,hard:o.hard,pace:o.pace,...o.pick!==void 0?{pick:o.pick}:{}}:m?{...o,pace:f}:o),t)return t(o);const B=st(a.id);B&&(roFarm.go(B,o,e)||(Ws(),Zi(B,void 0,o,e)))}}]);for(const B of document.querySelectorAll("#npc-text .diff [data-speed]"))B.onclick=()=>{o.pace=Number(B.dataset.speed)||1;for(const z of document.querySelectorAll("#npc-text .diff [data-speed]"))z.classList.toggle("active",z===B);const U=document.querySelector('#npc-text [data-out="drop"]');U&&(U.textContent=`×${Qe(Dr(o),2)}`)};for(const B of document.querySelectorAll("#npc-text .diff [data-easy]"))B.onclick=()=>{o.easy=B.dataset.easy==="1"?1:0;o.hard=o.easy?0:Number(B.dataset.hard)|0;roDiff.note(o);for(const Y of document.querySelectorAll("#npc-text .diff [data-easy]"))Y.classList.toggle("active",Y===B);document.querySelector('#npc-text [data-out="easy"]').hidden=o.easy!==1;const U=document.querySelector("#npc-text .diff-t3");if(U&&(U.hidden=o.easy===1,o.easy===1)){Object.assign(o,xN(o));for(const Y of U.querySelectorAll("input[data-t3]"))Y.checked=!1;U.querySelector('[data-out="t3"]').textContent=E(),T()}const z=document.querySelector('#npc-text [data-out="drop"]');z&&(z.textContent=`×${Qe(Dr(o),2)}`)};const L=[...document.querySelectorAll("#npc-text .diff input[data-t3]")],T=()=>{var z;const B=Eu(b,Cu(o)+1);for(const Y of L){const G=!Y.checked&&B>x;Y.disabled=G,(z=Y.closest(".diff-check"))==null||z.classList.toggle("off",G);const O=document.querySelector(`#npc-text [data-need="${Y.dataset.t3}"]`);O&&(O.hidden=!G,O.textContent=d("Necesitas {need} de Gearscore",{need:B}))}const U=document.querySelector('#npc-text [data-out="gs"]');U&&(U.innerHTML=M())};T();for(const B of L)B.onchange=()=>{const U=B.dataset.t3;o[U]=B.checked&&o.easy!==1?1:0,document.querySelector('#npc-text [data-out="t3"]').textContent=E(),T()};for(const B of document.querySelectorAll("#npc-text .diff [data-bank]"))B.onclick=()=>{o.bank=B.dataset.bank==="1"?1:0;for(const U of document.querySelectorAll("#npc-text .diff [data-bank]"))U.classList.toggle("active",U===B);document.querySelector('#npc-text [data-out="bank"]').textContent=u()};for(const B of document.querySelectorAll("#npc-text .diff input"))if(B.dataset.t3===void 0){if(B.dataset.pick!==void 0){B.oninput=()=>{o.pick=Number(B.value)/cc,document.querySelector('#npc-text [data-out="pick"]').textContent=`${l()} s`};continue}B.oninput=()=>{const U=B.dataset.key;o[U]=Number(B.value),document.querySelector(`#npc-text [data-out="${U}"]`).textContent=i(o[U]),document.querySelector('#npc-text [data-out="drop"]').textContent=`×${Qe(Dr(o),2)}`}}}function j3(a,e){const t=Ah(a.id);if(!t)return;const s=Math.floor(t.time),n=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;qe(d("Partida a medias"),d("Dejaste una partida en <b>{stage}</b> en el minuto <b>{t}</b> (Nv {lv}). ¿Quieres seguir desde ahí?",{stage:Th(t.stage),t:n,lv:t.level}),[{label:d("Descartar"),run:()=>{const o=st(a.id);if(!o)return td(a.id);const i=V1(o,t);e&&o?Hg(o,e):i&&qe(d("Partida descartada"),d("Cobras lo que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job, y el botín que habías conseguido.",{exp:i.exp,job:i.jobExp}),[{label:d("Vale"),primary:!0}])}},{label:d("Continuar"),primary:!0,run:()=>void WV(a.id,t,e)}])}function V1(a,e){return td(a.id),e.rk&&t1(e.rk,e.run,e.stage??"prontera"),Rw(a,xI(e,a))}async function WV(a,e,t){var i;const s=e.rk?await oB(e.rk):{s:"open",run:e.run},n=st(a);if(!n)return;if(!s)return void qe(d("Sin conexión"),"<p>"+d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo.")+"</p>",[{label:d("Vale"),primary:!0}]);const o=()=>t&&Hg(n,t);if(s.s==="ended")return td(a),void qe(d("Partida a medias"),d("Esa partida ya terminó y se cobró: no se puede seguir."),[{label:d("Vale"),primary:!0,run:o}]);if(s.s==="mailed"){const r=V1(n,{...e,run:s.run??e.run}),l=(i=e.drops)!=null&&i.seed?d("Esa partida ya había terminado (se acabó su tiempo o empezaste otra): su botín entra en tu cuenta. Cobras la EXP que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job.",{exp:r.exp,job:r.jobExp}):d("Esa partida ya había terminado (se acabó su tiempo o empezaste otra): su botín te llega por el Cartero. Cobras la EXP que llevabas: <b>+{exp}</b> EXP base y <b>+{job}</b> EXP de job.",{exp:r.exp,job:r.jobExp});return void qe(d("Partida a medias"),l,[{label:d("Vale"),primary:!0,run:o}])}e.rk&&t1(e.rk,s.run??e.run,e.stage??"prontera"),Ws(),Zi(n,e,void 0,e.stage)}async function Zi(...a){if(!X0){X0=!0;try{await YV(...a)}finally{X0=!1}}}let X0=!1;const XV=2e4;async function YV(a,e,t=Nr(),s="prontera",n=null,o=1,i=null,r=null,l=null){var $,C,L;const c=s==="endless";if(!e&&(($=pt[s])!=null&&$.season)&&(t=BT(t)),yh=!1,c&&!i&&(!Pu(a)||Wc(a)<=0))return void os(a.id);let u=null,h=null;if(c&&!i){const T=Uc();if(T)try{if(r){const q=await $i.restore(Ac(1),T,r);Qt=q.net,h=q.restore,u={run:h.run,seed:h.seed,wave:h.wave,last:h.last,char:h.char,best:h.best}}else{const q=await $i.open(Ac(1),T,a.id,1,l);Qt=q.net,u=q.started}a=u.char}catch(q){const j=a.id;os(j),qe(d("Endless Tower"),"<p>"+cW(q.message)+"</p>",[{label:d("Vale"),primary:!0}]);return}else return void os(a.id)}if(!c&&!i&&!n&&!a.dev&&a.id!=="dev"&&ih()){const T=document.querySelector("#loading .loading-text");for(;T.textContent=d("Guardando la partida anterior…"),gt("loading"),!await a1(XV);)if(ve("loading"),!await new Promise(j=>qe(d("Guardar partida"),"<p>"+d("No se ha podido guardar el botín de tu partida anterior. Si empiezas otra antes, se perdería.")+"</p>",[{label:d("Volver a la plaza"),run:()=>j(!1)},{label:d("Reintentar"),primary:!0,run:()=>j(!0)}])))return void os(a.id)}pt[s]||(s="prontera");const m=pt[s];r5();const f=document.querySelector("#loading .loading-text");f.textContent=d("Entrando en {stage}…",{stage:Th(s)}),gt("loading");const g=n?Xf:null;Xf=null;const y=!!m.story||!!m.arena,p=!a.dev&&a.id!=="dev"&&!c?await Z4(s,!!e,y?1:DT(Sn((e==null?void 0:e.difficulty)??t,!n)),(e==null?void 0:e.time)??0,a.id,zv(a)&&!y,g??"",!y&&((e==null?void 0:e.difficulty)??t).easy===1,n||y?1:Sn((e==null?void 0:e.difficulty)??t,!0).pace??1,y||xn(s)<Oi?0:kN(Sn((e==null?void 0:e.difficulty)??t,!n))):{ok:!0,sl:!1};if(!p.ok)return ve("loading"),p.old?(FC(),qe(d("Versión nueva"),"<p>"+d("Hay una versión nueva del juego. Recarga la página para ponerla: se descarga en la portada y vuelves a entrar.")+"</p>",[{label:d("Recargar"),primary:!0,run:()=>location.reload()}]),void os(a.id)):(qe(d("Sin conexión"),"<p>"+d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo.")+"</p>",[{label:d("Vale"),primary:!0}]),void os(a.id));const b=p.sl;!a.dev&&a.id!=="dev"&&PD(),W||(re.releaseScene([m.map,Hf]),re.parkMap(Hf));const v=Zn(a),x=c?gA([0]):ZV(s);m.rare&&x.delete(m.rare.id);const k=["fx_angelwing","fx_angelfeather"],[M]=await Promise.all([Ta(Cn(a),a.look,Qs(a)),re.loadMap(m.map),re.loadSheets([...x,...k,...v?[Wo(oo(v))]:[]])]);ve("loading"),Gt.hide(),Ht=a,Js=!1;const E={onLevelUp:T=>{const q=W;if(q.autoPick){queueMicrotask(()=>{W!==q||q.state!=="levelup"||q.pendingLevelUps<=0||(q.choose(dE(q,T)),q.state!=="levelup"&&Ts())});return}Gw(q,T,j=>{q.pickShield(cE),q.choose(j)},void 0,()=>{q.autoPick=!0,rf(),ve("skill-tip");const j=q.hand&&"level"in q.hand?q.hand.level:T;q.choose(dE(q,j)),q.state!=="levelup"&&Ts()}),Ts()},onSkillDeity:T=>{const q=W;if(roAutoDeityOk(q)){queueMicrotask(()=>{W!==q||q.state!=="levelup"||!roAutoDeityOk(q)||(roAutoDeityDo(q),q.state!=="levelup"&&Ts())});return}const j=WE(q.level);ml({title:d("Elige tu Deity"),subtitle:d("Solo una: sube un rango cada {n} niveles",{n:Hu.every}),cards:T.map(N=>{const D=q.weapons.find(R=>R.id===N);return{color:"#a07ae0",icon:bn(N)?nl(q,N):re.icons.get(we[N].icon)??"",badge:d("Deity"),name:`${we[N].name} Deity`,sub:d("Rango {n}",{n:j}),lines:D?so.deityTexts(D,j):[]}}),compact:!0,onPick:N=>{W===q&&(q.chooseSkillDeity(T[N]),Ts())}}),Ts()},onChest:(T,q)=>{const j=W,N=B=>B.filter(U=>{const z=j.runItems.slots.get(U.slot);return!z||z.item===U.item});if(j.autoChest){const B=N(T);if(B.length){queueMicrotask(()=>{W!==j||j.state!=="levelup"||(j.chooseChest(uE(j,B)),j.state!=="levelup"&&Ts())});return}}const D=B=>{j.pickShield(cE),j.chooseChest(B)},R=()=>{j.autoChest=!0;const B=j.hand&&"chest"in j.hand?j.hand.chest:T,U=N(B);if(!U.length)return void _b(j,B,q,D,{fresh:[]});rf(),ve("skill-tip"),j.chooseChest(uE(j,U)),j.state!=="levelup"&&Ts()};_b(j,T,q,D,void 0,j.autoChest?void 0:R),Ts()},onRoulette:(T,q)=>m4(W,T,q),onLoot:(T,q)=>yt==null?void 0:yt.toast(T,q),onDrop:T=>yt==null?void 0:yt.reveal(T,()=>{(W==null?void 0:W.state)==="reveal"&&(W.state="playing")}),onGameOver:T=>{Ko||(Ot==null||Ot.gameOver(T),Pc(T))},onBosses:T=>yt==null?void 0:yt.bosses(T),onAnnounce:T=>!er&&(yt==null?void 0:yt.announce(T)),onBanhammer:()=>!er&&(yt==null?void 0:yt.banhammer())};if(c){const T=a.id,q=(u==null?void 0:u.last)??Math.max(1,Wc(a));gE=(u==null?void 0:u.wave)??Math.min(o,q),yE=u?{char:a,wave:u.wave,seed:u.seed,preset:u.preset??null}:{char:a,wave:gE,seed:(i==null?void 0:i.seed)??Gk(),tune:(i==null?void 0:i.tune)??QA()};const j=()=>{const D=W,R=()=>window.setTimeout(()=>W===D&&(W==null?void 0:W.endless)&&Pc(!0),4e3),B=D==null?void 0:D.endless;B&&!B.failed?q3(B.wave.n,R):R()},N={onStart:()=>{},onCleared:()=>{},onComplete:()=>{}};if(W=t9(Es,M,E,yE,i?N:u?{...N,onComplete:j,onPick:Rm}:{onPick:Rm,onStart:D=>qu(T,R=>R.reached=Math.max(R.reached,D)),onCleared:(D,R)=>qu(T,B=>{B.best=Math.max(B.best,D),B.earned+=R,B.reached=Math.max(B.reached,Math.min(D+1,q))}),onComplete:j}),Qt==null||Qt.attach(W,D=>Gg(D.endless)),Qt){const D=W;Qt.onGone=()=>W===D&&!Js&&Pc(!1,!0)}!i&&W.endless&&rW(W.endless,u?u.best??0:Xn(a).best),!i&&!h&&((C=W.endless)!=null&&C.offer)&&Rm(W.endless)}else{sw(Gk()),W=new Is(Es,Oc(a),M,yg(a),E,s),W.serverLoot=zv(a),W.serverDrops=b,W.dropCap=b?p.cap??null:null,W.dropSeed=W.dropCap&&p.seed?p.seed:null,W.incenseNote="inc"in p&&p.inc?a.name:null,W.incenseDrop$="inc"in p&&p.inc?3:1;!b&&isStandaloneGame()&&m.rare&&roFb.start(W,a);const T=b||isStandaloneGame()?(L=m.rare)==null?void 0:L.id:void 0;T&&(W.rareAsk=async()=>{const q=b?await tB():roFb.rare(W,m.rare);return q&&await Promise.race([re.loadSheets([T]).catch(()=>{}),new Promise(j=>window.setTimeout(j,15e3))]),q}),W.onDrop=W.dropCap?Qx:null,W.charExp=new Iw(a,{jobCap:!m.story&&roTJ(a)!==a.job&&(m.jobCap??0)<49&&xn(Object.keys(pt).find(k=>pt[k]===m))>=3?49:m.jobCap,jobExp:m.jobExp,count:m.story?1:t.count,charExp:m.charExp}),W.charExp.roW=W,W.look={look:a.look,equip:Qs(a),promotion:a.promotion},W.recomputeStats()}if(OR(s,a.job),W.perksLeft=c?{reroll:0,reroll_card:0,banish:0,banish_up:0,focus:0}:_I(),W.perksMax={...W.perksLeft},W.jobLabel=Ju(a),yt=new J6(W,a.name,M),n?Ot=new FU(W,a.name,Yf(a),n):!c&&!a.dev&&a.id!=="dev"&&Uc()&&(mu=new HG(Ac(),()=>({name:a.name,look:Yf(a),stage:s,secs:(W==null?void 0:W.time)??0}))),c||W.setDifficulty(m.story?An:t),(W.roPaceOk=!c&&!n&&!m.story&&!m.arena),!c&&!n&&!m.story?oW(W.difficulty.pace??1):W1(),W.storyRewards=()=>R3(a,s),e&&W.restore(e),e&&W.roPaceOk&&oW(W.difficulty.pace??1),roCheat.start(W),roShop.start(W,a,e),e&&W.serverDrops&&(W.runLoot=[],W.runCards=[],W.runEggs=[]),e&&Ot&&W.dropHostedWorld(),e&&W.dropCap&&!W.onDrop&&(W.onDrop=Qx),i&&(W.replayMoves=i.moves??q1(i.runs??[]),W.endless&&(W.endless.scripted=i.picks??[]),W.endless&&i.autoPicks&&(W.endless.autoPicks=!0)),i&&!ec){const T=performance.now();for(let N=0;W.ticks<i.ticks&&N<i.ticks*2;N++)W.tick(Is.STEP);const q=W.stateHash(),j=i.checks.findIndex((N,D)=>W.checks[D]!==N);bE={ok:q===i.hash,hash:q,expected:i.hash,ticks:W.ticks,ms:Math.round(performance.now()-T),firstBadCheck:j<0?-1:(j+1)*$1},console.info("[replay]",bE)}if(new URLSearchParams(location.search),W.world3d.loading){const T=W;gt("loading"),T.world3d.whenReady().then(()=>W===T&&ve("loading"))}h&&await JV(h)}let er=!1;async function JV(a){const e=W;if(!(e!=null&&e.endless))return;const t=document.querySelector("#loading .loading-text");gt("loading"),er=!0,H.hush=!0;const s=q1(a.runs);e.replayMoves=s,e.endless.scripted=a.picks;try{for(;e.ticks<a.ticks&&W===e;){for(let n=0;n<900&&e.ticks<a.ticks;n++)e.tick(Is.STEP);t.textContent=d("Recuperando tu partida… {p} %",{p:Math.floor(e.ticks/Math.max(1,a.ticks)*100)}),await new Promise(n=>setTimeout(n,0))}}finally{er=!1,H.hush=!1,ve("loading")}W!==e||!e.endless||(e.endless.beforeTick(),e.moves=s.slice(0,e.ticks*2),e.replayMoves=null,e.endless.scripted=null,yh=!0,e.endless.offer?Rm(e.endless):e.state==="playing"&&_c())}function Gg(a){const e=a.state==="fight"||a.state==="done"?a.wave.n:a.wave.n-1;return{wave:Math.max(e,a.startWave),cleared:a.cleared,points:a.points,bestWave:a.cleared>0?a.startWave+a.cleared-1:0,score:a.score}}async function QV(){const a=W,e=Qt;if(!(a!=null&&a.endless)||!e||!Ht)return;Qt=null;const t=Ht.id;a.state="paused";const s=await e.suspend(Gg(a.endless),a.endless.resumeTick());Js=!0,cl(),os(t),qe(d("Endless Tower"),"<p>"+(s?d("Partida guardada. Puedes seguirla desde el Guardián de la Torre durante los próximos 7 días, con tu personaje tal como entró. Vuelves al principio del piso en el que estabas, con la puntuación que tenías al empezarlo. Solo se puede retomar una vez: si vuelves a salir, la partida se acaba."):d("No se ha podido guardar la partida: el servidor la cerrará con lo que ya tenía."))+"</p>",[{label:d("Vale"),primary:!0}])}function ZV(a){return eW(pt[a])}function eW(a){const e=new Set,t=new Set,s=(n,o)=>{if(typeof n=="string")!e.has(n)&&re.manifest.sprites[n]&&(e.add(n),Xe[n]&&s(Xe[n],0));else if(n&&typeof n=="object"&&o<6&&!t.has(n)){t.add(n);for(const i of Object.values(n))s(i,o+1)}};return s(a,0),e}function tW(){const a=NR(),e=o=>String(o??"").replace(/[&<>]/g,i=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[i]),t=a.map(o=>`<p><b>${e(new Date(o.at).toLocaleString())}</b> · ${e(o.kind)}<br>${e(o.stage)} · ${e(o.job)} · ${Math.floor(o.t/60)}:${String(o.t%60).padStart(2,"0")} de partida (${Math.round((o.at-o.start)/1e3)} s reales)<br>${o.fps} FPS · frame peor ${o.worst} ms · lógica ${o.logic} ms · 3D ${o.world} ms · ${o.enemies} monstruos<br>GPU: ${o.tex} texturas · ${o.geo} geometrías · ${o.prog} shaders · ${o.calls} draw calls${o.heap?` · JS ${o.heap} MB`:""}<br>${e(o.screen)} · resolución ${e(o.res)}${o.events.length?"<br>"+o.events.map(e).join("<br>"):""}</p>`),s=document.getElementById("npc-dialog"),n=()=>s.style.removeProperty("z-index");qe("Diagnóstico",t.join("")||"<p>Sin cierres apuntados.</p>",[{label:"Borrar",run:()=>(localStorage.removeItem("ro-survivors.incidents"),n())},{label:"Cerrar",primary:!0,run:n}]),s.style.zIndex="40"}function P3(a,e){const t=o=>(o.stagesCleared??[]).includes(e)||e==="prt_castle"&&!!o.promotion,s=js(),n=s.find(o=>o.id===a);return!!n&&!n.dev&&!t(n)&&s.some(o=>o.id!==a&&!o.dev&&t(o))}async function aW(a,e){const t=st(a),s=pt[e];if(!t||!s||!P3(a,e)||!await new Promise(l=>qe(d("Saltar historia"),"<p>"+d("Otro personaje de tu cuenta ya ha superado esta historia. Si la saltas, te llevas su recompensa como si la hubieras superado, pero sin EXP.")+"</p>",[{label:d("Cancelar"),run:()=>l(!1)},{label:d("Saltar historia"),primary:!0,run:()=>l(!0)}])))return;if(!await iB(e,t.id)){qe(d("Saltar historia"),"<p>"+d("No se puede saltar la historia ahora mismo. Prueba dentro de un momento.")+"</p>",[{label:d("Vale"),primary:!0}]);return}const o=R3(t,e),i=e==="prt_castle"&&!t.promotion&&sr(t.job).length?(await wA(_e(t.job),t.look.gender)).id:null,r=o.length?[await vA(o)]:[];i&&Aw(t,i);for(const l of r)Tw(t,l.id);Rw(t,{time:0,level:1,kills:0,mvps:[s.bosses[s.bosses.length-1].id],stage:e,win:!0,loot:r,cards:[],eggs:[],baseExp:0,jobExp:0,killsBy:{},skipped:!0}),i&&os(t.id)}function Pc(a,e=!1){var g;if(!W||!Ht)return;roCheat.end();if(W.endless)return Js?void 0:dW(a,e);const t=!e||!(Ot!=null&&Ot.hasMates());e&&(Ot==null||Ot.abandon()),W.state="over";let s=null,n=null,o=null;if(!Js){Js=!0,td(Ht.id),Wf();roBankGround(W);a&&roDiff.win(W,Ht);const y=pt[W.stageId],p=!!Ht.promotion;if(a&&W.promotion&&!p&&Aw(Ht,W.promotion),a&&(y!=null&&y.story)){for(const v of W.storyLoot)Tw(Ht,v.id);W.runLoot.push(...W.storyLoot)}s=Rw(Ht,{time:W.time,level:W.level,kills:W.kills,bossKills:W.bossKills,mvps:W.mvpsKilled,stage:W.stageId,win:a,loot:W.runLoot,cards:W.runCards,eggs:W.runEggs,jewels:W.runJewels??[],balls:W.runBalls??[],dust:W.runDust??0,baseExp:W.charExp.base,jobExp:W.charExp.job,killsBy:Object.fromEntries(W.killsBy)}),bT(W.stageId,W.time),roShop.settle(W),a&&(y!=null&&y.arena)&&isStandaloneGame()&&roBaph.prize(Ht),a&&(y!=null&&y.arena)&&eB(Object.fromEntries(W.killsBy)).then(v=>{v==="sent"&&qe(d("¡Premio!"),"<p>"+d("Has vencido a todos los jefes. Tu Baphomet Card [Premio] te espera en el Cartero de Prontera.")+"</p>",[{label:d("Aceptar"),primary:!0}])}),W.serverDrops&&(n=yB(W.stageId,Object.fromEntries(W.killsBy),W.time,W.lootDisc(),W.dropCap?W.dropsOut():void 0,W.mvpDealt,C3(W))),n!=null&&n.gk&&((g=pt[W.stageId])!=null&&g.season)&&(o=n.gk,delete n.gk,t&&(n.gs=1));const b=ID();n&&b&&(n.pt=b)}const i=Ht.id,r=W,l=Ht,c=!a&&!!(Ot!=null&&Ot.leaderLeft);let u="plaza";const h=()=>{if(DC(r,a,s,l,()=>{cl(),i==="dev"?jc():u==="title"?qV():roFarm.after(i)||os(i)},n?n.gk?"group":"wait":null),n){let y=!1;const p=v=>{y=!0,u=v?"plaza":"title",Bx(u)};Bx("wait"),window.setTimeout(()=>y||p(!1),PV);const b=document.getElementById("go-server-loot");n.gk&&b?new qM(b,n,t,p):wB(n).then(v=>{if(f4(v),o&&v&&b){const x=document.createElement("div");x.className="go-season-group",b.append(x),new qM(x,{...n,gk:o},t?"view":!1,p)}else p(!!v)})}e?document.getElementById("go-title").textContent=d("Partida abandonada"):c&&(document.getElementById("go-title").textContent=d("Partida terminada"))},m=We.findIndex(y=>y.id===r.stageId),f=a&&m>=0&&!We[m].season&&!We.slice(m+1).some(y=>y.map&&!y.season);h(),roShop.goBox(r),roFarm.ended(r),f&&!roFarm.on&&qe(d("Continuará..."),"<p>"+d("Has llegado al final de la aventura... por ahora.")+"</p><p>"+d("Tu historia continuará muy pronto: los próximos stages llegarán en una nueva actualización.")+"</p>",[{label:d("Aceptar"),primary:!0}])}async function sW(a){Gt.hide();const e=document.querySelector("#loading .loading-text");e.textContent=d("Cargando la demo…"),gt("loading");let t;try{const r=await fetch(new URL(`api/admin/endless-run/${a}`,document.baseURI).href,{credentials:"same-origin"});if(!r.ok)throw new Error(String(r.status));t=await r.json()}catch(i){ve("loading");const r=i.message==="401"||i.message==="403";qe(d("Demo"),"<p>"+(r?d("Entra antes en el panel de control: las demos solo se ven desde allí."):d("No se ha podido cargar la demo de este run."))+"</p>",[{label:d("Vale"),primary:!0}]);return}if(t.build&&t.build!==EV.commit&&!location.pathname.includes("/demos/")){const i=new URL(`demos/${t.build}.html`,document.baseURI);if(await fetch(i.href,{method:"HEAD"}).then(l=>l.ok&&(l.headers.get("content-type")??"").includes("html"),()=>!1))return void location.replace(`${i.href}?demo=${a}${location.search.includes("mute")?"&mute":""}`)}const s={charId:t.char.id,char:t.char,tune:QA(),wave:t.waveStart,seed:t.seed,moves:q1(t.runs),picks:t.picks,ticks:ZA(t.runs),hash:"",checks:t.checks},n=async()=>{W&&cl(),await Zi(s.char,void 0,{...An},"endless",null,s.wave,s)},o=async i=>{const r=W;if(r){gt("loading"),er=!0,H.hush=!0;try{for(;r.ticks<i&&W===r;){for(let l=0;l<900&&r.ticks<i;l++)r.tick(Is.STEP);e.textContent=d("Avanzando la demo… {p} %",{p:Math.floor(r.ticks/Math.max(1,i)*100)}),await new Promise(l=>setTimeout(l,0))}}finally{er=!1,H.hush=!1,ve("loading")}}};await n(),Ko=new o9(t,()=>W,n,o),document.title=`Demo #${t.id} · RO Survivors`,window.addEventListener("pointerdown",()=>H.unlock(),{once:!0})}function Rm(a){const e=a.offer,t=W;if(!(!e||er||!t)){if(e.kind==="card")return q3(a.wave.n-1,()=>a.offer===e&&W===t&&Gw(t,e.cards,s=>a.choose(e.cards.indexOf(s))));ml({title:d("Elige tu Deity"),subtitle:d("Solo una: sube un rango cada 10 pisos"),cards:e.skills.map(s=>{const n=t.weapons.find(o=>o.id===s);return{color:"#a07ae0",icon:re.icons.get(we[s].icon)??"",badge:d("Deity"),name:`${we[s].name} Deity`,sub:d("Rango 1"),lines:n?so.deityTexts(n,1):[]}}),compact:!0,onPick:s=>a.choose(s)})}}function q3(a,e){const t=Ht&&!Ko&&Ht.id!=="dev"&&(Qt!=null&&Qt.online)?st(Ht.id)??Ht:null,s=t?_1(a):void 0,n=s&&$h().find(o=>o.name===s.name);if(!t||!yt)return e();if(!s||!n)return nW(t,a,e);H.ui("ef_blessing",.6),yt.reveal({kind:"dye",id:0,quality:4,affixes:[],dye:{name:s.name,job:Cn(t),look:{...t.look,cloth:n.row},equip:Qs(t)}},e)}function nW(a,e,t){const s=$q(e);if(!s||!yt)return t();H.ui("ef_blessing",.6);const n=n5(og(a.id),_a[s].slot,s);yt.reveal({kind:"cosmetic",id:s,quality:4,affixes:[],dye:{name:"",job:Cn(a),look:a.look,equip:Qs(a,n)}},t)}let qc=1;function oW(a){W1(),qc=hh.includes(a)?a:1,qc!==1&&(hg(!0),document.getElementById("speed-label").textContent=`x${qc}`,document.getElementById("speed-btn").classList.remove("hidden")),roOpt.sync()}function W1(){qc>1&&hg(!1),qc=1,document.getElementById("speed-btn").classList.add("hidden"),roOpt.sync()}const Bm=[1,2,4],_3="ro-survivors:tower-speed";let gh=1,tr=0,Yr=null;function iW(){try{const a=Number(localStorage.getItem(_3));return Bm.includes(a)?a:1}catch{return 1}}function X1(a){gh=a,hg(a>1);const e=Yr;e&&(e.speedText=tr>0?`x${a}`:"",e.speedOn=a>1,e.refresh())}function I3(){if(tr<=0||!Yr||(W==null?void 0:W.endless)!==Yr||W.state==="over")return;const a=Bm[(Bm.indexOf(gh)+1)%Bm.length];try{localStorage.setItem(_3,String(a))}catch{}X1(a)}const Y1=a=>{var e;((e=a.target)==null?void 0:e.tagName)==="INPUT"||a.repeat||a.ctrlKey||a.metaKey||a.altKey||a.key.toLowerCase()==="v"&&I3()};function rW(a,e){J1(),tr=e>0&&a.wave.n<=e?e:0,tr&&(Yr=a,a.onSpeed=I3,window.addEventListener("keydown",Y1),X1(iW()))}function J1(){Yr&&(Yr.onSpeed=null),Yr=null,tr=0,gh=1,hg(!1),window.removeEventListener("keydown",Y1)}function lW(a){const e=a.endless;if(e.wave.n<=tr&&e.state!=="done")return e.state==="pick"?1:gh;const t=gh;return tr=0,X1(1),window.removeEventListener("keydown",Y1),t>1&&e.state!=="done"&&a.events.onAnnounce(d("Piso nuevo: velocidad normal")),1}let gE=1,yh=!1,yE=null,Qt=null;function cW(a){return d({auth:"Tu sesión ha caducado: vuelve a entrar en tu cuenta.",job:"Solo los personajes con 2nd job pueden entrar en la torre.",locked:"Este personaje aún no tiene pisos abiertos.",char:"El servidor aún no tiene este personaje: espera unos segundos a que se guarde tu partida y vuelve a intentarlo.",busy:"Ya tienes una partida de la torre en marcha.",version:"Hay una versión nueva del juego: recarga la página para entrar en la torre.",maintenance:"El servidor está en mantenimiento.",banned:"Tu cuenta está bloqueada.",full:"La torre está llena ahora mismo: prueba dentro de un momento.",verify:"El job de este personaje no coincide con el que tiene apuntado el servidor.",stats:"Tus estadísticas repartidas no caben en el Base Lv que el servidor ha podido comprobar de tus partidas.",talents:"Tus talentos no caben en el Job Lv que el servidor ha podido comprobar de tus partidas.",floorslocked:"Has superado todos los pisos abiertos. Supera más stages para abrir los siguientes."}[a]??"No se puede conectar con la torre ahora mismo. Prueba dentro de un momento.")}let bE=null;function dW(a,e){J1();const t=W,s=Ht,n=t.endless;t.state="over",Js||bT("endless",t.time),Js=!0;const o=s.id;DC(t,a,null,s,()=>{cl(),o==="dev"?jc():os(o)});const i=n.floors;document.getElementById("go-title").textContent=n.failed==="quota"?d("No llegaste a los puntos del piso"):n.failed==="boss"?d("Los jefes siguieron vivos"):e?d("Partida terminada"):a?d("¡Torre superada!"):d("Has caído en la torre");const r=(p,b)=>`<div class="go-chip"><span>${p}</span><b>${b}</b></div>`,l=n.state==="fight"||n.state==="done"?n.wave.n:n.wave.n-1,c=document.createElement("section");c.className="go-box";let u=null,h=!1;const m=(p,b,v,x)=>{const k=Xn(st(o)??s),M=u??k.earned-k.spent,E=r(d("Puntos libres"),u===null&&Qt?"…":M),$=`${i?"":`${r(d("Puntuación"),n.score.toLocaleString())}${r(d("Mejor combo"),n.bestCombo)}`}${r(d("Piso"),p)}${r(d("Pisos superados"),b)}${r(d("Puntos de la torre"),"+"+v)}${E}`,C=i&&h?`<div class="go-chips"><button class="primary" id="go-floor-next">${d("Seguir en el piso {n}",{n:n.startWave+b})}</button></div>`:"";c.innerHTML=`<div class="go-box-title"><span>${d("Endless Tower")}</span><small>${x}</small></div><div class="go-chips">${$}</div>${C}`;const L=document.getElementById("go-floor-next");L&&(L.onclick=()=>{ve("gameover"),cl();const T=st(o);T?Zi(T,void 0,{...An},"endless",null,1,null,null,{rechoose:!1}):os(o)})};document.getElementById("go-stats").prepend(c);const f=Qt;if(Qt=null,!f){m(Math.max(l,n.startWave),n.cleared,n.points,"");return}const g=Math.max(l,n.startWave);m(g,n.cleared,n.points,d("Registrando la partida en el servidor…"));const y=Gg(n);f.finish(y).then(p=>{const b=i&&n.startWave+n.cleared>Wc(s);h=i&&!b&&(p==="pending"||p==="empty");const v=b&&(p==="pending"||p==="empty")?d("Has superado todos los pisos abiertos. Supera más stages para abrir los siguientes."):i&&h?d("Sigues en el piso {n} con tu Deity y tus cartas.",{n:n.startWave+n.cleared}):p==="pending"?d("Partida registrada: el servidor la comprobará a lo largo del día. Los puntos y el ladder se apuntan al comprobarla."):p==="cheat"?d("Partida anulada por el servidor"):p==="empty"?d("Partida sin jugar: no cuenta."):f.gone?d("La conexión con el servidor se cortó demasiado rato y cerró la partida: cuenta lo que le llegó antes del corte."):d("El servidor no ha confirmado el final: cuenta lo que le llegó antes de cortarse.");m(g,n.cleared,n.points,v),s1(o).then(x=>{u=x.progress.earned-x.progress.spent,m(g,n.cleared,n.points,v)},()=>{})})}function zv(a){return!a.dev&&a.id!=="dev"&&!!ws()}function R3(a,e){const t=pt[e],s=[];if(!t)return s;if(t.reward&&!a.promotion&&!(a.stagesCleared??[]).includes(e)){const n=xn(e);s.push({id:t.reward,quality:Fr,affixes:Sh(Fr,n,t.reward,a.job),ilvl:Ch(e),tier:n})}return t.jobWeapon&&s.push(...lC(a,e)),zv(a)?s.map(n=>({...n,affixes:[],unid:!0})):s}function cl(){ah("ok");const a=t=>{try{t()}catch(s){console.error("[endGame]",s)}};a(()=>Qt==null?void 0:Qt.close()),Qt=null,a(J1),a(W1),a(()=>Ot==null?void 0:Ot.destroy()),Ot=null,a(()=>mu==null?void 0:mu.close()),mu=null,a(()=>yt==null?void 0:yt.destroy()),yt=null;const e=W;W=null,Ht=null,e&&!Ko&&jR(),a(()=>e==null?void 0:e.destroy()),gi("picker")&&a(()=>rf()),ve("pause")}function _c(){var a;if(W){if(Ko)return Ko.toggle();if(Ot){document.getElementById("pause").classList.contains("hidden")?gt("pause"):ve("pause");return}if(W.state==="playing"){W.state="paused";const e=!!W.endless&&!!Qt,t=!!((a=W.endless)!=null&&a.floors);document.getElementById("btn-quit").textContent=e?t?d("Salir (sigues en este piso)"):yh?d("Terminar y salir"):d("Guardar y salir (solo una vez)"):d("Salir al menú"),document.getElementById("btn-endrun").classList.toggle("hidden",!W.endless||t),gt("pause")}else W.state==="paused"&&(W.state="playing",ve("pause"))}}(()=>{const R=/\/assets\/((?:maps\/anthell01\/.*|sprites\/(?:andre|piere|deniro|vitata|ant_egg|giearth|maya_puple|maya)|sounds\/(?:andre|vitata|ant_egg|giearth|maya)_\w+|bgm\/anthell|cards\/(?:4013|4043|4053|4087|4146|4198|4168)|parts\/falcon\/falcon(?:\.pal)?|parts\/equip\/acc_(?:2253|5080|5081|18943)_[mf](?:\.pal)?|items\/(?:5080|5081|18943)|stages\/anthell)\.(png|jpg|wav|mp3|bin))(?:\?.*)?$/,T={png:"image/png",jpg:"image/jpeg",wav:"audio/wav",mp3:"audio/mpeg",bin:"application/octet-stream"},F=globalThis.fetch.bind(globalThis);globalThis.roTxtA=x=>{try{return R.test(new URL(x,location.href).pathname)}catch(e){return!1}};globalThis.fetch=async(u,o)=>{const h=typeof u=="string"?u:u instanceof URL?u.href:u&&u.url,m=h&&new URL(h,location.href).pathname.match(R);if(!m)return F(u,o);let r=null;try{r=await F(u,o)}catch(e){}if(r&&r.ok)return r;try{const t=await F(new URL(h,location.href).href.split("?")[0]+".gz.b64",o);if(!t.ok)return r??t;const b=Uint8Array.from(atob((await t.text()).trim()),c=>c.charCodeAt(0)),d=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();return new Response(d,{status:200,headers:{"content-type":T[m[2]]}})}catch(e){if(r)return r;throw e}}})();LV().catch(a=>{console.error(a),Gt==null||Gt.fail(d("No se pudo cargar el juego. Pulsa para reintentar."))});export{u5 as A,t_ as B,l5 as C,Iq as R,Lq as S,h5 as V,fm as a,Dq as b,gW as l,Aq as u};
