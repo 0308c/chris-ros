@@ -1,5 +1,5 @@
 // DC bootstrap for the cross-version save converter.
-// Adds the title-screen entry button next to the P2P button (or after Play).
+// Adds the title-screen entry button after the Play button.
 const query = new URLSearchParams(globalThis.location?.search);
 
 if (!query.has("nosaveconv")) {
@@ -14,7 +14,7 @@ if (!query.has("nosaveconv")) {
   entry.type = "button";
   entry.id = "sp-saveconv";
   entry.className = "ro-btn sp-submit";
-  const anchor = document.getElementById("sp-p2p") || document.getElementById("sp-play");
+  const anchor = document.getElementById("sp-play");
   anchor?.after(entry);
 
   const label = () => {
