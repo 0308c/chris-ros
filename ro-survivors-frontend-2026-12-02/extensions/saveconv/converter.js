@@ -226,6 +226,7 @@ export function convertForeignSave(data, CAT, L) {
     jewelsIn.slice(nSock).forEach(j => { if (j) dropOnce("jewels", T.dropJewelExtra(N.item(def), j)); });
     if (nSock) { out.jewels = Array.from({ length: nSock }, (_, i) => jewelsIn[i] ?? null); if (out.jewels.some(Boolean)) out.jwBound = 1; else delete out.jwBound; }
     else { delete out.jewels; delete out.jwBound; }
+    if (out.modSkill !== undefined) { const okMod = def.slot === "weapon" && out.quality === 5 && ["auto_counter","grand_cross","meteor_storm","deluge","blitz_beat","dissonance","magnus_exorcismus","asura_strike","cloaking","back_stab","greed","potion_pitcher","falling_star","estin"].includes(out.modSkill); if (!okMod) { delete out.modSkill; repairs.push(T.repairModSkill(N.item(def))); } }
     inventory.push(out); kept.gear++;
   }
   const invUids = new Set(inventory.map(g => g.uid));
