@@ -2,3 +2,28 @@
 
 .sp-tag.xmas{background:#c0392b;color:#fff}.xm-snow{position:fixed;inset:0;pointer-events:none;z-index:4;background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90px 80px,#fff 50%,transparent 51%),radial-gradient(2.5px 2.5px at 150px 140px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 60px 170px,#fff 50%,transparent 51%);background-size:200px 200px;animation:xm-snowfall 7s linear infinite;opacity:.85}.sp-motes::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 30px 40px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 120px 90px,#fff 50%,transparent 51%),radial-gradient(2px 2px at 70px 160px,#fff 50%,transparent 51%);background-size:190px 190px;animation:xm-snowfall 9s linear infinite;opacity:.8}@keyframes xm-snowfall{from{background-position:0 -200px}to{background-position:36px 0}}
 .xm-splash{background:var(--art) 0% 62%/124% auto no-repeat,#2b2858}.xm-coin{width:20px;height:20px;object-fit:contain;image-rendering:pixelated}.xm-play{box-shadow:0 0 0 3px #ffffff8c,0 6px 22px #8cc8ff8c}.xm-how{padding:8px 10px;border-radius:10px;background:#ffffffe6}#christmas .fe-tab .ore-list{margin-bottom:6px}#christmas .fe-tab .warn-note{margin:0 0 6px}#christmas .fe-tab>.fe-hint,#christmas .xm-how{padding:8px 10px;border-radius:10px;background:#ffffffe6}#christmas .fe-tab>.fe-hint{margin:0}#christmas .fe-tab>.ore-list.event-shop:only-child{margin:0}.event-shop-mark{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;font-weight:900;color:#8a6d1f}.event-shop-msg{margin:0 0 6px;padding:6px 10px;border-radius:10px;background:#ffffffe6}@media (max-width:720px){.xm-splash{background-position:40% 30%;background-size:cover}}
+/* Stage D: Catherine panel + kimi speech + story controls */
+.ss-splash{background-size:cover;background-position:center}
+.ss-side{display:flex;gap:10px;align-items:flex-end;margin:6px 0}
+#ss-npc{width:64px;height:104px;image-rendering:pixelated;flex:none}
+.ss-speech{flex:1;background:#ffffffe6;border-radius:10px;padding:8px 10px}
+.ss-speech p{margin:2px 0 0}
+.ss-list{display:flex;flex-direction:column;gap:10px}
+.ss-chapter{display:flex;gap:10px;background:#ffffffd9;border-radius:12px;padding:8px}
+.ss-chapter.locked{opacity:.65}
+.ss-cover{width:128px;min-height:96px;flex:none;border-radius:8px;background-size:cover;background-position:center;position:relative}
+.ss-done{position:absolute;top:6px;left:6px;background:#2e7d32;color:#fff;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700}
+.ss-about{flex:1;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.ss-about p{margin:0}
+.ss-tags{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.ss-tags span{display:inline-flex;align-items:center;gap:4px;background:#00000010;border-radius:999px;padding:2px 8px}
+.ss-tags img{width:16px;height:16px}
+.ss-tags .ok{color:#2e7d32}.ss-tags .no{color:#b71c1c}
+.ss-note{margin:8px 2px 0}
+.kimi-speech{position:fixed;z-index:60;pointer-events:none;max-width:260px;background:#2a1838e6;color:#f3e8ff;border:1px solid #cf91ff;border-radius:12px;padding:6px 10px;font-size:14px;transform:translate(-50%,-100%)}
+.kimi-strands{position:fixed;inset:0;z-index:40;pointer-events:none}
+#kimi-break{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);background:#2a1838d9;color:#f3e8ff;border-radius:999px;padding:4px 14px;font-weight:700;pointer-events:none}
+.story-look{margin-left:8px}
+.story-skip{position:absolute;right:14px;bottom:14px;z-index:5}
+#story{position:relative}
+.buff .bt{font-size:11px}
