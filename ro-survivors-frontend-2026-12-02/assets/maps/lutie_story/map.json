@@ -1,0 +1,1 @@
+{"name":"lutie_story","width":298,"height":180,"zoom":10,"lightmapCell":6,"collision":{"file":"walk.bin","w":596,"h":360},"altitude":{"file":"altitude.bin","w":596,"h":360},"models":"models.json","atlas":"atlas.png","shadow":"shadow.png","light":"light.png","cells":"cells.bin","heights":"heights.bin","walls":"walls.bin","minimap":"minimap.png","start":[84,231]}
