@@ -25,5 +25,4 @@
 #kimi-break{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);background:#2a1838d9;color:#f3e8ff;border-radius:999px;padding:4px 14px;font-weight:700;pointer-events:none}
 .story-look{margin-left:8px}
 .story-skip{position:absolute;right:14px;bottom:14px;z-index:5}
-#story{position:relative}
 .buff .bt{font-size:11px}
