@@ -1,0 +1,1 @@
+{"name":"winter_factory_library","width":130,"height":130,"zoom":10,"lightmapCell":6,"collision":{"file":"walk.bin","w":260,"h":260},"altitude":{"file":"altitude.bin","w":260,"h":260},"models":"models.json","atlas":"atlas.png","shadow":"shadow.png","light":"light.png","cells":"cells.bin","heights":"heights.bin","walls":"walls.bin","minimap":"minimap.png","start":[111,237]}
