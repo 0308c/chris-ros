@@ -23,6 +23,6 @@
 .kimi-speech{position:fixed;z-index:60;pointer-events:none;max-width:260px;background:#2a1838e6;color:#f3e8ff;border:1px solid #cf91ff;border-radius:12px;padding:6px 10px;font-size:14px;transform:translate(-50%,-100%)}
 .kimi-strands{position:fixed;inset:0;z-index:40;pointer-events:none}
 #kimi-break{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);background:#2a1838d9;color:#f3e8ff;border-radius:999px;padding:4px 14px;font-weight:700;pointer-events:none}
-.story-look{margin-left:8px}
+.story-look{margin-left:8px;pointer-events:auto;touch-action:manipulation}
 .story-skip{position:absolute;right:14px;bottom:14px;z-index:5}
 .buff .bt{font-size:11px}
