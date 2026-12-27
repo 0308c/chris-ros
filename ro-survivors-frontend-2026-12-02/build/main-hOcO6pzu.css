@@ -26,3 +26,58 @@
 .story-look{margin-left:8px;pointer-events:auto;touch-action:manipulation}
 .story-skip{position:absolute;right:14px;bottom:14px;z-index:5}
 .buff .bt{font-size:11px}
+/* Boss bars: every boss keeps its statuses in its own row, so rows stand further apart than a bar and its icons. */
+#boss-bar{--bst:28px;gap:10px;row-gap:10px}
+.boss-row{position:relative;min-width:0}
+.boss-st{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:4px;margin-top:5px;min-width:0;overflow:hidden}
+.boss-st:empty{display:none}
+/* The colour, the arrow and the side tell a buff from a debuff. */
+.bst-side{flex:none;display:flex;align-items:center;gap:3px;padding:2px 3px 2px 4px;border-radius:8px;box-shadow:0 1px 4px #0006}
+.bst-side.good{--c:#3fbf63;background:#0d3a1cd9}
+.bst-side.bad{--c:#e0503f;background:#4a100cd9}
+.bst-side>i{color:var(--c);font-style:normal;font-size:10px;line-height:1;filter:brightness(1.35)}
+.bst-side .buff{flex:none;width:var(--bst);height:var(--bst);border-radius:6px;border-color:var(--c);box-shadow:0 0 3px var(--c)}
+/* Skill icons are 24 px: draw them at that size, where their pixels stay sharp. */
+.bst-side .buff img{width:min(24px,var(--bst));height:min(24px,var(--bst))}
+.bst-side .buff .cd{background:conic-gradient(rgba(10,14,30,.42) calc(var(--p,0) * 360deg),transparent 0)}
+.bst-side .buff .bt{right:1px;bottom:-1px;font-size:var(--fs-sm);line-height:1.1}
+.bst-side .buff .bs{left:1px;top:-1px;line-height:1.1}
+html:not(.touch) .bst-side .buff{pointer-events:auto;cursor:help}
+.bst-more{flex:none;padding:2px 6px;border-radius:8px;background:#0a0e1ecc;color:#fff;font-size:var(--fs-sm);font-weight:900}
+.st-head img.bst-tip.good{border-color:#3fbf63}
+.st-head img.bst-tip.bad{border-color:#e0503f}
+/* Two bosses or more, and phones: the name goes inside the bar. */
+#boss-bar.compact{--bst:24px;row-gap:8px}
+#boss-bar.compact .boss-segs .bar,#boss-bar.compact .boss-row.mini .bar{height:18px}
+#boss-bar.compact .boss-name{position:absolute;z-index:1;top:0;left:0;right:0;height:18px;margin:0;padding:0 6px;display:flex;justify-content:center;gap:6px;font-size:var(--fs-md);line-height:18px;white-space:nowrap;background:none}
+#boss-bar.compact .boss-name>span:last-child{overflow:hidden;text-overflow:ellipsis}
+#boss-bar.compact .mvp-tag{flex:none;line-height:13px}
+#boss-bar.compact .boss-st{margin-top:4px;gap:3px}
+#boss-bar.compact .bst-side{gap:2px;padding:1px 2px 1px 3px;border-radius:7px}
+#boss-bar .boss-more{align-self:center;padding:2px 0;color:#fff;font-size:var(--fs-sm);font-weight:800;text-shadow:var(--outline)}
+/* Four or more share two columns; the width leaves the corner panels free. */
+#boss-bar.columns{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;align-items:start;width:min(620px,calc(100vw / var(--ui) - 440px))}
+#hud:has(#boss-bar:not(.hidden)) #toasts{top:max(24%,calc(106px + var(--boss-h,0px) + 12px))}
+#hud:has(#boss-bar:not(.hidden)) #announce{top:max(30%,calc(106px + var(--boss-h,0px) + 12px))}
+/* Phones: under the player's panel, beside the minimap column. The buffs and the party make room below. */
+@media(max-width:720px),(max-height:500px){
+#boss-bar,#boss-bar.compact{--bst:20px;top:78px;left:max(8px,env(safe-area-inset-left));transform:none;width:calc(100vw - var(--col-w) - var(--col-r) - max(8px,env(safe-area-inset-left)) - 10px);max-width:340px;row-gap:6px}
+#boss-bar .bst-side{padding:1px 2px}
+html.touch #boss-bar{top:calc(max(10px,env(safe-area-inset-top)) + 68px)}
+body:has(#endless-hud) #boss-bar{top:calc(var(--col-t) + 84px + var(--eh-h,70px))}
+#hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(84px + var(--boss-h,0px))}
+html.touch #hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(max(10px,env(safe-area-inset-top)) + 74px + var(--boss-h,0px))}
+body:has(#endless-hud) #hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(var(--col-t) + 90px + var(--eh-h,70px) + var(--boss-h,0px))}
+body:has(#boss-bar:not(.hidden)) #run-party{top:calc(124px + var(--boss-h,0px))}
+#hud:has(#boss-bar:not(.hidden)) #toasts{top:37%}
+#hud:has(#boss-bar:not(.hidden)) #announce{top:max(28%,calc(90px + var(--boss-h,0px)))}
+}
+/* Held sideways there is no height to spare, but the top centre is free. */
+@media(min-width:721px) and (max-height:500px){
+#boss-bar,#boss-bar.compact,html.touch #boss-bar,body:has(#endless-hud) #boss-bar{top:var(--col-t);left:calc(max(8px,env(safe-area-inset-left)) + 232px);width:calc(100vw - max(8px,env(safe-area-inset-left)) - 232px - var(--col-r) - var(--col-w) - 64px);max-width:none}
+#hud:has(#boss-bar:not(.hidden)) #buffs{top:74px}
+html.touch #hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(max(10px,env(safe-area-inset-top)) + 64px)}
+body:has(#endless-hud) #hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(var(--col-t) + 84px + var(--eh-h,70px))}
+body:has(#boss-bar:not(.hidden)) #run-party{top:118px}
+#hud:has(#boss-bar:not(.hidden)) #announce{top:max(28%,calc(16px + var(--boss-h,0px)))}
+}
