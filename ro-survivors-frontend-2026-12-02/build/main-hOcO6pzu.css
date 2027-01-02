@@ -81,3 +81,13 @@ body:has(#endless-hud) #hud:has(#boss-bar:not(.hidden)) #buffs{top:calc(var(--co
 body:has(#boss-bar:not(.hidden)) #run-party{top:118px}
 #hud:has(#boss-bar:not(.hidden)) #announce{top:max(28%,calc(16px + var(--boss-h,0px)))}
 }
+
+/* 1.32：手機動作掣、姿勢掣、廣場音樂選單 */
+#emote-toggle{position:absolute;left:max(58px,calc(env(safe-area-inset-left) + 58px));top:max(8px,env(safe-area-inset-top));z-index:2;width:42px;height:42px;padding:0;border-radius:12px;font-size:20px;line-height:1;cursor:pointer;pointer-events:auto;background:var(--hud-panel);border:1px solid var(--ro-border);box-shadow:var(--hud-shadow);display:flex;align-items:center;justify-content:center}
+#emote-toggle.on{background:var(--ro-title);border-color:#2f4a8a}
+#emote-toggle img{width:26px;height:26px;pointer-events:none}
+.emote-poses{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;padding:2px}
+.emote-poses .ro-btn{flex:1 1 auto;min-height:36px}
+.plaza-music{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.plaza-music .ro-btn{min-height:40px}
+.plaza-music .ro-btn.active{background:var(--ro-title);color:#fff}
